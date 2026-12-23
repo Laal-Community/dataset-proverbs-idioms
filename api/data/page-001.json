@@ -1,34 +1,427 @@
 [
   {
-    "id": "PRJ-001",
-    "name": "کتابخانه دیجیتال",
-    "category": "آموزش",
-    "description": "مجموعه منابع آموزشی و کتاب‌های آزاد",
-    "status": "فعال",
-    "updatedAt": "2026-11-20"
+    "id": "pi-0001",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آب از پشت جوی و زن از پشت شوی",
+    "meaning": {
+      "fa": "هر چیز جای و پشتیبان خود را دارد؛ آب به جوی و زن به شوهرش تکیه دارد.",
+      "en": "Everything has its support: water relies on its stream and a wife on her husband."
+    },
+    "status": "needs-review",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
   },
   {
-    "id": "PRJ-002",
-    "name": "واژه‌نامه برنامه‌نویسی",
-    "category": "فناوری",
-    "description": "تعریف اصطلاحات رایج برنامه‌نویسی به زبان ساده",
-    "status": "فعال",
-    "updatedAt": "2026-11-18"
+    "id": "pi-0002",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "آب از گلویش تِر(رد) نمی‌شود",
+    "meaning": {
+      "fa": "کسی بسیار پریشان یا غمگین است که حتی آب خورده نمی‌تواند.",
+      "en": "Someone is so worried or upset that they cannot even swallow water."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
   },
   {
-    "id": "PRJ-003",
-    "name": "نقشه خدمات عمومی",
-    "category": "داده‌های عمومی",
-    "description": "فهرست نمونه‌ای از خدمات و مراکز عمومی",
-    "status": "در حال توسعه",
-    "updatedAt": "2026-11-15"
+    "id": "pi-0003",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آب اگر ویران کند عالم را،گپ بد ویران کند آدم را",
+    "meaning": {
+      "fa": "گپ بد مثل سیلاب خراب‌کار است و آدم را از بین می‌برد.",
+      "en": "Just as a flood ruins the world, harsh words ruin a person."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
   },
   {
-    "id": "PRJ-004",
-    "name": "آرشیف منابع تاریخی",
-    "category": "فرهنگ",
-    "description": "اطلاعات آزمایشی برای نمایش ساختار آرشیف",
-    "status": "پیش‌نویس",
-    "updatedAt": "2026-11-12"
+    "id": "pi-0004",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "آب در هاون کوبیدن",
+    "meaning": {
+      "fa": "کار بیهوده و بی‌نتیجه انجام دادن.",
+      "en": "To do something pointless."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary-fa"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D8%A8%20%D8%AF%D8%B1%20%D9%87%D8%A7%D9%88%D9%86%20%DA%A9%D9%88%D8%A8%DB%8C%D8%AF%D9%86#Persian"
+  },
+  {
+    "id": "pi-0005",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آب دریا به لق لق سگ مردار نمی‌شود",
+    "meaning": {
+      "fa": "آدم بزرگ و پاک با گپ و کار آدم پست بی‌ارزش نمی‌شود.",
+      "en": "A great person is not spoiled by the insults of a lowly one."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0006",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آب را نادیده موزه از پا کشیدن خطاست",
+    "meaning": {
+      "fa": "پیش از دیدن و دانستن وضع، کاری را شروع نکن.",
+      "en": "Don't act before you know the situation."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0007",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آب رفته به جوی بر نمی‌گردد",
+    "meaning": {
+      "fa": "فرصت یا چیزی که از دست رفت دوباره برنمی‌گردد.",
+      "en": "What is gone cannot be brought back."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0008",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آب که از سر پرید چه یک نیزه چه صد نیزه",
+    "meaning": {
+      "fa": "وقتی کار از حد گذشت، کم و زیاد شدنش دیگر فرق نمی‌کند.",
+      "en": "Once things are past the limit, a little more or less makes no difference."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0009",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آدم بی‌کار یا غر شود یا بیمار",
+    "meaning": {
+      "fa": "بی‌کاری آدم را بدخوی یا مریض می‌سازد.",
+      "en": "Idleness makes a person either grumpy or sick."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0010",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آدم تنبل، عقل چهل وزیر را دارد",
+    "meaning": {
+      "fa": "آدم تنبل برای کار نکردن بهانه‌های زیرکانه زیاد می‌سازد.",
+      "en": "A lazy person is very clever at finding excuses not to work."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0011",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آدم دورغگو کم حافظه است",
+    "meaning": {
+      "fa": "دروغگو گپ‌های خود را یادش می‌رود و زود رسوا می‌شود.",
+      "en": "A liar forgets his own lies and gets caught."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0012",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آزموده را آزمودن خطاست",
+    "meaning": {
+      "fa": "کسی را که یک بار امتحان کردی و بد بود، دوباره امتحان نکن.",
+      "en": "Don't test again someone you have already tested and found lacking."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0013",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آسوده کسی که خر ندارد، از کاه و جوش خبر ندارد",
+    "meaning": {
+      "fa": "کسی که مسئولیت و دارایی ندارد، غم و دردسرش را هم ندارد.",
+      "en": "Whoever owns nothing has none of the worries that come with it."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0014",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آش مردها دیر پخته می‌شود",
+    "meaning": {
+      "fa": "کارهای بزرگ و درست وقت می‌گیرد، باید صبر کرد.",
+      "en": "Great things take time to get done."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0015",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آشپز که دوتا شد آش یا شور می‌شود یا بی نمک",
+    "meaning": {
+      "fa": "وقتی چند نفر در یک کار دستور بدهند، کار خراب می‌شود.",
+      "en": "Too many cooks spoil the broth."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0016",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ابله گفت و لوده باور کرد",
+    "meaning": {
+      "fa": "گپ بی‌معنی را یک نادان می‌گوید و یک ساده‌لوح باور می‌کند.",
+      "en": "A fool says something silly and a gullible person believes it."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0017",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اجل گرفته بمیرد نه بیمار سخت",
+    "meaning": {
+      "fa": "مرگ به وقت خودش می‌آید، نه به اندازه سختی مریضی.",
+      "en": "People die when their time comes, not because their illness is serious."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0018",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ارزان بی علت نیست، قیمت بی همت",
+    "meaning": {
+      "fa": "چیز ارزان معمولاً عیبی دارد و چیز خوب پول زیاد می‌خواهد.",
+      "en": "Cheap things have a reason to be cheap; good things cost more."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0019",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "از آدم بیکار خدا بیزار است",
+    "meaning": {
+      "fa": "خداوند آدم بی‌کار و تنبل را دوست ندارد.",
+      "en": "God dislikes an idle person."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0020",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "از بد بدتر اش توبه",
+    "meaning": {
+      "fa": "از چیزی که از بد هم بدتر است، باید دوری کرد؛ وضع بسیار خراب است.",
+      "en": "It is worse than bad; may God save us from it."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0021",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "از بی کفنی زنده ایم",
+    "meaning": {
+      "fa": "آن‌قدر فقیر هستیم که حتی پول کفن برای مردن نداریم؛ مجبوریم زنده بمانیم.",
+      "en": "We are so poor we can't even afford a shroud to die."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0022",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "از بید سیب گرفتن",
+    "meaning": {
+      "fa": "از کسی یا چیزی توقعی داشتن که اصلاً از آن ساخته نیست.",
+      "en": "Expecting something impossible, like getting apples from a willow tree."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0023",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "از تنگی چشم پیل معلوم شد، آنان که غنی ترند محتاج ترند",
+    "meaning": {
+      "fa": "گاهی پولدارترها از همه حریص‌تر و محتاج‌تر هستند.",
+      "en": "Often the richest people are the greediest."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0024",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "از جوانی تا پیری از پیری تا به کی",
+    "meaning": {
+      "fa": "آدم تا آخر عمر صبر و انتظار می‌کشد و هیچ‌وقت سیر نمی‌شود.",
+      "en": "A person keeps waiting and wanting from youth to old age, with no end."
+    },
+    "status": "needs-review",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0025",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "از حق تا ناحق چهار انگشت فاصله است",
+    "meaning": {
+      "fa": "فرق میان راست و دروغ، فرق دیدن و شنیدن است (فاصله چشم تا گوش).",
+      "en": "The gap between truth and falsehood is four fingers: the distance from eye to ear."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
   }
 ]

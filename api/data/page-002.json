@@ -1,34 +1,427 @@
 [
   {
-    "id": "PRJ-005",
-    "name": "راهنمای مهارت‌های دیجیتال",
-    "category": "آموزش",
-    "description": "مسیرهای یادگیری مهارت‌های پایه دیجیتال",
-    "status": "فعال",
-    "updatedAt": "2026-11-10"
+    "id": "pi-0026",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "از خیرات گل،خار آب می‌خورد",
+    "meaning": {
+      "fa": "به خاطر یک آدم خوب، آدم‌های بد هم از نعمت بهره می‌برند.",
+      "en": "Thanks to the flower, the thorn also gets water."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
   },
   {
-    "id": "PRJ-006",
-    "name": "فهرست ابزارهای آزاد",
-    "category": "فناوری",
-    "description": "ابزارهای متن‌باز و رایگان برای توسعه‌دهندگان",
-    "status": "فعال",
-    "updatedAt": "2026-11-08"
+    "id": "pi-0027",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "از دریا آب می‌بخشد",
+    "meaning": {
+      "fa": "کسی از مال دیگران یا از چیز فراوان سخاوت نشان می‌دهد.",
+      "en": "Being generous with something plentiful or not one's own."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
   },
   {
-    "id": "PRJ-007",
-    "name": "اطلاعات نمونه شهرها",
-    "category": "داده‌های عمومی",
-    "description": "چند رکورد ساختگی برای آزمایش قالب داده",
-    "status": "در حال توسعه",
-    "updatedAt": "2026-11-05"
+    "id": "pi-0028",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "از دل برود هر آنکه از دیده برفت",
+    "meaning": {
+      "fa": "وقتی کسی را نبینی، کم‌کم فراموشش می‌کنی.",
+      "en": "Out of sight, out of mind."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary-fa"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B2%20%D8%AF%D9%84%20%D8%A8%D8%B1%D9%88%D8%AF%20%D9%87%D8%B1%20%D8%A2%D9%86%DA%A9%D9%87%20%D8%A7%D8%B2%20%D8%AF%DB%8C%D8%AF%D9%87%20%D8%A8%D8%B1%D9%81%D8%AA#Persian"
   },
   {
-    "id": "PRJ-008",
-    "name": "فرهنگ اصطلاحات محلی",
-    "category": "فرهنگ",
-    "description": "نمونه‌ای از اصطلاحات و توضیحات چندزبانه",
-    "status": "پیش‌نویس",
-    "updatedAt": "2026-11-02"
+    "id": "pi-0029",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "از دل نرود هر آنکه از دیده برفت",
+    "meaning": {
+      "fa": "کسی را که دوست داری، حتی اگر دور باشد فراموش نمی‌کنی.",
+      "en": "Those we love stay in our heart even when far away."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary-fa"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B2%20%D8%AF%D9%84%20%D9%86%D8%B1%D9%88%D8%AF%20%D9%87%D8%B1%20%D8%A2%D9%86%DA%A9%D9%87%20%D8%A7%D8%B2%20%D8%AF%DB%8C%D8%AF%D9%87%20%D8%A8%D8%B1%D9%81%D8%AA#Persian"
+  },
+  {
+    "id": "pi-0030",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "از دوست نادان کَدَه دشمن دانا بهتر است",
+    "meaning": {
+      "fa": "دشمن عاقل از دوست نادان کمتر زیان می‌رساند.",
+      "en": "A wise enemy is better than a foolish friend."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0031",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "از صورت خوب کَدَه سیرت خوب بهتر است",
+    "meaning": {
+      "fa": "خوی و اخلاق خوب از روی زیبا مهم‌تر است.",
+      "en": "Good character is better than a good face."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0032",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "از عدالت او گرگ با میش یک‌جا آب می‌خورد",
+    "meaning": {
+      "fa": "آن‌قدر عادل است که ضعیف و زورمند در کنار هم در امن هستند.",
+      "en": "He is so just that the wolf and the sheep drink water together."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0033",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "از ماست که بر ماست",
+    "meaning": {
+      "fa": "بدبختی ما از کارهای خود ما است.",
+      "en": "Our troubles come from ourselves."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0034",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "از نو کیسه قرض مکن، قرض کردی خرج مکن",
+    "meaning": {
+      "fa": "از تازه‌پولدار قرض نگیر، و اگر گرفتی آن را بیهوده خرج نکن.",
+      "en": "Don't borrow from the newly rich, and if you do, don't waste it."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0035",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "از هزار خویش، یک همسایه بیش",
+    "meaning": {
+      "fa": "یک همسایه نزدیک از هزار خویشاوند دور به کار بیشتر می‌آید.",
+      "en": "A good neighbor is worth more than a thousand relatives."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0036",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "از کیسه خلیفه می‌بخشد",
+    "meaning": {
+      "fa": "کسی از مال دیگران بخشش می‌کند و خودش چیزی نمی‌دهد.",
+      "en": "Being generous with someone else's money."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0037",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "از یک دست صدا نمی‌برآید",
+    "meaning": {
+      "fa": "کار بزرگ با یک نفر نمی‌شود؛ همکاری لازم است.",
+      "en": "One hand alone cannot clap."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0038",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "الاو الاو به از پلو",
+    "meaning": {
+      "fa": "آرامی و آسودگی (یا ناز و نوازش) از غذای خوب بهتر است.",
+      "en": "Comfort and peace are better than a rich meal."
+    },
+    "status": "needs-review",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0039",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "املای نانوشته غلط ندارد",
+    "meaning": {
+      "fa": "کسی که کار نکند، اشتباه هم نمی‌کند؛ اشتباه بخشی از کار است.",
+      "en": "Only those who do nothing make no mistakes."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary-fa"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D9%84%D8%A7%DB%8C%20%D9%86%D8%A7%D9%86%D9%88%D8%B4%D8%AA%D9%87%20%D8%BA%D9%84%D8%B7%20%D9%86%D8%AF%D8%A7%D8%B1%D8%AF#Persian"
+  },
+  {
+    "id": "pi-0040",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اول برادریت ثابت کن، بعد ادعای ارث و میراث کن",
+    "meaning": {
+      "fa": "اول حق و جایگاه خود را ثابت کن، بعد چیزی طلب کن.",
+      "en": "Prove your claim first, then ask for your share."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0041",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اول بِچش، بعد بگو بی نمک است",
+    "meaning": {
+      "fa": "پیش از امتحان کردن چیزی، درباره‌اش قضاوت نکن.",
+      "en": "Try it first before you criticize it."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0042",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "اون ممه رو لولو برد",
+    "meaning": {
+      "fa": "آن فرصت از دست رفت و دیگر برنمی‌گردد.",
+      "en": "That ship has sailed."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary-fa"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D9%86%20%D9%85%D9%85%D9%87%20%D8%B1%D9%88%20%D9%84%D9%88%D9%84%D9%88%20%D8%A8%D8%B1%D8%AF#Persian"
+  },
+  {
+    "id": "pi-0043",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "با حلوا حلوا گفتن دهان شیرین نمی‌شود",
+    "meaning": {
+      "fa": "تنها با گپ زدن کاری انجام نمی‌شود؛ باید عمل کرد.",
+      "en": "Just saying 'sweets' doesn't make your mouth sweet; talk is not action."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0044",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "با لق‌لق سگ دریا مردار نمی‌شود",
+    "meaning": {
+      "fa": "آدم بزرگ و پاک با گپ و کار آدم پست بی‌ارزش نمی‌شود.",
+      "en": "A dog's lapping doesn't make the sea dirty; the great aren't harmed by the petty."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0045",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "با ماه نشینی ماه شوی با دیگ نشینی سیاه شوی",
+    "meaning": {
+      "fa": "همنشین خوب آدم را خوب و همنشین بد آدم را بد می‌سازد.",
+      "en": "Good company makes you good; bad company makes you bad."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0046",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "با نادان خاموشی کن",
+    "meaning": {
+      "fa": "با آدم نادان بحث نکن، خاموش ماندن بهتر است.",
+      "en": "Stay silent with a fool."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0047",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "با همه چیز بازی با ریش بابَه نیز بازی",
+    "meaning": {
+      "fa": "با همه چیز می‌شود شوخی کرد، اما با بزرگان و چیزهای جدی نه.",
+      "en": "You can joke about anything, but not with your father's beard (things deserving respect)."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0048",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "با پنبه سر بریدن",
+    "meaning": {
+      "fa": "کسی را آرام و با مهربانی ظاهری زیان رساندن.",
+      "en": "To harm someone gently and slyly, like cutting a throat with cotton."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0049",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "با یک گل بهار نمی‌شود",
+    "meaning": {
+      "fa": "با یک نشانه کوچک نمی‌شود نتیجه گرفت؛ یک کار خوب همه چیز را درست نمی‌کند.",
+      "en": "One flower doesn't make a spring."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0050",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بادنجان بد را بلا نمی‌زند",
+    "meaning": {
+      "fa": "آدم بد و بی‌ارزش معمولاً آسیب نمی‌بیند.",
+      "en": "Bad weeds never die; harm rarely touches the worthless."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
   }
 ]

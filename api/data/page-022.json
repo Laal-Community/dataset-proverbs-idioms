@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0526",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "درواغجن حافظه نلري",
+    "meaning": {
+      "fa": "دروغگو حافظه ندارد و گپ خود را فراموش می‌کند.",
+      "en": "A liar has no memory."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0527",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "درواغجن د خداى د ښمن دى",
+    "meaning": {
+      "fa": "دروغگو دشمن خداست.",
+      "en": "A liar is God's enemy."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0528",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "درواغجن دي درواغ وايي، رښتيا گوى دي قياس پرکوي",
+    "meaning": {
+      "fa": "بگذار دروغگو دروغ بگوید، آدم راستگو باید با عقل خود قضاوت کند.",
+      "en": "Let the liar lie; the honest should judge with reason."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0529",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "درواغجن دې دروغ وايي عاقل دې قياس کوي",
+    "meaning": {
+      "fa": "دروغگو دروغ بگوید، آدم عاقل خودش فکر و قضاوت می‌کند.",
+      "en": "Let the liar lie; the wise will judge for themselves."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0530",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "درياب د سپي په خوله نه مردارېږي",
+    "meaning": {
+      "fa": "آدم بزرگ و پاک با گپ آدم پست خراب نمی‌شود.",
+      "en": "A river isn't polluted by a dog's mouth."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0531",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دعا دولي قبلېږي، يا د ناولي",
+    "meaning": {
+      "fa": "دعای آدم نیک یا آدم مظلوم و بیچاره زودتر قبول می‌شود.",
+      "en": "The prayer of a holy person or of a wronged, poor person is answered."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0532",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دغولو منگى د نورو پر سر مه چپه کوه",
+    "meaning": {
+      "fa": "عیب و گناه خود را به گردن دیگران نینداز.",
+      "en": "Don't pour your own filth on other people's heads."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0533",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دقاضي خپل بد تر غوږو وه، نورو ته يې نصيحت کاوه",
+    "meaning": {
+      "fa": "کسی که خودش پر از عیب است، به دیگران نصیحت می‌کند.",
+      "en": "The judge was full of faults himself, yet he lectured others."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0534",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دنيا يو په بله ده",
+    "meaning": {
+      "fa": "کارهای دنیا به هم بسته است؛ هر کار جوابی دارد.",
+      "en": "The world works give-and-take; everything depends on something else."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0535",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دنيا په اميد خوړل کېږي",
+    "meaning": {
+      "fa": "زندگی با امید پیش می‌رود.",
+      "en": "People live in this world on hope."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0536",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دنيا چې ډيره سي، و زړه ته تيره سي",
+    "meaning": {
+      "fa": "وقتی مال دنیا زیاد شود، دل آدم سنگین و پر غم می‌شود.",
+      "en": "When worldly wealth grows, it becomes a weight on the heart."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0537",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دوران، پر هر گوروان",
+    "meaning": {
+      "fa": "روزگار نوبتی است و به هر کس نوبتش می‌رسد.",
+      "en": "Fortune turns, and everyone gets a turn."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0538",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دوست به دي و ژړوي، د ښمن به دي و خندوي",
+    "meaning": {
+      "fa": "دوست حقیقت تلخ را می‌گوید و دشمن با چاپلوسی خوشت می‌سازد.",
+      "en": "A friend will make you cry with truth; an enemy will make you laugh with flattery."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0539",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دوست به دې وژړوي، دښمن به دې وخندوي",
+    "meaning": {
+      "fa": "دوست راست را می‌گوید حتی اگر تلخ باشد، دشمن تو را با گپ شیرین فریب می‌دهد.",
+      "en": "A friend makes you cry with truth, an enemy makes you laugh."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0540",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دوست ته حال وايه دښمن ته لاپې",
+    "meaning": {
+      "fa": "درد دل خود را به دوست بگو، و پیش دشمن خود را قوی نشان بده.",
+      "en": "Tell your friend your troubles and show your enemy confidence."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0541",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دوست ته حال وايه، د ښمن ته لاپي",
+    "meaning": {
+      "fa": "حال واقعی‌ات را به دوست بگو، اما پیش دشمن خود را قوی نشان بده.",
+      "en": "Tell your friend your real state; tell your enemy big talk."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0542",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دوست په راحت او سختۍ کې تجربه کړه",
+    "meaning": {
+      "fa": "دوست را هم در خوشی و هم در سختی امتحان کن.",
+      "en": "Test a friend in both good times and hard times."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0543",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دوستي د سلو کالو لار ده",
+    "meaning": {
+      "fa": "دوستی چیز دوامدار است و باید عمرها نگهش داشت.",
+      "en": "Friendship is a road of a hundred years."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0544",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دومره خوږ مه شه چې عالم دې وخوري او دومره تريخ مه شه چې عالم دې وغورځوي",
+    "meaning": {
+      "fa": "نه زیاد نرم باش که از تو سوءاستفاده کنند، نه زیاد سخت که از تو دور شوند.",
+      "en": "Don't be so sweet that you get eaten, nor so bitter that you get spat out."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0545",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دومره ښه مکوه چې پرې ستومانه شې",
+    "meaning": {
+      "fa": "آنقدر خوبی نکن که خودت خسته و بیچاره شوی.",
+      "en": "Don't do so much good that it wears you out."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0546",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دومره ښه وکه، چې د بدو توان يې درسره وي",
+    "meaning": {
+      "fa": "خوبی کن، اما آن‌قدر قوی باش که بتوانی جلوی بدی را هم بگیری.",
+      "en": "Be good, but be strong enough to stand up to the bad."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0547",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دونه يې هغه مړى نه وو، لکه ژوندو چې پسي ژړل",
+    "meaning": {
+      "fa": "مردم بعد از مرگ کسی او را بیشتر از آن‌چه بود تعریف می‌کنند.",
+      "en": "The dead man was never as good as the living mourn him to be."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0548",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دوه وروڼه، دريم حساب",
+    "meaning": {
+      "fa": "حتی بین برادرها هم حساب و کتاب باید روشن باشد.",
+      "en": "Two brothers, but the accounts stay separate."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0549",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دوه وږي چين په يوه وټ کې نه سره چلېږي",
+    "meaning": {
+      "fa": "دو آدم پرمدعا یا هم‌رقیب در یک جا با هم نمی‌سازند.",
+      "en": "Two such rivals cannot get along in one place."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0550",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دوه پک، هغه هم سره ورک",
+    "meaning": {
+      "fa": "دو آدم بی‌کاره که با هم یک‌جا شوند، هر دو گم و بی‌اثر می‌شوند.",
+      "en": "Two useless ones together, and both are lost."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0451",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ليوني ډول بې صرفي وي",
+    "meaning": {
+      "fa": "آدم بی‌عقل مال و فرصت را بی‌جا مصرف می‌کند.",
+      "en": "A madman beats the drum wastefully; a fool wastes what he has."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0452",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د مرور برخه، کونه ور خوري",
+    "meaning": {
+      "fa": "کسی که قهر کند، سهم خود را از دست می‌دهد.",
+      "en": "The one who sulks loses his share."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0453",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د مسافر د ورځو مه پوښته، د خير يې پوښته",
+    "meaning": {
+      "fa": "از مسافر نپرس چند روز می‌ماند، از احوال و خیریتش بپرس.",
+      "en": "Don't ask a traveller how long he'll stay; ask how he is."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0454",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د مستۍ ميچن ده، چپه گرځي",
+    "meaning": {
+      "fa": "وقتی آدم مست غرور یا خوشی باشد، کارهایش برعکس پیش می‌رود.",
+      "en": "When one is drunk with pride, the mill turns the wrong way."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0455",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د مشرانو خبره د کاڼي کرښه ده",
+    "meaning": {
+      "fa": "گپ بزرگان محکم است و پاک نمی‌شود.",
+      "en": "The word of elders is like a line carved in stone."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0456",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "د ملا صاحب من يې پوره نه کړ",
+    "meaning": {
+      "fa": "آدم طمع‌کار هیچ وقت راضی نمی‌شود.",
+      "en": "He could never fill the mullah's measure; a greedy person is never satisfied."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0457",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د موزي د نيا، غازي خوري",
+    "meaning": {
+      "fa": "مال آدم خسیس را آخر دیگران می‌خورند.",
+      "en": "The miser's wealth is eaten by someone else."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0458",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "د ميلمه جواب پاتى دى",
+    "meaning": {
+      "fa": "جواب و حق مهمان هنوز ادا نشده است.",
+      "en": "The guest's due is still unpaid."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0459",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "د مچ کونه، د کاچوغي لاستى",
+    "meaning": {
+      "fa": "چیزی بسیار کوچک و بی‌ارزش.",
+      "en": "Something tiny and worthless."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0460",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د مچه سره سيلاوه مه گرځوه",
+    "meaning": {
+      "fa": "برای کار کوچک، جنجال و مشکل بزرگ درست نکن.",
+      "en": "Don't bring a flood along for a fly; don't make a big trouble over a small thing."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0461",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د مېږو چو پاني د شرمښ په لاس مه ورکوه",
+    "meaning": {
+      "fa": "آدم ضعیف و بی‌دفاع را به دست زورگو نسپار.",
+      "en": "Don't hand the weak over to a dangerous one."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0462",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د مېږي چې اجل پوره سي په الوتلو پيل وکړي",
+    "meaning": {
+      "fa": "وقتی کسی به کارهای بزرگ‌تر از توانش دست بزند، به نابودی نزدیک است.",
+      "en": "When an ant's death is near, it grows wings and starts to fly."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0463",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د نر ميړه، پور وړى دى",
+    "meaning": {
+      "fa": "برای مرد کاری و همت‌دار، قرض بار سنگینی نیست؛ زود ادایش می‌کند.",
+      "en": "To a real man, debt is a small thing; he pays it off."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0464",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د نن کار سبا ته مه پرېږ ده",
+    "meaning": {
+      "fa": "کار امروز را به فردا نینداز.",
+      "en": "Don't leave today's work for tomorrow."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0465",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د نه زويه مينه نه پاتېږي، د سپي زويه پاتېږي",
+    "meaning": {
+      "fa": "محبت به کسی که از خود آدم نیست، دوام نمی‌کند.",
+      "en": "Love for someone not truly your own does not last."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0466",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د نيا د زړه سره ښه ده",
+    "meaning": {
+      "fa": "دنیا وقتی خوب است که دل آدم خوش و آرام باشد.",
+      "en": "The world is good when your heart is content."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0467",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د نيا هيچا نده پاى کړې",
+    "meaning": {
+      "fa": "هیچ‌کس در دنیا همیشه نمی‌ماند.",
+      "en": "No one has lived the world to its end; no one stays forever."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0468",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د نيا چې راتله ځاى ورکوه، چې تله لار ورکوه",
+    "meaning": {
+      "fa": "وقتی دولت می‌آید قبولش کن و وقتی می‌رود به آن نچسب.",
+      "en": "When fortune comes, make room for it; when it leaves, let it go."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0469",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د هغه چا مه بيرېږه چې د خداىه بيرېږي، د هغه چا و بيرېږه چې د خدايه نه بيرېږي",
+    "meaning": {
+      "fa": "از کسی که از خدا می‌ترسد نترس؛ از کسی بترس که از خدا نمی‌ترسد.",
+      "en": "Don't fear the one who fears God; fear the one who doesn't."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0470",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د واده او گور شپه نه په کور کېږي",
+    "meaning": {
+      "fa": "بعضی چیزها مثل عروسی و مرگ حتمی است و آدم را از خانه بیرون می‌برد.",
+      "en": "Wedding night and grave night aren't spent at home; some things are certain."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0471",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ورغومي تڼاکه مرغلره ده",
+    "meaning": {
+      "fa": "برای کسی که چیزی ندیده، یک چیز کم‌ارزش هم قیمتی است.",
+      "en": "To someone who knows little, a small thing looks like a pearl."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0472",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ورغوي تڼاکه ملغلره ده",
+    "meaning": {
+      "fa": "زحمت و کار دست، مثل مروارید با ارزش است.",
+      "en": "A blister on the palm is a pearl; hard work is precious."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0473",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د وطنه ووزه .، دنرخه يې مه وزه",
+    "meaning": {
+      "fa": "اگر از وطن هم بروی، رسم و رواج آن را فراموش نکن.",
+      "en": "Leave your homeland if you must, but don't leave its customs."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0474",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ولي، د ميوې هيله مه کوه",
+    "meaning": {
+      "fa": "از آدم یا چیز بی‌فایده انتظار فایده نداشته باش.",
+      "en": "Don't expect fruit from a willow tree."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0475",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "د وږي سترگي په سترخوان کې وي",
+    "meaning": {
+      "fa": "آدم گرسنه همیشه چشمش به دسترخوان است.",
+      "en": "A hungry man's eyes are always on the tablecloth."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

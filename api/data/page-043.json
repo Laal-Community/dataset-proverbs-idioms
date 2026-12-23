@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-1051",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي مشر يې غمبر ( قمبر) وي، اختر يې ماځيگر وي",
+    "meaning": {
+      "fa": "وقتی بزرگ یک گروه بی‌پروا باشد، همه کارها دیر و خراب می‌شود.",
+      "en": "If the leader is careless, even the Eid prayer happens in the evening."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1052",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي ملا وايي هغه کوه، چې ملا يې کوي هغه مه کوه",
+    "meaning": {
+      "fa": "به نصیحت ملا گوش کن، اما از کارهای بدش پیروی نکن.",
+      "en": "Do what the mullah says, not what the mullah does."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1053",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي مور ميره سي، پلار پلندر سي",
+    "meaning": {
+      "fa": "وقتی مادر دوباره شوهر کند، کسی به اولادها توجه نمی‌کند.",
+      "en": "When the mother remarries, the children lose their care."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1054",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي مړ سو، نو پړ سو",
+    "meaning": {
+      "fa": "وقتی کسی بمیرد یا برود، همه تقصیرها را به گردن او می‌اندازند.",
+      "en": "Once someone is dead, he gets blamed for everything."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1055",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي مړونه وي، هلته کورونه وي",
+    "meaning": {
+      "fa": "مردم همان جایی خانه می‌سازند که مرده‌ها و بزرگانشان دفن هستند.",
+      "en": "Where the graves are, there the homes are; people stay where their ancestors lie."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1056",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي نر يې په چارښاخه راوړي، ښځه يې په جارو کې وړي",
+    "meaning": {
+      "fa": "مرد با زحمت زیاد می‌آورد و زن بی‌فکر آن را برباد می‌دهد.",
+      "en": "What the husband brings in with a pitchfork, the wife sweeps out with a broom."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1057",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي نه لرې سړي، مه کورت خوره مه غوړي",
+    "meaning": {
+      "fa": "اگر پشت و پناه نداری، از خوشی و نعمت هم بی‌بهره هستی.",
+      "en": "If you have no men to back you, you'll eat neither qurut nor ghee."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1058",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي نه پوهېږي ځوان مال کوه",
+    "meaning": {
+      "fa": "جوان نادان مال و پول را برباد می‌دهد.",
+      "en": "An ignorant young man wastes wealth."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1059",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي نه کار په هغه دي څه کار",
+    "meaning": {
+      "fa": "با آدم بی‌کار و بی‌مصرف کاری نداشته باش.",
+      "en": "Have nothing to do with someone who does no work."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1060",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي نه کوي حبيب،څه به وکي خوار طبيب",
+    "meaning": {
+      "fa": "اگر خدا شفا ندهد، داکتر هم کاری کرده نمی‌تواند.",
+      "en": "If God doesn't heal, what can a poor doctor do?"
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1061",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي نې خورې، ولاکې تمامه کې",
+    "meaning": {
+      "fa": "کاری را که شروع کردی، تا آخر تمام کن.",
+      "en": "If you start eating it, finish all of it; complete what you begin."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1062",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي و دي خوړ نعمت، بيا ادا کړه شکريت",
+    "meaning": {
+      "fa": "وقتی از نعمتی استفاده کردی، شکر آن را به جا بیاور.",
+      "en": "Once you've enjoyed a blessing, give thanks for it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1063",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي وخت د ښکار سي تازي غول ونيسي",
+    "meaning": {
+      "fa": "درست در وقت ضرورت، آدم یا وسیله کار نمی‌دهد.",
+      "en": "Right at hunting time, the hound needs to relieve itself; things fail when you need them most."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1064",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي ورور يې نه کړې پر سپور بې نه کړې",
+    "meaning": {
+      "fa": "به کسی که اعتماد نداری، قدرت و اختیار نده.",
+      "en": "If you can't make him your brother, don't put him on a horse; don't empower someone you can't trust."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1065",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي ولاړ سې ولاړ سي، بير ته به د لالاو سپيره ته راسې",
+    "meaning": {
+      "fa": "هر قدر هم دور بروی، آخر به خانه و خانوادهٔ خود برمی‌گردی.",
+      "en": "Go wherever you like, you'll come back to your family in the end."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1066",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي ولري سړي، هم به کورت خورې هم غوړي",
+    "meaning": {
+      "fa": "اگر پشت و پناه داشته باشی، زندگی‌ات خوب و پربرکت می‌شود.",
+      "en": "If you have men to back you, you'll eat both qurut and ghee."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1067",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي وې غواړې په خوله، نو وبې خورې په څه؟",
+    "meaning": {
+      "fa": "وقتی با گپ می‌توانی کارت را پیش ببری، به زور و دعوا ضرورت نیست.",
+      "en": "If you can get it just by asking, why do it any other way?"
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1068",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي وې نه خورې پر سر، په څه به سې خبر",
+    "meaning": {
+      "fa": "تا آدم خودش سختی نبیند، درس نمی‌گیرد.",
+      "en": "Unless you get hit on the head, how will you learn?"
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1069",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي يو لور يې تر ملا وي، نه ځيني رغېږي",
+    "meaning": {
+      "fa": "کسی که دختر بی‌شوی در خانه دارد، همیشه پریشان است.",
+      "en": "Someone with an unmarried daughter at home never stops worrying."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1070",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي يوه دانه خاوري شي، سل پيدا شي",
+    "meaning": {
+      "fa": "از یک قربانی و زحمت کوچک، فایدهٔ زیاد پیدا می‌شود.",
+      "en": "When one seed goes into the soil, a hundred grow."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1071",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي يې ټينگه اراده وي، تل په غم کې مستانه وي",
+    "meaning": {
+      "fa": "کسی که ارادهٔ محکم دارد، در سختی هم دلش خوش است.",
+      "en": "Someone with firm will stays cheerful even in sorrow."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1072",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "چي پر ما وار راغى، د هاخوا يې پلار راغى",
+    "meaning": {
+      "fa": "درست وقتی نوبت من رسید، کار خراب شد.",
+      "en": "Just when my turn came, everything went wrong."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1073",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي پلار يې بړيڅ نه وي، زوى يې نه فتح خان کېږي",
+    "meaning": {
+      "fa": "اگر پدر لایق نباشد، پسر هم بزرگ و نامدار نمی‌شود.",
+      "en": "If the father is no one, the son won't become a great man."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1074",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي په بازار کې دي خوراک ښور وا وي، نو کور ته به څه خورې",
+    "meaning": {
+      "fa": "کسی که بیرون همه چیز را خرج کند، برای خانه چیزی نمی‌ماند.",
+      "en": "If you spend it all in the bazaar, what will you eat at home?"
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1075",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي په خندا کې خورې، نو يې خوره",
+    "meaning": {
+      "fa": "چیزی که با خوشی و رضایت به دست می‌آید، آن را بخور و قدر کن.",
+      "en": "What you can eat with a smile, eat it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

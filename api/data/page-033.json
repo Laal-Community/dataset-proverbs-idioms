@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0801",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ناحقه خبره د څا ډبره ده",
+    "meaning": {
+      "fa": "گپ ناحق مثل سنگی است که در چاه بیفتد؛ ضررش می‌ماند و پس گرفته نمی‌شود.",
+      "en": "An unjust word is a stone thrown into a well; it can't be taken back."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0802",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ناحقه سر و دار ته نه ځي",
+    "meaning": {
+      "fa": "آدم بی‌گناه آخر نجات پیدا می‌کند.",
+      "en": "An innocent head doesn't go to the gallows."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0803",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ناخبره د مرکې ليوه دى",
+    "meaning": {
+      "fa": "آدم بی‌خبر در مجلس بی‌جا گپ می‌زند و ضرر می‌رساند.",
+      "en": "An uninformed person is a danger in a gathering."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0804",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "ناسته يمه ستا سره، زړه مې په کندو کې دى، واوا گوخانې",
+    "meaning": {
+      "fa": "جسمش پیش توست، ولی فکر و دلش جای دیگر است.",
+      "en": "I'm sitting with you, but my heart is elsewhere."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0805",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نان ما به او دو شا",
+    "meaning": {
+      "fa": "زحمت از ما، فایده از دیگری.",
+      "en": "We do the work, someone else gets the benefit."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0806",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ناوخته ميلمه پرځان تاوان دى",
+    "meaning": {
+      "fa": "مهمانی که دیر برسد، خودش ضرر می‌کند و از خوراک بی‌نصیب می‌ماند.",
+      "en": "A late guest only harms himself."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0807",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ناوسه پر تړلي سخندر پهلوان دى",
+    "meaning": {
+      "fa": "کسی که فقط بر آدم بی‌دفاع و بسته دلیری می‌کند.",
+      "en": "He's a hero only against someone who is tied up."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0808",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ناوې چې په ځان ښآيسته نه وي، د مور او پلار ښايست بې څه کې ؟",
+    "meaning": {
+      "fa": "خوبی و ارزش هر کس به خودش است، نه به نام و نشان خانواده‌اش.",
+      "en": "If the bride isn't beautiful herself, her parents' beauty won't help."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0809",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نر هغه ده چي كټي گپي وهي",
+    "meaning": {
+      "fa": "مرد واقعی کسی است که کار سخت را انجام بدهد، نه فقط گپ بزند.",
+      "en": "A real man is the one who does the hard work."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0810",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نمر په گوته نه پټيږي",
+    "meaning": {
+      "fa": "حقیقت را نمی‌شود پنهان کرد.",
+      "en": "You cannot hide the sun with a finger."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0811",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نن پر ما، سبا پر تاده",
+    "meaning": {
+      "fa": "امروز مصیبت به سر من است، فردا ممکن است به سر تو بیاید.",
+      "en": "Today it's me, tomorrow it's you."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0812",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نه تا څه راته کښېښوول، نه ما څه پکښي پريښودل",
+    "meaning": {
+      "fa": "هیچ کدام به دیگری چیزی بدهکار نیستیم؛ حساب برابر است.",
+      "en": "You gave me nothing and I left nothing; we're even."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0813",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نه د دين شو او نه د سادين",
+    "meaning": {
+      "fa": "نه دنیا را به دست آورد و نه آخرت را.",
+      "en": "He lost both: neither this world nor the next."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0814",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نه دي د کلالۍ کړه، نه د مالدارۍ",
+    "meaning": {
+      "fa": "نه این کار را درست انجام دادی و نه آن کار را.",
+      "en": "You did neither the potter's job nor the herder's; you failed at both."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0815",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نه دي کلاله کړه، نه دي مالداره",
+    "meaning": {
+      "fa": "نه این کار را درست انجام دادی و نه آن کار را.",
+      "en": "You were neither a good potter nor a good herder; you failed at both."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0816",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نه منه اوړه يې را يوه پتيره کړه",
+    "meaning": {
+      "fa": "از چیز زیاد، فایدهٔ بسیار کم گرفت.",
+      "en": "From a whole load of flour he made only one small bread."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0817",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نه مو وکړې بړبکۍ، نه مو شکي کړې لکۍ",
+    "meaning": {
+      "fa": "نه کار کردی و نه خوش‌خدمتی؛ هیچ فایده‌ای نرساندی.",
+      "en": "You neither worked nor pleased anyone; you were no use at all."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0818",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نه هو او نه برهو مه سه",
+    "meaning": {
+      "fa": "بی‌تصمیم نباش؛ یا بگو بلی یا بگو نی.",
+      "en": "Don't be neither yes nor no; make up your mind."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0819",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "نه څه مات، نه څه توى",
+    "meaning": {
+      "fa": "هیچ ضرری نرسیده و همه چیز سالم است.",
+      "en": "Nothing broken, nothing spilled; no harm done."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0820",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نه چا پوښته، نه چا گاڼه، دى د خودو گډيده",
+    "meaning": {
+      "fa": "کسی او را نخواسته، ولی خودش بی‌جا خود را پیش می‌اندازد.",
+      "en": "No one asked or counted him, yet he dances on his own."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0821",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نور ټوله يې پرېږده، پرگوزاوڼ يې لرگي کښېږده",
+    "meaning": {
+      "fa": "کارهای دیگر را بگذار و به اصل کار بپرداز.",
+      "en": "Leave all the rest and deal with the main thing."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0822",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نوره ټوله گډوډي، پکت د سخط د ملا لاچي",
+    "meaning": {
+      "fa": "همه چیز درهم و برهم است و فقط یک چیز کوچک مرتب است.",
+      "en": "Everything else is a mess, only one small thing is in order."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0823",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "نوش! خر دباره سره",
+    "meaning": {
+      "fa": "طعنه به کسی که با بار و دردسر خودش مانده است.",
+      "en": "Enjoy it! said mockingly to someone stuck with their burden."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0824",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نوم د نامه نه پري کېږي",
+    "meaning": {
+      "fa": "نام و نسب آدم از اصلش جدا نمی‌شود.",
+      "en": "A name can't be cut off from its origin."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0825",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نوم زما، گوتي پردۍ",
+    "meaning": {
+      "fa": "نامش به من است، ولی اختیار و فایده‌اش دست دیگری.",
+      "en": "The name is mine, but the control is someone else's."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

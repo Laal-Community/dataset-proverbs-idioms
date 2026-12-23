@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0176",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "یک روز دیدی دوست، روز دیگر دیدی برادر",
+    "meaning": {
+      "fa": "با رفت‌وآمد، آشنا دوست و دوست مثل برادر می‌شود.",
+      "en": "Meet once, a friend; meet again, a brother."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0177",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "یک سو گندم تر است، یک سو آسیاب کند است",
+    "meaning": {
+      "fa": "وقتی از هر طرف مشکل باشد، کار پیش نمی‌رود.",
+      "en": "The wheat is wet and the mill is blunt: problems on every side."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0178",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "یک نه صد آسان، یک بله صد مشکل",
+    "meaning": {
+      "fa": "«نه» گفتن یک بار سختی دارد، اما «بله» گفتن دردسرهای زیاد می‌آورد.",
+      "en": "One 'no' brings one difficulty, one 'yes' brings a hundred."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0179",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "یکی بود یکی نبود",
+    "meaning": {
+      "fa": "شروع قصه‌ها است، یعنی روزی روزگاری.",
+      "en": "Once upon a time."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary-fa"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%DB%8C%DA%A9%DB%8C%20%D8%A8%D9%88%D8%AF%20%DB%8C%DA%A9%DB%8C%20%D9%86%D8%A8%D9%88%D8%AF#Persian"
+  },
+  {
+    "id": "pi-0180",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "((ميم )) زورما، ټوله يې زما",
+    "meaning": {
+      "fa": "آدم خودخواه همه چیز را مال خود می‌داند.",
+      "en": "A selfish person says everything is his."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0181",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "(فيل مرغ ) غوندي مه سه چې د بار په وخت کې ځان (مرغ) او د اذان په وخت کې ځان ( فيل ) گڼي",
+    "meaning": {
+      "fa": "مثل شترمرغ نباش که وقت کار خود را چیز دیگر نشان می‌دهد تا از زیر مسئولیت فرار کند.",
+      "en": "Don't be like the ostrich that pretends to be something else whenever there is a duty to do."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0182",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "- اجل چې راشي وخت نه غواړي",
+    "meaning": {
+      "fa": "وقتی مرگ بیاید، مهلت نمی‌دهد.",
+      "en": "When death comes, it gives no extra time."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0183",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آس شيشني،خر رايي، غاتره نوري بلاوي وايي",
+    "meaning": {
+      "fa": "هر کس گپ خود را می‌زند و کسی به کسی گوش نمی‌دهد.",
+      "en": "The horse neighs, the donkey brays, the mule says something else: everyone has their own tune."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0184",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آس که ټکنى دى، ميدان يې لنډ دى",
+    "meaning": {
+      "fa": "برای کسی که توانا است، راه دراز هم کوتاه می‌شود.",
+      "en": "For a strong horse the field is short; for the capable, tasks are easy."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0185",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "آسان يې نالول چنگښو هم پښې پورته کړې",
+    "meaning": {
+      "fa": "آدم کوچک بی‌جا از بزرگان تقلید می‌کند.",
+      "en": "Seeing horses being shod, the frogs raised their feet too: foolish imitation."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0186",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "آفرين دي پر انا سي چې د نو غړکو څخه يې يوه غړکه پخه کړه",
+    "meaning": {
+      "fa": "با طعنه از کسی تعریف می‌کنند که از چیزهای زیاد نتیجه بسیار کم گرفته.",
+      "en": "Ironic praise for someone who used a lot to produce very little."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0187",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "آفرين دي پر انا سي چې د نوپوستکو څخه يې يوه غړکه پخه کړه",
+    "meaning": {
+      "fa": "با طعنه از کسی تعریف می‌کنند که از چیزهای زیاد نتیجه بسیار کم گرفته.",
+      "en": "Ironic praise for someone who used a lot to produce very little."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0188",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اختيار ستا خولۍ دي خپله، کې پر سر اېږدې کې پر کونه ( تله )",
+    "meaning": {
+      "fa": "اختیار با خودت است؛ هر طور که می‌خواهی انجام بده.",
+      "en": "It's your choice: your cap, wear it on your head or wherever you like."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0189",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اسل ختا نه لري، کمسل وفا نه لري",
+    "meaning": {
+      "fa": "آدم با اصل و نسب خوب خطا نمی‌کند، آدم بی‌اصل وفا ندارد.",
+      "en": "A noble person doesn't betray; a lowly one has no loyalty."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0190",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "اسمان يې تلتک، مځکه يې کراسته ده",
+    "meaning": {
+      "fa": "جایی بسیار سخت و ناامید که از هیچ طرف کمک نیست.",
+      "en": "A hopeless place, hard above and below."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0191",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "اسپکى نه يم، اخيستى يې يم",
+    "meaning": {
+      "fa": "من ارزان و بی‌ارزش نیستم؛ مرا با بها گرفته‌اند.",
+      "en": "I'm not some cheap thing; I was bought at a price."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0192",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اصيل ته اشاره، كم اصل ته متروكه",
+    "meaning": {
+      "fa": "آدم نجیب با اشاره می‌فهمد، اما آدم پست با چوب.",
+      "en": "A hint is enough for the noble; the low need a stick."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0193",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "الا بلا، به گردن ملا",
+    "meaning": {
+      "fa": "همه بلا و گناه را به گردن یک نفر انداختن.",
+      "en": "All troubles on the mullah's neck: blaming one person for everything."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0194",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "انا مړه سوه او تبه يې وشکيده",
+    "meaning": {
+      "fa": "مشکل حل شد، اما به بدترین شکل.",
+      "en": "Grandmother died and her fever broke: the problem ended in the worst way."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0195",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "انتظار تر قتل بتره دى",
+    "meaning": {
+      "fa": "انتظار کشیدن از هر سختی بدتر است.",
+      "en": "Waiting is worse than death."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0196",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "انسان تر کاڼي کلک تر گل نازک دى",
+    "meaning": {
+      "fa": "انسان گاهی از سنگ سخت‌تر و گاهی از گل نازک‌تر است.",
+      "en": "A person is harder than stone and more delicate than a flower."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0197",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "انسان ته خبره خره ته لرگئ",
+    "meaning": {
+      "fa": "آدم با گپ می‌فهمد، اما نادان فقط با چوب.",
+      "en": "A word is enough for a person; a donkey needs a stick."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0198",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "انسان د کاله خوښ ښه دى نه د ميلمانه",
+    "meaning": {
+      "fa": "آدم خوب کسی است که اهل خانه از او راضی باشند، نه فقط مهمان‌ها.",
+      "en": "A good person is one whom his family likes, not just guests."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0199",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "انسان له خطا خالي نه دى",
+    "meaning": {
+      "fa": "هر انسان اشتباه می‌کند.",
+      "en": "To err is human."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0200",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "انسان په کار نه کم اصل کېږي",
+    "meaning": {
+      "fa": "کار کردن هیچ کس را کوچک و بی‌آبرو نمی‌سازد.",
+      "en": "Work doesn't make anyone lowly."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

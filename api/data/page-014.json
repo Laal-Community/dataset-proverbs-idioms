@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0326",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خره ته دي خداى ښکر نه ور کوي، که نه دغويو نسونه به څيري کړي",
+    "meaning": {
+      "fa": "خدا به آدم بد قدرت نمی‌دهد، ورنه به همه آزار می‌رساند.",
+      "en": "God doesn't give the donkey horns, or it would gore the cows."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0327",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خره ته يا سکوت دى يا متار",
+    "meaning": {
+      "fa": "آدم نادان فقط با زور یا بی‌اعتنایی به راه می‌آید.",
+      "en": "With a donkey it's either silence or the stick."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0328",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خزانې په خرابو کې دي",
+    "meaning": {
+      "fa": "چیزهای باارزش گاهی در جاهای ساده و خراب پیدا می‌شوند.",
+      "en": "Treasures lie in ruins."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0329",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خط له ټکي شروع کېږي",
+    "meaning": {
+      "fa": "هر کار بزرگ از یک قدم کوچک شروع می‌شود.",
+      "en": "Writing starts with a dot; big things start small."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0330",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خو نه که مو وسوه، ديوالونه يې پاخه سوه",
+    "meaning": {
+      "fa": "گاهی از ضرر و نقصان هم فایده‌ای بیرون می‌آید.",
+      "en": "We got burned, but the walls got baked hard; a loss with a benefit."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0331",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خوار تلتک نه وو ليدلى، چې پيدا يې کى تر څاښته پکښي بيده وو",
+    "meaning": {
+      "fa": "آدمی که چیزی ندیده، وقتی به چیزی برسد زیاده‌روی می‌کند.",
+      "en": "The poor man had never seen a bowl; when he got one he slept in it till noon."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0332",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خوار ته يې ويل څه دي کم دي ؟ هغه ويل اوبۀ او لرگي، ويل دا مسکين که خداى کړې دا بېغيرته نو چا کړې ؟",
+    "meaning": {
+      "fa": "فقر را خدا داده، اما تنبلی و بی‌غیرتی کار خود آدم است.",
+      "en": "Poverty may come from God, but laziness is your own doing."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0333",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خوار سړى ابلک يې سپى هغه هم خر وړى",
+    "meaning": {
+      "fa": "بر سر آدم بیچاره، مصیبت پشت مصیبت می‌آید.",
+      "en": "For a poor man, even his dog causes trouble; misfortune piles up."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0334",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "خواره سې مکاري، هم جنگ کوې هم ژاړې",
+    "meaning": {
+      "fa": "کسی که هم دعوا می‌کند و هم گریه و شکایت.",
+      "en": "Poor muleteer, you both pick a fight and cry about it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0335",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خواړه د رنگه خوړل کېږي",
+    "meaning": {
+      "fa": "اول ظاهر و رنگ چیز به چشم می‌آید، بعد مزه‌اش.",
+      "en": "Food is eaten with the eyes first; looks matter."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0336",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خوريي د ماما د ميني د ښمن دى",
+    "meaning": {
+      "fa": "بعضی وقت‌ها نزدیک‌ترین خویشاوند، دشمن خوشی آدم می‌شود.",
+      "en": "The sister's son is the enemy of his uncle's affection."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0337",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "خوله يې د سوي شخوند وهي د اوښ",
+    "meaning": {
+      "fa": "کسی که بیهوده گپ را تکرار می‌کند یا تقلید دیگران را درمی‌آورد.",
+      "en": "Someone who keeps chewing over things pointlessly or copies others."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0338",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خوښه ستا که ما کوې، که لالا کوې، که ما",
+    "meaning": {
+      "fa": "اختیار با توست، هر تصمیمی که بگیری.",
+      "en": "It's your choice whatever you decide."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0339",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "خير خلاص، غاړه وتلې",
+    "meaning": {
+      "fa": "از یک مشکل یا کار سخت خلاص شدن.",
+      "en": "Good riddance, I'm free of it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0340",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپل حق د زمرى له زامي وکاږه",
+    "meaning": {
+      "fa": "حق خود را از هر کسی که باشد، حتی از زورمندترین، بگیر.",
+      "en": "Take your right even from the lion's jaw."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0341",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپل د يې وجاړه، دا د بل پر در ولاړه",
+    "meaning": {
+      "fa": "خانهٔ خودش را خراب کرده و حالا به در دیگران ایستاده است.",
+      "en": "She ruined her own home and now stands at another's door."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0342",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپل عمل د لارې مل",
+    "meaning": {
+      "fa": "کارهای خوب و بد آدم همیشه همراه اوست.",
+      "en": "Your deeds go with you on your path."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0343",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپل عمل د لارې مل دی",
+    "meaning": {
+      "fa": "کارهای خوب و بد آدم همیشه همراه اوست.",
+      "en": "Your deeds are your companion on the road."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0344",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپل عمل، د لاري مل",
+    "meaning": {
+      "fa": "کارهای خوب و بدت همیشه همراهت هستند.",
+      "en": "Your own deeds are your companion on the road."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0345",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپل عيب د وږو منځ دى",
+    "meaning": {
+      "fa": "آدم عیب خود را نمی‌بیند، چون خیلی نزدیک به خودش است.",
+      "en": "Your own fault sits right between your eyebrows; you can't see it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0346",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپل عيب دولومينځ دی",
+    "meaning": {
+      "fa": "آدم عیب خود را نمی‌بیند، چون پشت سرش است.",
+      "en": "You cannot see your own faults; they are behind you."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0347",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپل غوږ ناکتلى په سپي پسي مه ځغله",
+    "meaning": {
+      "fa": "پیش از اینکه دیگران را ملامت کنی، اول خودت را بپال.",
+      "en": "Don't chase the dog before checking your own ear; check the facts first."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0348",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپل چنگول يې گرو دى، دى د بل په پايگاو پسي گرځي",
+    "meaning": {
+      "fa": "کار خودش خراب است، اما به کار دیگران سر می‌زند.",
+      "en": "His own things are in trouble, yet he runs after other people's affairs."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0349",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپل که دي مړ کړي، لمر ته دي نه غورځوي",
+    "meaning": {
+      "fa": "خویش و قوم آدم هر قدر هم بد کند، باز هم آخر به فکرش است.",
+      "en": "Your own kin, even if they kill you, won't leave you lying in the sun."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0350",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپل کورساته گاونډي ته غل مه وايه",
+    "meaning": {
+      "fa": "اول مال خود را نگه دار، بعد همسایه را دزد نگو.",
+      "en": "Guard your own house instead of calling your neighbor a thief."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

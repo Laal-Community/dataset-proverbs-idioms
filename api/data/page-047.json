@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-1151",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که دا پلا وديدم، اينکى مې ښه زده دى",
+    "meaning": {
+      "fa": "اگر این بار ببینم، دیگر خوب می‌شناسمش و فریب نمی‌خورم.",
+      "en": "If I see it this time, I'll know it well and won't be fooled again."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1152",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که دي پسول کم، که دي زغره، ته سونا يې شونډوره",
+    "meaning": {
+      "fa": "با عوض‌کردن لباس، اصل و ذات آدم عوض نمی‌شود.",
+      "en": "Changing your clothes doesn't change who you are."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1153",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که سل لرې سل پوښته، که يو لرې سل ځله يې پوښته",
+    "meaning": {
+      "fa": "هر چه کمتر داشته باشی، باید بیشتر از آن خبر بگیری و مراقبتش کنی.",
+      "en": "If you have a hundred, check on them a hundred times; if you have one, check on it a hundred times too."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1154",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که غر لوړدی په سرلارلري",
+    "meaning": {
+      "fa": "هر کار سخت هم راه حل دارد.",
+      "en": "Even the highest mountain has a path to the top."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1155",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که غم غواړې، بزه وکه",
+    "meaning": {
+      "fa": "اگر دنبال دردسر می‌گردی، بز بگیر؛ یعنی بعضی کارها فقط دردسر می‌آورد.",
+      "en": "If you want trouble, get a goat."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1156",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که مرم، خپل بار خو به لا وړم",
+    "meaning": {
+      "fa": "تا زنده‌ام، بار و مسئولیت خود را خودم می‌کشم.",
+      "en": "Even if I die, I'll carry my own load."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1157",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که مشر مشرتوب غواړي، کشر هم د دنيا دود غواړي",
+    "meaning": {
+      "fa": "اگر بزرگ احترام می‌خواهد، باید حق و رسم کوچک‌ها را هم نگه دارد.",
+      "en": "If the elder wants respect, he must also respect the younger ones' due."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1158",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که و پوهېږي، گټه په زاړه کې ده",
+    "meaning": {
+      "fa": "اگر فهم داشته باشی، فایده در چیزهای کهنه و تجربه است.",
+      "en": "If you understand, the real value lies in the old and experienced."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1159",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که وسوه خو وسوه، که نه اوړه به په واغږو",
+    "meaning": {
+      "fa": "هر چه شود، شود؛ آدم کار خود را می‌کند و نتیجه را می‌پذیرد.",
+      "en": "Whatever happens, happens; you do your part and accept the result."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1160",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که ولي نه يم، خالي هم نه يم",
+    "meaning": {
+      "fa": "اگر کامل و بی‌عیب نیستم، بی‌ارزش هم نیستم.",
+      "en": "I may not be a saint, but I'm not worthless either."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1161",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که يو لرې يو پوښته، که سل لرې سل پوښته",
+    "meaning": {
+      "fa": "به اندازهٔ آنچه داری، از آن خبر بگیر و مراقبتش کن.",
+      "en": "Look after what you have, as much as you have."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1162",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که يې بانه(بهانه ) بولې بانه ده، که نه ! په تيش کې مې مستې کړي دي",
+    "meaning": {
+      "fa": "این بهانه است یا حقیقت، خودت فیصله کن.",
+      "en": "Call it an excuse if you like, or believe it; it's up to you."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1163",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که ټوله دنياکوس ونسي، د چرگ په نصيب کونه ده",
+    "meaning": {
+      "fa": "اگر همه چیز فراوان شود، باز هم به هر کس همان قسمت خودش می‌رسد.",
+      "en": "Even if the world is full of plenty, each one gets only their own share."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1164",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که په مزدور ابآتيدلاى، ده غلامان به ابات سوي واى",
+    "meaning": {
+      "fa": "با تکیه بر کار دیگران آدم آباد و دارا نمی‌شود؛ باید خودت تلاش کنی.",
+      "en": "Hired hands alone don't make you prosper; otherwise slaves would have made everyone rich."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1165",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "که پورته توکم بريتونه دي .، که کښته توکم ږيره ده",
+    "meaning": {
+      "fa": "فرقی نمی‌کند؛ هر طرف بگیری همان یک چیز است.",
+      "en": "Either way it's the same thing."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1166",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که کلى په نامه لري، يو خوى تر نورو ښه لري",
+    "meaning": {
+      "fa": "هر جایی که مشهور شده، حتماً یک خوبی خاص دارد.",
+      "en": "A place that is famous must have some special good quality."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1167",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که کښته گورم پاڼ دى، که پورته گورم پړانگ دى",
+    "meaning": {
+      "fa": "از یک طرف کوچک و بی‌خطر به نظر می‌رسد، ولی از طرف دیگر خطرناک است.",
+      "en": "From one side it looks harmless, from the other it is dangerous."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1168",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کور مې تر تا جار، څکه دي مه وه",
+    "meaning": {
+      "fa": "هر چه دارم برایت فدا، ولی بیش از حد سوء‌استفاده نکن.",
+      "en": "All I have is yours, but don't take too much advantage."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1169",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کورت خو کورت دي، مگر خوند يې اوبو وړى دى",
+    "meaning": {
+      "fa": "چیز ظاهراً همان است، ولی مزه و ارزش اصلی‌اش از بین رفته.",
+      "en": "It looks the same, but its real worth is gone."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1170",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کوزه هره ورځ نه ماتېږي",
+    "meaning": {
+      "fa": "اتفاق بد یا فرصت کلان هر روز پیش نمی‌آید.",
+      "en": "Such things don't happen every day."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1171",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "کونه او څنگل نو څه اړه سره لري",
+    "meaning": {
+      "fa": "این دو چیز هیچ ربطی به هم ندارند.",
+      "en": "These two things have nothing to do with each other."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1172",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کونه څيري، کرک مړ",
+    "meaning": {
+      "fa": "هم زحمت کشید و ضرر دید و هم چیزی به دست نیاورد.",
+      "en": "He suffered and still got nothing out of it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1173",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "کونډه پرکور، کونه يې پر سارا( سحرا)",
+    "meaning": {
+      "fa": "جسمش اینجاست، ولی فکر و دلش جای دیگر است.",
+      "en": "Her body is here but her mind is elsewhere."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1174",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کونډي هم ژاړي، مړوښې هم ژاړي",
+    "meaning": {
+      "fa": "در مصیبت همه گریه می‌کنند، چه صاحب درد باشند و چه نباشند.",
+      "en": "In grief everyone cries, whether truly affected or not."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1175",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کوټ کوټ دلته لرې او هگۍ بل ځآى اچوې",
+    "meaning": {
+      "fa": "اینجا ادعا و گپ می‌زنی، ولی فایده‌ات به دیگران می‌رسد.",
+      "en": "You make noise here but give your benefit to others."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

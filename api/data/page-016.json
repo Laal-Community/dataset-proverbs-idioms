@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0376",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بل د ښور وا په هيله ډوډۍ مه وړوه",
+    "meaning": {
+      "fa": "به امید دیگران دست از کار خود نکش.",
+      "en": "Don't crumble your bread hoping for someone else's soup."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0377",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بل غم تر واوري سوړ وي",
+    "meaning": {
+      "fa": "مردم غم دیگران را مثل غم خود حس نمی‌کنند.",
+      "en": "Another's grief is colder than snow."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0378",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بل پر کور سل ميلمانه څه دي ؟",
+    "meaning": {
+      "fa": "بخشش از مال دیگران آسان است.",
+      "en": "What are a hundred guests at someone else's house? Generosity is easy with others' things."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0379",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بل په خبرو د شپيشتو درختي ته مه خيژه",
+    "meaning": {
+      "fa": "به گپ دیگران خودت را در خطر نینداز.",
+      "en": "Don't climb a tall tree just because others told you to."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0380",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بل په شکنې غوږونه مه سوځه",
+    "meaning": {
+      "fa": "خودت را بی‌جا در غم و دعوای دیگران نسوزان.",
+      "en": "Don't burn yourself over other people's quarrels."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0381",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بل په وټ کې درې، درې مه لره",
+    "meaning": {
+      "fa": "در مال و کار دیگران سهم نخواه.",
+      "en": "Don't claim a share in someone else's pot."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0382",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بل په کونه ځي په کادانه ځي",
+    "meaning": {
+      "fa": "به حساب دیگران کار می‌کند و باز هم فخر می‌فروشد.",
+      "en": "He gets by on others' backs and still shows off."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0383",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بل ښې نيمه خوا دي، که د ادې که د بابا دي",
+    "meaning": {
+      "fa": "چیز دیگران هر قدر خوب باشد، مال تو نیست.",
+      "en": "Another's good is only half yours at best."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0384",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بني د مې يو، خو سور سمبه ور دى",
+    "meaning": {
+      "fa": "هر دو از یک جنس هستند، اما یکی کمی بهتر است.",
+      "en": "They're of the same kind, though one is a bit better."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0385",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بيکاره،خداى بيزاره",
+    "meaning": {
+      "fa": "خدا از آدم بی‌کار و تنبل بیزار است.",
+      "en": "God dislikes the idle."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0386",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بې دينه په ژبه لا مذهبه ښه پوهېږي",
+    "meaning": {
+      "fa": "آدم‌های هم‌رنگ و هم‌فکر، گپ همدیگر را بهتر می‌فهمند.",
+      "en": "A faithless man understands the language of the faithless best."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0387",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د توري ټپ رغېږي، دخولې ټپ نه رغېږي",
+    "meaning": {
+      "fa": "زخم شمشیر جور می‌شود، اما زخم زبان هرگز.",
+      "en": "A sword wound heals, but a wound from the tongue does not."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0388",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د تيارې غم په رڼا خوره",
+    "meaning": {
+      "fa": "در روزهای خوب برای روزهای سخت آماده شو.",
+      "en": "Worry about the dark while you still have light."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0389",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د جنگ خوږې خبري، ساعت يې تريخ دى",
+    "meaning": {
+      "fa": "گپ جنگ شیرین است، اما خود جنگ تلخ است.",
+      "en": "War talk is sweet, but its hour is bitter."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0390",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د حقه ځغلو، فتنې مو خوښي دي",
+    "meaning": {
+      "fa": "از راستی فرار می‌کنیم و فتنه و دعوا را دوست داریم.",
+      "en": "We run from the truth and love strife."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0391",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د خا ن نوكر د خا ن نه زياته چليږي",
+    "meaning": {
+      "fa": "نوکر خان از خود خان بیشتر زور و حکم می‌کند.",
+      "en": "The khan's servant acts bigger than the khan."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0392",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د خداى تر لعنت د بنده لعنت بد دى",
+    "meaning": {
+      "fa": "نفرین و بددعایی مردم از هر چیز بدتر است.",
+      "en": "A person's curse is worse than God's curse."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0393",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د خدای قانون نه بدلېږي",
+    "meaning": {
+      "fa": "قانون خدا تغییر نمی‌کند.",
+      "en": "God's law does not change."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0394",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د خره مينه لغته ده",
+    "meaning": {
+      "fa": "محبت آدم نادان هم آزار می‌رساند.",
+      "en": "A donkey's love is a kick."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0395",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د خره څخه د شخوند هيله مه کوه",
+    "meaning": {
+      "fa": "از کسی که توانش را ندارد، امید بی‌جا نداشته باش.",
+      "en": "Don't expect a donkey to chew cud."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0396",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د خرۀ مينه لته",
+    "meaning": {
+      "fa": "محبت آدم نادان هم آزار می‌رساند.",
+      "en": "A donkey shows love with a kick; a fool's love hurts."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0397",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د خلکو زور د خدای زور دی",
+    "meaning": {
+      "fa": "قدرت مردم که متحد باشند، مثل قدرت خداست.",
+      "en": "The power of the people is the power of God."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0398",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د خلکو زور، دخداى زور دى",
+    "meaning": {
+      "fa": "وقتی مردم یکجا شوند، زورشان مثل زور خدا بزرگ است.",
+      "en": "The power of the people is the power of God."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0399",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د خوار د ياژړا ده، يا ښرا",
+    "meaning": {
+      "fa": "آدم بیچاره یا گریه می‌کند یا نفرین؛ کار دیگری از دستش نمی‌آید.",
+      "en": "The poor man can only cry or curse."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0400",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د خوار کبرجن، زاړه زناکار او زورور درواغجن څخه ځان ساته",
+    "meaning": {
+      "fa": "از فقیر مغرور، پیر بدکار و زورمند دروغگو دوری کن.",
+      "en": "Beware an arrogant poor man, a lecherous old man, and a lying strongman."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0226",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "باد يې دى دپاسه، باران يې سمدلاسه",
+    "meaning": {
+      "fa": "نتیجهٔ کار زود و فوری می‌رسد.",
+      "en": "The consequence comes right away."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0227",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بار پر ليڅو پورته کېږي",
+    "meaning": {
+      "fa": "بار سنگین با زور بازو و همکاری بلند می‌شود.",
+      "en": "A heavy load is lifted with effort and help."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0228",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بازۍ، بازۍ نه چې د بابا په ږيره هم بازۍ",
+    "meaning": {
+      "fa": "شوخی هم حد دارد؛ با بزرگان و چیزهای محترم شوخی نکن.",
+      "en": "Joking has limits; don't joke with your elders' honour."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0229",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "باغ الو غيي،وطن بيلرغو",
+    "meaning": {
+      "fa": "هر چیز جای و شرایط مناسب خود را می‌خواهد.",
+      "en": "Everything needs its own proper place and conditions."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0230",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "بجل نه وه، بجل يې يوړه",
+    "meaning": {
+      "fa": "کسی که حتی چیزی را که نداشت هم از دست داد.",
+      "en": "He lost even what he never had."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0231",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بخت چې دي وگر ځي، د اوښ پر شابه دي سپى و داړي",
+    "meaning": {
+      "fa": "وقتی بخت برگردد، آدم در هر جا گرفتار می‌شود.",
+      "en": "When luck turns against you, a dog can bite you even on a camel's back."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0232",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بد عمل دلاري غل",
+    "meaning": {
+      "fa": "کار بد مثل دزد سر راه، آدم را تباه می‌کند.",
+      "en": "Bad deeds rob you like a highway thief."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0233",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بد په سلام نه ورکېږي",
+    "meaning": {
+      "fa": "بدی که کرده‌ای با یک سلام ساده پاک نمی‌شود.",
+      "en": "A wrong is not erased by just saying hello."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0234",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بدبختي يوازې نه راځي",
+    "meaning": {
+      "fa": "بدبختی تنها نمی‌آید؛ مشکلات پشت هم می‌آیند.",
+      "en": "Misfortune never comes alone."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0235",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بدمعامله، بس معامله",
+    "meaning": {
+      "fa": "یک معاملهٔ بد، پایان هر معامله و رابطه است.",
+      "en": "One bad deal ends all dealings."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0236",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بدۍ په سل کلنۍ کې پشير له سي",
+    "meaning": {
+      "fa": "بدی حتی بعد از صد سال هم به سر صاحبش برمی‌گردد.",
+      "en": "Evil comes back to you, even after a hundred years."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0237",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "برخي ويشه، مړونه گوره",
+    "meaning": {
+      "fa": "وقت تقسیم کردن، حال و نیاز مردم را در نظر بگیر.",
+      "en": "When sharing things out, look at who really needs it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0238",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بزه خپل په ښکرو نه درنېږي",
+    "meaning": {
+      "fa": "مسئولیت‌های خود آدم بر او سنگینی نمی‌کند.",
+      "en": "A goat is never weighed down by its own horns; your own burdens don't feel heavy."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0239",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بزي بزي، شودي به راكي خو د پچو ډكي",
+    "meaning": {
+      "fa": "فایدهٔ کسی همراه با دردسر و کثافت است.",
+      "en": "His help comes mixed with trouble."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0240",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بل مه وهه په نوک، تابه ووهي په سوک",
+    "meaning": {
+      "fa": "به کسی آزار کوچک نرسان، چون جواب بزرگ‌تری می‌گیری.",
+      "en": "Hit someone with a fingernail and they will hit you with a fist."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0241",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بل هر رنگ چې ورکوې، خو د ورک رنگ مه ورکوه",
+    "meaning": {
+      "fa": "هر چه شود، خود را باخته و شکست‌خورده نشان نده.",
+      "en": "Whatever happens, never look defeated."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0242",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "بلا وه، برکت يې نه وو",
+    "meaning": {
+      "fa": "چیزی که فقط ضرر داشت و هیچ فایده‌ای نداشت.",
+      "en": "It was only trouble, with no blessing in it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0243",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "بن به دي تندى وهي، يور به دي لينگۍ وهي",
+    "meaning": {
+      "fa": "آدم از هر طرف، به‌خصوص از خویشاوندان، آزار می‌بیند.",
+      "en": "You will be troubled from every side, especially by in-laws."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0244",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "بن مې مړه،کونه يې ژوندۍ ده",
+    "meaning": {
+      "fa": "دشمن رفته، اما دردسر و اثرش هنوز باقی است.",
+      "en": "The rival is gone, but the trouble she left is still alive."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0245",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بنده او خپله کرونده",
+    "meaning": {
+      "fa": "هر کس مسئول کار و زحمت خودش است.",
+      "en": "Each person and his own field; everyone answers for his own work."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0246",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بنده ترخپل وس پړ دی",
+    "meaning": {
+      "fa": "هر کس به اندازهٔ توان خود مسئول است.",
+      "en": "A person is only responsible up to his ability."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0247",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بنده راسه دخداى خپل سه، لکه پرځان هسي پر بل سه",
+    "meaning": {
+      "fa": "بندهٔ خوب خدا باش و با دیگران همان‌طور رفتار کن که با خودت می‌خواهی.",
+      "en": "Be a true servant of God and treat others as you treat yourself."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0248",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بيدې بلاوي مه ويښوه",
+    "meaning": {
+      "fa": "مشکلی را که آرام است دوباره بیدار نکن.",
+      "en": "Don't wake sleeping troubles."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0249",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بيره د مرگ کرول دي",
+    "meaning": {
+      "fa": "ترس، پیش‌قراول مرگ است و آدم را از پا می‌اندازد.",
+      "en": "Fear is the forerunner of death."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0250",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "بيله ما به يې شل نه کې",
+    "meaning": {
+      "fa": "بدون من این کار پیش نمی‌رود.",
+      "en": "Without me they couldn't manage it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

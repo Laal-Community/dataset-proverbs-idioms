@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0951",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په يوه لاس مخ نه مينځل کېږي",
+    "meaning": {
+      "fa": "کارها با همکاری انجام می‌شود، نه به تنهایی.",
+      "en": "You can't wash your face with one hand."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0952",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په يوه ځين کې دوې کوني نه ځائېږي",
+    "meaning": {
+      "fa": "دو نفر نمی‌توانند یک جا و یک مقام را با هم داشته باشند.",
+      "en": "Two can't sit in one saddle."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0953",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په يوه چپلاخه ( څپيړه ) د سلو مخ خوږېږي",
+    "meaning": {
+      "fa": "جزا دادن یک نفر، برای بسیاری دیگر درس می‌شود.",
+      "en": "One slap makes a hundred faces sting."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0954",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په يوه گل نه پسرلى کېږي",
+    "meaning": {
+      "fa": "با یک چیز کوچک، نتیجهٔ بزرگ به دست نمی‌آید.",
+      "en": "One flower doesn't make a spring."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0955",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په يوه گل نه پسرلی کېږي",
+    "meaning": {
+      "fa": "با یک نشانهٔ کوچک، نتیجه حتمی نمی‌شود.",
+      "en": "One flower does not make a spring."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0956",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په پادې کې د يوې غوا مردارئ د ټولو نوم بدوي",
+    "meaning": {
+      "fa": "یک آدم بد، نام همهٔ گروه را بد می‌کند.",
+      "en": "One bad cow gives the whole herd a bad name."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0957",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په پاليزه کې ښه هندوانه، د شکاڼه په برخه وي",
+    "meaning": {
+      "fa": "بهترین چیزها اکثراً به دست آدم‌های ناسزاوار می‌افتد.",
+      "en": "The best watermelon in the patch goes to the jackal."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0958",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په پردي وطن کې گوز واچوه او تر تير سه",
+    "meaning": {
+      "fa": "در جای غریب کسی تو را نمی‌شناسد، پس اشتباهت زود فراموش می‌شود.",
+      "en": "In a foreign land no one knows you, so your blunders pass unnoticed."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0959",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په پوښتنه سړى مکې معظمې ته تلاى سي",
+    "meaning": {
+      "fa": "با پرسیدن، آدم حتی به مکه هم می‌رسد.",
+      "en": "By asking, you can find your way even to Mecca."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0960",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "په ډيرو يې ليوني خوشحاله کېږي",
+    "meaning": {
+      "fa": "آدم کم‌عقل با چیزهای زیاد و ظاهری زود خوش می‌شود.",
+      "en": "Fools get excited by abundance."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0961",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په ډيري کې خوره، په لږي کې ويشه",
+    "meaning": {
+      "fa": "وقت فراوانی بخور، اما وقت کمبود با دیگران شریک شو.",
+      "en": "Eat in times of plenty, share in times of scarcity."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0962",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په ښايست مه نازېږه",
+    "meaning": {
+      "fa": "به زیبایی خود مغرور نشو، چون زودگذر است.",
+      "en": "Don't be proud of your beauty."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0963",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په کور کې نه کوک نه پياز، ارږى د واز",
+    "meaning": {
+      "fa": "کسی که هیچ چیز ندارد، اما آرزوهای بزرگ دارد.",
+      "en": "Nothing at home, not even an onion, yet longing for fine things."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0964",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "په گورم کې يې خر نه درلود، د گوروان سر يې ورمات کى",
+    "meaning": {
+      "fa": "کسی که در کاری که به او ربطی ندارد، دعوا و دردسر درست می‌کند.",
+      "en": "He had no donkey in the stable, yet broke the herder's head."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0965",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پور دي پور، منت دي نور",
+    "meaning": {
+      "fa": "قرض را پس می‌دهی، اما احسان و منت جدا باقی می‌ماند.",
+      "en": "You can repay a loan, but the favour remains."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0966",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پور چې ځنډنى سي، خور دنى سي",
+    "meaning": {
+      "fa": "قرضی که دیر شود، پس گرفتنش سخت می‌شود.",
+      "en": "A debt that is delayed becomes hard to recover."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0967",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پوره ورک دې کړه دوه کوره",
+    "meaning": {
+      "fa": "کسی که می‌خواهد دو جا را نگه دارد، هر دو را از دست می‌دهد.",
+      "en": "Trying to keep two homes, you lose both."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0968",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پوره، ورک دي کړه دوه کوره",
+    "meaning": {
+      "fa": "قرض، خانهٔ قرض‌دهنده و قرض‌گیرنده هر دو را خراب می‌کند.",
+      "en": "Debt ruins two households."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0969",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پوله يې په ژړا کړه، اوبه يې په خندا کړه",
+    "meaning": {
+      "fa": "اول با زحمت و سختی کار کن، بعد با خوشی نتیجه‌اش را ببین.",
+      "en": "He built the field with tears and watered it with laughter."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0970",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پوښتنه عيب نده، نا پوهي عيب ده",
+    "meaning": {
+      "fa": "پرسیدن عیب نیست، نادانی عیب است.",
+      "en": "Asking is no shame; ignorance is."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0971",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پياز دي وي، په نياز دي وي",
+    "meaning": {
+      "fa": "چیز کم که با محبت داده شود، از چیز زیاد بهتر است.",
+      "en": "Even an onion is fine if given with love."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0972",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "پيري ته غزنى څه دى ؟",
+    "meaning": {
+      "fa": "برای آدم توانا هیچ راهی دور و هیچ کاری سخت نیست.",
+      "en": "What is Ghazni to a fairy? Nothing is far for the capable."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0973",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "پيل دى، په خولپه تړلى",
+    "meaning": {
+      "fa": "آدم قوی که با یک چیز کوچک بسته و ناتوان شده است.",
+      "en": "A mighty elephant tied up by a tiny thing."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0974",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پيل چې مړ هم سي، په نس کې يې يو ځنگون اوبه ولاړي وي",
+    "meaning": {
+      "fa": "آدم پولدار حتی وقتی از پا بیفتد، باز هم چیزی برایش باقی می‌ماند.",
+      "en": "Even a dead elephant has knee-deep water in its belly."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0975",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "پيښه خو پيښه ده، خو رامعلومېږي نه چې په جلال الدين کې ده او که په رازالدين کې",
+    "meaning": {
+      "fa": "مشکل معلوم است، اما معلوم نیست مقصر کیست.",
+      "en": "Something happened, but it's unclear who is behind it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0426",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د شرمښ چيچى نه خانگى کېږي",
+    "meaning": {
+      "fa": "آزار آدم کوچک هم ممکن است کم نباشد.",
+      "en": "Even a small creature's bite can hurt."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0427",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د شلو کارگانو يوه ډبره دواده",
+    "meaning": {
+      "fa": "کار گروهی با یک نفر خراب نمی‌شود.",
+      "en": "Twenty workers and only one stone."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0428",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د شيدو سوئ مستې پوك کوي",
+    "meaning": {
+      "fa": "کسی که یک بار ضرر دیده، از چیزهای بی‌خطر هم احتیاط می‌کند.",
+      "en": "Burned by milk, he blows on yogurt."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0429",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د شپې بند اوبه وړي",
+    "meaning": {
+      "fa": "کاری که با عجله و بی‌فکری شود، زود خراب می‌شود.",
+      "en": "A dam built at night gets washed away."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0430",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د صبر ميوه په مراد پخېږي",
+    "meaning": {
+      "fa": "با صبر، آدم به آرزوی خود می‌رسد.",
+      "en": "Patience brings what you hope for."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0431",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د صبر مېوه خوږه وي",
+    "meaning": {
+      "fa": "نتیجهٔ صبر خوب و شیرین است.",
+      "en": "The fruit of patience is sweet."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0432",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د صبر کوټي درنې وي",
+    "meaning": {
+      "fa": "صبر سخت است، اما ثمر و ارزشش زیاد است.",
+      "en": "Patience is heavy to carry, but its reward is great."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0433",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ظلم پاى خراب دى",
+    "meaning": {
+      "fa": "ظلم آخرش به بدی تمام می‌شود.",
+      "en": "Oppression always ends badly."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0434",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د عادت بلا په بسم الله نه ورکېږي",
+    "meaning": {
+      "fa": "عادت بد به آسانی ترک نمی‌شود.",
+      "en": "A bad habit doesn't go away with a quick prayer."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0435",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د عالمه سره غم نه غم دى",
+    "meaning": {
+      "fa": "غمی که با دیگران شریک باشد، سبک‌تر می‌شود.",
+      "en": "Sorrow shared with everyone is hardly sorrow."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0436",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د عقل وږى، د دنيا موړ نسته",
+    "meaning": {
+      "fa": "هیچ‌کس خود را کم‌عقل نمی‌داند و هیچ‌کس از دنیا سیر نمی‌شود.",
+      "en": "No one feels short of wisdom, and no one ever has enough of the world."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0437",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د غزه سکور، دهرات سپور غيم",
+    "meaning": {
+      "fa": "هر جای مشهور به چیز خاص خودش است.",
+      "en": "Each place is known for its own special thing."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0438",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د غل مخ تور وي",
+    "meaning": {
+      "fa": "دزد و آدم گناهکار آخر رسوا می‌شود.",
+      "en": "A thief's face is black; the guilty are shamed."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0439",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د غله مور يا ويني خوري، يا د لم سپيني",
+    "meaning": {
+      "fa": "خانوادهٔ دزد همیشه بین خوشی و غم است؛ گاهی می‌خورند و گاهی گریه می‌کنند.",
+      "en": "A thief's mother either weeps or feasts; a thief's family lives with uncertainty."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0440",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د غله په غره کې ځاې نشته",
+    "meaning": {
+      "fa": "دزد در هیچ جا آرامش و جای امن ندارد.",
+      "en": "A thief finds no place to hide, even in the mountains."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0441",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د غله په ږيره کې خلی ده",
+    "meaning": {
+      "fa": "آدم گناهکار خودش از ترس، خود را لو می‌دهد.",
+      "en": "There is straw in the thief's beard; the guilty give themselves away."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0442",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د غنمو له رويه، چغک ( ځوز ) هم او به سو",
+    "meaning": {
+      "fa": "به خاطر آدم خوب، آدم بی‌ارزش هم فایده می‌برد.",
+      "en": "Because of the wheat, the weeds also get watered; the unworthy benefit along with the worthy."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0443",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د غړکي په څيرلو نه کېږي، غوا يې ووژنه",
+    "meaning": {
+      "fa": "برای حل مشکل باید ریشهٔ آن را از بین برد، نه شاخه‌هایش را.",
+      "en": "Don't just damage the small part; deal with the root of the problem."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0444",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د كلي وؤزه، د نرخه مه وؤزه",
+    "meaning": {
+      "fa": "از جایی برو، اما رسم و قاعدهٔ آن را نشکن.",
+      "en": "Leave the village if you must, but don't break its rules."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0445",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د كور جل سپكه وي",
+    "meaning": {
+      "fa": "کار و بار خانهٔ خود سبک و آسان معلوم می‌شود.",
+      "en": "Work at home feels light."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0446",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د لالا مې تر کور خواجه پاکسار خوښ دى",
+    "meaning": {
+      "fa": "جای بیگانه را از خانهٔ خویشاوند بیشتر خوش دارد.",
+      "en": "He likes a stranger's place more than his own brother's house."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0447",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د لامدو به څه لامدۀ كي",
+    "meaning": {
+      "fa": "کسی که همه چیزش را از دست داده، دیگر ترس از ضرر ندارد.",
+      "en": "What more can you wet that is already wet?"
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0448",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د لمدو خټو لږ اوبه پکار دي",
+    "meaning": {
+      "fa": "کسی که آماده است، با یک کمک کوچک کارش درست می‌شود.",
+      "en": "Wet clay needs only a little water."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0449",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د لوگري چې لو ته زړه نکېږي نو لور په لوټه اچوي",
+    "meaning": {
+      "fa": "کسی که دل به کار ندارد، بهانه پیدا می‌کند.",
+      "en": "A reaper who doesn't want to work finds excuses."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0450",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ليوني څخه يې مه غواړه، مه يې ورکوه",
+    "meaning": {
+      "fa": "با آدم دیوانه و بی‌عقل هیچ داد و ستد نکن.",
+      "en": "Don't ask anything from a madman, and don't give him anything."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

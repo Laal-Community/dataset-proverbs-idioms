@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0251",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بيړه د شيطان کار دى",
+    "meaning": {
+      "fa": "عجله کار شیطان است.",
+      "en": "Haste is the devil's work."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0252",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بيکاري هسي بلا ده، هم د دين هم د دنيا ده",
+    "meaning": {
+      "fa": "بیکاری بلای بزرگی است و هم دین و هم دنیای آدم را خراب می‌کند.",
+      "en": "Idleness is a curse that ruins both faith and life."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0253",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بې زحمته راحت نسته",
+    "meaning": {
+      "fa": "بدون زحمت، آرامی و راحتی به دست نمی‌آید.",
+      "en": "There is no comfort without hard work."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0254",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بې زحمته راحت نسته زما وروره، که راحت غواړې زحمت درلره بويه",
+    "meaning": {
+      "fa": "اگر راحتی می‌خواهی، اول باید زحمت بکشی.",
+      "en": "No comfort without effort, brother; if you want rest, you must first work hard."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0255",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بې عقل دومره په بل نه کوي، لکه په ځان",
+    "meaning": {
+      "fa": "آدم بی‌عقل بیشتر از دیگران به خودش ضرر می‌زند.",
+      "en": "A fool harms no one as much as himself."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0256",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بې عقل يا نه کوي، يا د خره کوي",
+    "meaning": {
+      "fa": "آدم بی‌عقل یا اصلاً کار نمی‌کند یا کار را خراب می‌کند.",
+      "en": "A fool either does nothing or does it like a donkey."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0257",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بې عمله سر کډو دى",
+    "meaning": {
+      "fa": "سری که در آن علم و عمل نباشد، مثل کدو خالی است.",
+      "en": "A head without good deeds is just a pumpkin."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0258",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تا وان دي کېږه، رنگ دي مه ښه کېږه",
+    "meaning": {
+      "fa": "ضرر مالی را قبول کن، اما آبرویت را از دست نده.",
+      "en": "Accept a loss, but don't lose face."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0259",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تر اوبو دمخه گاولي مه کاږه",
+    "meaning": {
+      "fa": "پیش از وقت، برای کاری آماده‌گی بی‌جا نگیر.",
+      "en": "Don't take your shoes off before you reach the water."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0260",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تر بد څيري، خراب گنډلى ښه دى",
+    "meaning": {
+      "fa": "چیز کهنه و وصله‌دار، از چیز پاره بهتر است.",
+      "en": "Badly mended is better than torn."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0261",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "تر بره ته بې وروره، ورور ته بې زويه مه سې",
+    "meaning": {
+      "fa": "خدا نکند آدم بی‌برادر و بی‌پسر و بی‌پشتیبان بماند.",
+      "en": "May you never be left without a brother or a son to support you."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0262",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تر بيکاري بېگاري ښه ده",
+    "meaning": {
+      "fa": "کار بی‌مزد هم از بیکاری بهتر است.",
+      "en": "Unpaid work is better than doing nothing."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0263",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تر بيکاري، بيگاري ښه ده",
+    "meaning": {
+      "fa": "کار بی‌مزد هم از بیکاری بهتر است.",
+      "en": "Unpaid work is better than idleness."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0264",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تر بې عقل دوست هوښيار دښمن ښه دى",
+    "meaning": {
+      "fa": "دشمن هوشیار از دوست نادان بهتر است.",
+      "en": "A wise enemy is better than a foolish friend."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0265",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "تر تبر يې لاستى دروند سو",
+    "meaning": {
+      "fa": "چیز فرعی از اصل کار سنگین‌تر و پرخرج‌تر شد.",
+      "en": "The handle became heavier than the axe."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0266",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "تر خبرو يې وپوهيدې ډيره ده",
+    "meaning": {
+      "fa": "از گپ‌هایش همه چیز معلوم شد؛ بیشتر گفتن لازم نیست.",
+      "en": "His words made it clear enough."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0267",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تر خه وخوره، منگر وايه يې مه",
+    "meaning": {
+      "fa": "سختی را تحمل کن، اما از آن شکایت نکن.",
+      "en": "Swallow the bitter, but don't complain about it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0268",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تر خوړلي يې اميد ښه دى",
+    "meaning": {
+      "fa": "امید و انتظار یک چیز، گاهی از خود آن شیرین‌تر است.",
+      "en": "Hoping for it is sweeter than eating it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0269",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "تر ده يې نوم لوړ دى",
+    "meaning": {
+      "fa": "آوازه و نامش از خودش بزرگ‌تر است.",
+      "en": "His name is bigger than he is."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0270",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تر سل ځله او ريدلي، يوه پلا ليدلي ښه دي",
+    "meaning": {
+      "fa": "یک بار دیدن، بهتر از صد بار شنیدن است.",
+      "en": "Seeing once is better than hearing a hundred times."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0271",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تر لويو کورو زياتېږي، تر لويو خړو نه زياتېږي",
+    "meaning": {
+      "fa": "برکت در خانوادهٔ بزرگ و باهم است، نه در جمع کردن چیزهای بی‌ارزش.",
+      "en": "Blessing grows in big households, not in big heaps of waste."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0272",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "تر مزد يې شکردانه ډيره سوه",
+    "meaning": {
+      "fa": "خرج‌های اضافه از اصل کار بیشتر شد.",
+      "en": "The tip ended up bigger than the wage."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0273",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تر مړه زمري، ژوندى گيدړ لاښه دى",
+    "meaning": {
+      "fa": "زنده ماندن با احتیاط، بهتر از مردن با غرور است.",
+      "en": "A living jackal is better than a dead lion."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0274",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تر ورخ تيري اوبه بيرته نه راگرځي",
+    "meaning": {
+      "fa": "فرصت از دست رفته دوباره برنمی‌گردد.",
+      "en": "Water that has passed the mill never comes back."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0275",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تر پښو لاندي مځکه مه گوره",
+    "meaning": {
+      "fa": "فقط پیش پای خود را نبین؛ به آینده و دورتر فکر کن.",
+      "en": "Don't only look at the ground under your feet."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

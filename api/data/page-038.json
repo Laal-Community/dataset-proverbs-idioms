@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0926",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "په تل کې به يې پېدا کړې",
+    "meaning": {
+      "fa": "آن را در عمق و تهِ کار پیدا می‌کنی.",
+      "en": "You will find it at the very bottom."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0927",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په تيرو پسي مه گرځه",
+    "meaning": {
+      "fa": "دنبال گذشته نگرد و غمش را نخور.",
+      "en": "Don't chase after the past."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0928",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په جنگ كي اسونه نه څربيږي",
+    "meaning": {
+      "fa": "در جنگ و سختی کسی فایده نمی‌کند و آرام نمی‌ماند.",
+      "en": "In war, the horses don't get fat; hard times bring no comfort."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0929",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په جنگ کې الوا نه ويشل کېږي",
+    "meaning": {
+      "fa": "در جنگ و مشکل، کسی شیرینی تقسیم نمی‌کند؛ سختی را باید قبول کرد.",
+      "en": "In war, no one hands out sweets."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0930",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "په خر توب يې شر مېږي، په ليوني يې تيروي",
+    "meaning": {
+      "fa": "کسی که نادانی خود را با دیوانه‌نمایی پنهان می‌کند.",
+      "en": "Ashamed of being called a fool, he pretends to be mad."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0931",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په خره يې وس نه رسيدى، پر پالانه يې راکش کړه",
+    "meaning": {
+      "fa": "زورش به اصل کار نرسید، پس خشمش را بر چیز بی‌گناه خالی کرد.",
+      "en": "He couldn't beat the donkey, so he beat the saddle."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0932",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په درنو دروند، په سپکو سپک",
+    "meaning": {
+      "fa": "با هر کس مثل خودش رفتار کن؛ با بزرگ بزرگ و با سبک سبک.",
+      "en": "Be serious with the serious and light with the light."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0933",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په دوه گوتو لمر نه پټېږي",
+    "meaning": {
+      "fa": "حقیقت را نمی‌شود پنهان کرد.",
+      "en": "You cannot hide the sun with two fingers."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0934",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په دوو ستر گو ځان ويني په يوه سترگه جهان",
+    "meaning": {
+      "fa": "آدم خودخواه به خودش بیشتر از دیگران توجه دارد.",
+      "en": "He sees himself with two eyes and the world with one."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0935",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په زهيرو زړونو گوتي مه وهه",
+    "meaning": {
+      "fa": "دل آدم غمگین و زخمی را بیشتر آزار نده.",
+      "en": "Don't poke at wounded hearts."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0936",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په زور کلی نه کېږي",
+    "meaning": {
+      "fa": "با زور نمی‌شود مردم را دور هم جمع کرد.",
+      "en": "You cannot build a village by force."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0937",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په ساعت تيري کې بنگړي ما تېږي",
+    "meaning": {
+      "fa": "شوخی و تفریح بی‌حد، آخرش ضرر دارد.",
+      "en": "Too much fooling around ends in broken bangles."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0938",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "په سترگو ويني، په زوى لوړي",
+    "meaning": {
+      "fa": "کسی که با چشم خود می‌بیند، اما باز هم قسم دروغ می‌خورد.",
+      "en": "He sees it with his own eyes yet swears otherwise."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0939",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په غولو كي لرگي مه وهه",
+    "meaning": {
+      "fa": "به کار بد و کثیف دست نزن که بوی آن بلند می‌شود.",
+      "en": "Don't stir the dung; don't stir up trouble."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0940",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په غڼ ( غولانځه) کې هډو کى مه لټوه",
+    "meaning": {
+      "fa": "جایی که عیب نیست، دنبال عیب نگرد.",
+      "en": "Don't look for bones in yogurt; don't look for faults where there are none."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0941",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په كور كي مرور وؤ، په غرۀ كي ي گورگوري نه خوړي",
+    "meaning": {
+      "fa": "کسی که در خانه ناز و قهر می‌کند، بیرون از خانه به چیز کم هم راضی می‌شود.",
+      "en": "He sulked at home but outside he could not even get scraps."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0942",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په مرگ يې ونيسه، چې په تبه رازي سي",
+    "meaning": {
+      "fa": "اگر کسی را از چیز بدتر بترسانی، به چیز کمتر راضی می‌شود.",
+      "en": "Threaten him with death and he will accept the fever."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0943",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "په نره راته وايه چې مد المه، په نره درته وايم چې ميرى",
+    "meaning": {
+      "fa": "اگر تو صاف و روشن گپ بزنی، من هم صاف جوابت را می‌دهم.",
+      "en": "Speak to me openly and I'll answer you openly."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0944",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په نن پسي سبا سته",
+    "meaning": {
+      "fa": "فردا هم روز است؛ هنوز فرصت باقی است.",
+      "en": "After today comes tomorrow."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0945",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په نه کتاره اوښو کې يو جونگى نه سمېږي",
+    "meaning": {
+      "fa": "در یک گروه بی‌نظم، یک نفر به تنهایی نمی‌تواند درست بماند.",
+      "en": "In a disorderly caravan, one young camel can't keep straight."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0946",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په نيستۍ کې سستي او په هستۍ کې مستي مه کوه",
+    "meaning": {
+      "fa": "در فقر تنبل نشو و در دارایی مغرور نشو.",
+      "en": "Don't be lazy when poor or arrogant when rich."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0947",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په هر څه کې د ځان تيشه مه وهه",
+    "meaning": {
+      "fa": "در هر کاری فقط به فایدهٔ خودت فکر نکن.",
+      "en": "Don't swing the adze only toward yourself in everything."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0948",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په هغه واله کې چې اوبه تللي وي بيا هم ځي",
+    "meaning": {
+      "fa": "چیزی که یک بار شده، باز هم ممکن است تکرار شود.",
+      "en": "Water flows again where it has flowed before."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0949",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په هوا کې ماڼې نه جوړېږي",
+    "meaning": {
+      "fa": "بدون کار واقعی، خیال پلو چیزی نمی‌سازد.",
+      "en": "Castles are not built in the air."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0950",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په هيره خو روژه هم نه ماتېږي",
+    "meaning": {
+      "fa": "اشتباهی که از روی فراموشی شود، گناه شمرده نمی‌شود.",
+      "en": "Forgetting doesn't break a fast; honest mistakes are forgiven."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

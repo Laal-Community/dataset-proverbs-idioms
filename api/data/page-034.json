@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0826",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نوم يې لوړ، کور يې ډگر",
+    "meaning": {
+      "fa": "نامش کلان است، ولی در اصل هیچ چیزی ندارد.",
+      "en": "A grand name, but an empty house."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0827",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نوم يې مه اخله، راباندي وايې چوه",
+    "meaning": {
+      "fa": "نام چیز بد را نگیر که سرت می‌آید.",
+      "en": "Don't mention it, or it will come upon us."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0828",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نيم سوړسک، د کوټې پاى",
+    "meaning": {
+      "fa": "چیز ناچیز و بی‌ارزش که در گوشهٔ خانه افتاده است.",
+      "en": "Something small and worthless left in a corner."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0829",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نيمه دنيا نظر خوړلې ده",
+    "meaning": {
+      "fa": "چشم بد زیاد است و به خیلی از مردم ضرر رسانده.",
+      "en": "The evil eye is common and has harmed many people."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0830",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نيکان يې په نيکي نه مړېږي، بدان يې په بدي نه مړېږي",
+    "meaning": {
+      "fa": "آدم خوب از نیکی سیر نمی‌شود و آدم بد از بدی دست نمی‌کشد.",
+      "en": "The good never tire of doing good, and the bad never tire of doing bad."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0831",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نکريزي چې د اختر تر ورځي تيري سي، پر ديوال يې و ترپه",
+    "meaning": {
+      "fa": "چیزی که بعد از وقتش برسد، دیگر فایده ندارد.",
+      "en": "Henna after Eid is useless; throw it at the wall."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0832",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هاى وروستى عقله، چې لومړى واي",
+    "meaning": {
+      "fa": "افسوس که عقل بعد از کار می‌آید؛ کاش اول فکر می‌کردیم.",
+      "en": "If only wisdom came before the act and not after it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0833",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هر سړى په خپل کار نه پوهېږي، مگر اختيار يې لري",
+    "meaning": {
+      "fa": "بعضی‌ها کار را نمی‌فهمند، اما قدرت تصمیم را دارند.",
+      "en": "Some people do not understand the job but still have the power over it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0834",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هر سړى په خپل کار ښه پوهېږي",
+    "meaning": {
+      "fa": "هر کس کار خود را بهتر از دیگران می‌فهمد.",
+      "en": "Everyone knows their own work best."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0835",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "هر سړى پوهېږي چې غوا توره او شيدې يې سپيني دي",
+    "meaning": {
+      "fa": "این چیز روشن است و همه آن را می‌دانند.",
+      "en": "This is obvious and everyone knows it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0836",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هر څه د خداى له جانبه دي، مگر د غوا شيدې په وښو دي",
+    "meaning": {
+      "fa": "همه چیز از خداست، اما بدون زحمت نتیجه نمی‌گیری.",
+      "en": "Everything is from God, but you still have to work for results."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0837",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هر چاته خپل وطن کشمير دى",
+    "meaning": {
+      "fa": "هر کس وطن خود را مثل بهشت می‌داند و دوستش دارد.",
+      "en": "Everyone sees their own homeland as paradise."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0838",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هره لوړه ژوره او هره ژوره لوړه لري",
+    "meaning": {
+      "fa": "زندگی بالا و پایین دارد و هیچ حالی همیشگی نیست.",
+      "en": "Life has ups and downs; nothing stays the same."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0839",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هرچاته خپل وطن [[کشمير]] دی",
+    "meaning": {
+      "fa": "هر کس وطن خود را مثل بهشت می‌داند و دوستش دارد.",
+      "en": "Everyone sees their own homeland as paradise."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0840",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "هغه درک، هغه خرک",
+    "meaning": {
+      "fa": "همان کار و همان رفتار گذشته است؛ هیچ چیز تغییر نکرده.",
+      "en": "It is the same old story; nothing has changed."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0841",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هغه ساعت او مصلحت",
+    "meaning": {
+      "fa": "هر وقت، کار و تصمیم مناسب خود را دارد.",
+      "en": "Every moment has its own right action."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0842",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هغي کوټې ته چې لمر نه داخلېږي، مرض دا خلېږي",
+    "meaning": {
+      "fa": "جایی که آفتاب و روشنی نیاید، مریضی می‌آید.",
+      "en": "Where sunlight does not enter, sickness does."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0843",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هله ژر يې را ملا که، چې کډي مو بارېږي",
+    "meaning": {
+      "fa": "دوستی و کمک وقتی دیر شود، دیگر فایده ندارد.",
+      "en": "Making friends just when it is time to leave is too late."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0844",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هم بوره، هم بدنامه",
+    "meaning": {
+      "fa": "هم چیزش را از دست داد و هم بدنام شد.",
+      "en": "He lost what he had and got a bad name too."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0845",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هم خوند کوي، هم خوږېږي",
+    "meaning": {
+      "fa": "بعضی چیزها هم لذت دارند و هم درد.",
+      "en": "Some things bring both pleasure and pain."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0846",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "هم دا کوي، هم ها کوي",
+    "meaning": {
+      "fa": "آدم دورو که هم این طرف را می‌گیرد و هم آن طرف را.",
+      "en": "Someone who plays both sides."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0847",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هم فقر کوې، هم دي خر لغتي غورځوي",
+    "meaning": {
+      "fa": "بدبختی روی بدبختی؛ هم فقیر است و هم کارش خراب می‌شود.",
+      "en": "Trouble on top of trouble: poor, and even his donkey kicks him."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0848",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "هم يې پکښي خوري، هم يې پکښې کوي",
+    "meaning": {
+      "fa": "آدم ناشکر که جایی را که از آن نان می‌خورد، خراب می‌کند.",
+      "en": "An ungrateful person who spoils the place that feeds him."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0849",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هندو زوړ سو، مسلمان نه سو",
+    "meaning": {
+      "fa": "بعضی‌ها با گذشت سال‌ها هم عادت و راه خود را تغییر نمی‌دهند.",
+      "en": "Some people never change, no matter how much time passes."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0850",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هنگر او خپله بنۍ ښه سره پوهېږي",
+    "meaning": {
+      "fa": "اهل یک کار، همدیگر و ابزار کار خود را خوب می‌فهمند.",
+      "en": "People in the same trade understand each other and their tools well."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

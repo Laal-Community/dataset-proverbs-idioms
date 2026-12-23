@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-1001",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چا په كلي كي نه پريښودو او دۀ وييل خر مې د ملك كره وتړۍ",
+    "meaning": {
+      "fa": "کسی که جایی برایش نیست، باز هم توقع بزرگ دارد.",
+      "en": "He was not even let into the village, yet asked to tie his donkey at the chief's house."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1002",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چاړه چې د سرو زرو سي، په نس کې نه وهل کېږي",
+    "meaning": {
+      "fa": "چیز مضر هر قدر هم قیمتی و زیبا باشد، باز هم مضر است.",
+      "en": "Even a golden knife is not to be stuck in your belly."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1003",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چرندک په خوب کې پښې اسمان ته نيسي، واي که نړيدى پر پښو به مې تکيه سي",
+    "meaning": {
+      "fa": "کسی که خود را بیش از اندازه مهم می‌پندارد.",
+      "en": "The bird sleeps with its feet up, thinking it will hold up the falling sky."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1004",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چرگه معلومه نه، چرگوړي اسمان ته وختل",
+    "meaning": {
+      "fa": "کسی که اصل و نسب معلوم ندارد، زیاد بلندپروازی می‌کند.",
+      "en": "The hen is unknown, but the chicks have flown to the sky; upstarts act too big."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1005",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چغول و کوزې ته ويل سورۍ",
+    "meaning": {
+      "fa": "هر کس اولاد خود را زیبا و خوب می‌بیند.",
+      "en": "The dung beetle calls its own child beautiful."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1006",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چه غورځي هغه پرځي",
+    "meaning": {
+      "fa": "کسی که عجله و جست‌وخیز کند، به زمین می‌خورد.",
+      "en": "Whoever rushes ahead will fall."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1007",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي ابا، هغه سي يې کبا",
+    "meaning": {
+      "fa": "اولاد مثل پدر خود می‌شود.",
+      "en": "Like father, like robe; children take after their father."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1008",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي ادې، هغسي يې پايڅې",
+    "meaning": {
+      "fa": "اولاد مثل مادر خود می‌شود.",
+      "en": "Like mother, like trousers; children take after their mother."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1009",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي اوبه لوړي تر خولې سي، شيرين زوى لاندي تر پښي سي",
+    "meaning": {
+      "fa": "در خطر بزرگ، آدم حتی عزیزترین کس را برای نجات خود قربانی می‌کند.",
+      "en": "When water rises to the mouth, even a dear son goes under the feet."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1010",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي اوسې، په خوى به دهغو سې",
+    "meaning": {
+      "fa": "با هر کس زندگی کنی، اخلاق او را می‌گیری.",
+      "en": "You take on the habits of those you live with."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1011",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي اړ سوې و خره ته به وايي چې بابا!",
+    "meaning": {
+      "fa": "وقتی محتاج شوی، به آدم پست هم احترام می‌کنی.",
+      "en": "When you are in need, you'll even call a donkey 'father'."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1012",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي اړ سوې و هندو ته به وايي چې ما ما !",
+    "meaning": {
+      "fa": "وقتی محتاج شوی، به بیگانه هم مثل خویش احترام می‌کنی.",
+      "en": "When you are in need, you'll call a stranger 'uncle'."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1013",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي اړ نسې،وړ به نه سې",
+    "meaning": {
+      "fa": "تا سختی و نیاز را نچشی، پخته و لایق نمی‌شوی.",
+      "en": "Until you face need, you won't become capable."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1014",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي بد کوې، بد مه مومې",
+    "meaning": {
+      "fa": "اگر بدی کنی، بدی می‌بینی.",
+      "en": "If you do bad, you will meet bad."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1015",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي بد گرځي، بد به پرزي",
+    "meaning": {
+      "fa": "کسی که راه بد برود، آخرش بد می‌افتد.",
+      "en": "Whoever walks badly will fall badly."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1016",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي تنگ سي، نو په جنگ سي",
+    "meaning": {
+      "fa": "وقتی کسی در تنگنا گیر بیفتد، به جنگ و دعوا رو می‌آورد.",
+      "en": "When cornered, a person will fight."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1017",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي تور نه مري، بور هم نه مري",
+    "meaning": {
+      "fa": "اگر بزرگ‌تر نمیرد، کوچک‌تر هم نمی‌میرد؛ سرنوشت همه یکی است.",
+      "en": "If the black one doesn't die, neither will the brown one."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1018",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي جنگ سوړ سو، ميرى تود سو",
+    "meaning": {
+      "fa": "وقتی جنگ تمام شود، دشمنی و کینه داغ‌تر می‌شود.",
+      "en": "When the fighting cools, the feud heats up."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1019",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي جنگ نه کوې تر ځان لو ډبره اخلى",
+    "meaning": {
+      "fa": "اگر جنگ هم نمی‌کنی، خود را قوی نشان بده تا کسی جرأت حمله نکند.",
+      "en": "Even if you won't fight, carry a stone bigger than yourself."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1020",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي حج حج لري، عاقبت به حاجي سې",
+    "meaning": {
+      "fa": "اگر پیوسته دنبال هدفی باشی، آخر به آن می‌رسی.",
+      "en": "Keep saying 'Hajj, Hajj' and you'll end up a Hajji."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1021",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي خان يې، په ياران يې چې ياران نه وي توري خاوري د بيا بان يې",
+    "meaning": {
+      "fa": "بزرگی آدم به دوستان و یاران اوست؛ بدون آن‌ها هیچ است.",
+      "en": "You are a chief only with friends; without them you're desert dust."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1022",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي خداى يې ورکوي، دا نه وايي چې کور دي چيري دى ؟",
+    "meaning": {
+      "fa": "وقتی خدا روزی بدهد، از هر جا می‌رساند.",
+      "en": "When God gives, He doesn't ask where your house is."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1023",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي خداى يې پري وهي مړونه يې راگرځوي، چې مړونه يې پري وهي خداى يې نه راگر ځوي",
+    "meaning": {
+      "fa": "زخم مردم شاید جبران شود، اما کسی که خدا از او برگردد، جبران ندارد.",
+      "en": "What people ruin can be restored, but whom God abandons cannot."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1024",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي خر نه لري، خر نه ارزې",
+    "meaning": {
+      "fa": "کسی که هیچ چیز ندارد، ارزش کمی پیش مردم دارد.",
+      "en": "He who has no donkey isn't worth a donkey."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1025",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي خپل کړې يې سپيتانه، ځيني ځغلي تل ميړانه",
+    "meaning": {
+      "fa": "اگر با آدم‌های بزدل همراه شوی، شجاعت از تو دور می‌شود.",
+      "en": "Befriend cowards and bravery runs away from you."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0601",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زوړ سوې، د جمعې ورځ دي ونه پيژند له",
+    "meaning": {
+      "fa": "عمرت را بی‌فایده گذراندی و از چیزهای ساده هم خبر نشدی.",
+      "en": "You grew old and still didn't recognize Friday; you lived without learning."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0602",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زوړ يار ځين کړى آس دى",
+    "meaning": {
+      "fa": "دوست قدیمی همیشه آماده و قابل اعتماد است.",
+      "en": "An old friend is a saddled horse, always ready."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0603",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "زړه پر زړه دى",
+    "meaning": {
+      "fa": "احساس دو نفر نسبت به هم یکسان است.",
+      "en": "Heart to heart; feelings are mutual."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0604",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زړه چې مين سي ښآيست نه غواړي، خوب چې درسي بآلښت نه غواړي",
+    "meaning": {
+      "fa": "عاشق به زیبایی نگاه نمی‌کند و خواب به بالش ضرورت ندارد.",
+      "en": "A heart in love doesn't need beauty, and sleep doesn't need a pillow."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0605",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زکات د مال خيره ده",
+    "meaning": {
+      "fa": "دادن زکات به مال برکت می‌آورد.",
+      "en": "Zakat is the blessing of wealth."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0606",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ساده سړی خدای ساتي",
+    "meaning": {
+      "fa": "خدا آدم ساده و بی‌آزار را نگه می‌دارد.",
+      "en": "God protects the simple-hearted."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0607",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "ستا ده نو د مړې خوا سودا ده",
+    "meaning": {
+      "fa": "معاملهٔ تو بی‌فایده و بی‌جان است.",
+      "en": "Yours is a lifeless deal."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0608",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "ستا وار سپي وخوړ",
+    "meaning": {
+      "fa": "فرصتت از دستت رفت.",
+      "en": "The dog ate your turn; you missed your chance."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0609",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ستا يې خپله، زما يې خپله",
+    "meaning": {
+      "fa": "مال و کار هر کس از خودش است؛ حساب‌ها جدا باشد.",
+      "en": "Yours is yours and mine is mine."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0610",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "ستا يې قدم، زما يې ليمه",
+    "meaning": {
+      "fa": "خوش آمدی؛ قدمت روی چشمم.",
+      "en": "Your step on my eyes; you are most welcome."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0611",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سترگې له سترگو شرمېږي",
+    "meaning": {
+      "fa": "وقتی روبه‌رو باشی، شرم می‌کنی و بدی نمی‌کنی.",
+      "en": "Eyes feel shy before eyes; face to face, people hold back."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0612",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ستړو و گټل، هوساوو و خوړل",
+    "meaning": {
+      "fa": "زحمت را یکی کشید و فایده‌اش را دیگری برد.",
+      "en": "The tired ones earned it, the idle ones ate it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0613",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ستړې ورځ دوست نه لري",
+    "meaning": {
+      "fa": "در روز سختی کسی دوست آدم نمی‌ماند.",
+      "en": "A hard day has no friends."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0614",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سر په مال ساته عزت په دواړو",
+    "meaning": {
+      "fa": "جان را با مال نگه دار و عزت را با هر دو.",
+      "en": "Protect your life with your wealth, and your honour with both."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0615",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سر څه په يوه لوټۀ سپيره، څه په سلو",
+    "meaning": {
+      "fa": "یک کار را بعضی با خرج کم و بعضی با خرج زیاد انجام می‌دهند.",
+      "en": "Some shave their head with one jug of water, some with a hundred."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0616",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سر چې د شال لايق وي د ملتانه ورته راځي",
+    "meaning": {
+      "fa": "کسی که لایق باشد، نعمت از هر جای دور به او می‌رسد.",
+      "en": "A head worthy of a shawl gets one, even from far Multan."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0617",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "سره پينه غوآړي، مالگه څکي ؟",
+    "meaning": {
+      "fa": "کارش با هدفش جور نمی‌آید.",
+      "en": "He wants one thing but does the opposite."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0618",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سل د زرگر، يو د گگر",
+    "meaning": {
+      "fa": "یک ضربهٔ قوی و کاری از صد ضربهٔ ضعیف بهتر است.",
+      "en": "A hundred taps of the goldsmith, one blow of the blacksmith."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0619",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سل دي ومره، يو دي مه مره",
+    "meaning": {
+      "fa": "هر چیز را از دست بدهی، مهم نیست، به شرطی که خودت سلامت باشی.",
+      "en": "Lose a hundred things, but don't lose yourself."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0620",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سل ديي ومره، يو دي مه مره",
+    "meaning": {
+      "fa": "صد چیز دیگرت از بین برود، اما خودت سلامت باشی.",
+      "en": "May a hundred of yours die, but not you."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0621",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سل روپۍ پور کړه د ژمي شپه په کور کړه",
+    "meaning": {
+      "fa": "در زمستان در خانه بمان، حتی اگر قرض کنی.",
+      "en": "Borrow money if you must, but spend the winter night at home."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0622",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سل روپۍ پور کړه، د ژمي شپه پر کور کړه",
+    "meaning": {
+      "fa": "حتی اگر قرض کنی، شب زمستان را در خانهٔ خود بگذران.",
+      "en": "Borrow a hundred rupees, but spend the winter night at home."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0623",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سل سرونه خشتوي، يو سر خريي",
+    "meaning": {
+      "fa": "لاف کارهای بزرگ را می‌زند، اما کار کوچک را هم کرده نمی‌تواند.",
+      "en": "He claims to shape a hundred heads, but can't shave one."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0624",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سل سرونه خشتوې، يو هم خريلاى نسي",
+    "meaning": {
+      "fa": "ادعای کار بزرگ دارد، اما از پس یک کار ساده هم برآمده نمی‌تواند.",
+      "en": "You'd build a hundred heads but can't shave even one."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0625",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سل سمنده ښنده، دا بله سه (څخه ) ځان ساته",
+    "meaning": {
+      "fa": "از صد خطر بگذر، اما از این یکی خود را نگه دار.",
+      "en": "Survive a hundred dangers, but guard yourself from this one."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

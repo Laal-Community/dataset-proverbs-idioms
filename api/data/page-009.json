@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0201",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "انسان کله درياب، کله کرياب وى",
+    "meaning": {
+      "fa": "حال انسان یکسان نیست؛ گاهی پر و بزرگ است و گاهی خالی و کوچک.",
+      "en": "A person is sometimes a river, sometimes a dry bed: life has ups and downs."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0202",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "انسان، تابع د احسان",
+    "meaning": {
+      "fa": "آدم با مهربانی و احسان رام می‌شود.",
+      "en": "People are won over by kindness."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0203",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "انگور خوره، غنم راوړه باغ دي خپل دى",
+    "meaning": {
+      "fa": "از فایده‌اش استفاده کن و غم چیزهای دیگر را نخور.",
+      "en": "Eat the grapes and don't worry about the rest; enjoy the benefit."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0204",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "او س نو ته ښه سوې که د خيرک مور",
+    "meaning": {
+      "fa": "به طعنه به کسی گفته می‌شود که خیلی دیر به راه آمده است.",
+      "en": "A sarcastic remark to someone who has improved far too late."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0205",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "او گره په تلوار نه سړېږي",
+    "meaning": {
+      "fa": "کارها با عجله درست نمی‌شود و صبر لازم است.",
+      "en": "Hot porridge doesn't cool faster if you hurry; be patient."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0206",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "اوبه خړوي او ماهيان پکښي نيسي",
+    "meaning": {
+      "fa": "کسی که عمداً اوضاع را خراب می‌کند تا از آن فایده بگیرد.",
+      "en": "Someone who stirs up trouble on purpose to profit from it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0207",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اوبه د لوړي خوا خړېږي",
+    "meaning": {
+      "fa": "خرابی و فساد اول از بزرگان و بالادستان شروع می‌شود.",
+      "en": "Corruption starts at the top."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0208",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اوبه په ډانگ نه بيلېږي",
+    "meaning": {
+      "fa": "خویشاوندان با دعوا از هم جدا نمی‌شوند.",
+      "en": "Water can't be split with a stick: family can't be divided by quarrels."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0209",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اوبه په ډانگ نه بېلېږي",
+    "meaning": {
+      "fa": "خویش و قوم با دعوا از هم جدا نمی‌شوند.",
+      "en": "You cannot split water with a stick; family stays family."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0210",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اوبه چې تر سر لوړي سي څه يوه لويشت څه يو نيزه",
+    "meaning": {
+      "fa": "وقتی کسی در مشکل غرق شد، کم و زیاد شدن آن دیگر فرقی نمی‌کند.",
+      "en": "Once you are deep in trouble, a little more or less makes no difference."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0211",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اوبو اخيستى ځگ ته املې وهي",
+    "meaning": {
+      "fa": "آدم درمانده به هر چیز کوچک هم امید می‌بندد.",
+      "en": "A drowning person clutches at anything, even foam."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0212",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اوبواخيستی ځگ ته هم لاس اچوي",
+    "meaning": {
+      "fa": "آدم در حال غرق شدن به هر چیز چنگ می‌زند.",
+      "en": "A drowning man clutches at foam."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0213",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "اور يې په اوبو کې بل دى",
+    "meaning": {
+      "fa": "کسی که بسیار زیرک و چالاک است و کار ناممکن را ممکن می‌سازد.",
+      "en": "He is so clever he can do the impossible."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0214",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "اوس يې سر ته دوې گوتي نه رسېږي",
+    "meaning": {
+      "fa": "کسی که مغرور شده و خود را خیلی بالا می‌گیرد.",
+      "en": "He has become so proud that he thinks himself above everyone."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0215",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اوسپنه چې ټکېږي، لا پخېږي",
+    "meaning": {
+      "fa": "سختی‌ها آدم را پخته‌تر و قوی‌تر می‌سازد.",
+      "en": "Hardship makes a person stronger, like iron that is hammered."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0216",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اول ديوال، پسې نهال",
+    "meaning": {
+      "fa": "اول از چیزی محافظت کن، بعد آن را بساز؛ کار را به ترتیب درست انجام بده.",
+      "en": "First build the wall, then plant the tree; do things in the right order."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0217",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اول سلام، پسې کلام",
+    "meaning": {
+      "fa": "اول با ادب سلام کن، بعد گپ بزن.",
+      "en": "Greet first, then talk."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0218",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اول نوک ځاى پسې سوک ځاى",
+    "meaning": {
+      "fa": "کسی که اول جای کمی بگیرد، کم‌کم جای بیشتر می‌خواهد.",
+      "en": "Give someone room for a fingernail and soon they want room for a fist."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0219",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اول ځان، پسې جهان",
+    "meaning": {
+      "fa": "اول به کار خودت برس، بعد به کار دیگران.",
+      "en": "Take care of yourself first, then the world."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0220",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اوږ د رنځ د مرگ کرول دي",
+    "meaning": {
+      "fa": "مریضی دوامدار، نشانهٔ نزدیک شدن مرگ است.",
+      "en": "A long illness is the forerunner of death."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0221",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اوښ ته يې ويل دا غاړه دي ولي کږه ده ؟ هغه ويل کم ځاى مې سم دى چې غاړه مې کږه بولې",
+    "meaning": {
+      "fa": "کسی که سراپا عیب دارد، گرفتن یک عیبش معنی ندارد.",
+      "en": "When everything about someone is flawed, pointing out one flaw is pointless."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0222",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اوښ په پچه وختم، كشمير مې وليدو",
+    "meaning": {
+      "fa": "با یک کامیابی کوچک خیال کرد که به همه چیز رسیده است.",
+      "en": "He climbed onto a camel's hump and thought he saw Kashmir."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0223",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "اوښ چې نه چو کېږي غڼ يې څوک پرې کوي",
+    "meaning": {
+      "fa": "تا کسی سر خم نکند، دیگران نمی‌توانند از او چیزی بگیرند.",
+      "en": "If you don't give in, no one can take advantage of you."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0224",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "اوگره مې درلېږل، خو پاته نسوه",
+    "meaning": {
+      "fa": "کمکی که فرستاده شد اما به کار نیامد یا به جایش نرسید.",
+      "en": "Help that was sent but never really arrived or lasted."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0225",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "باد يې دى د کښې، باران دى په پسې",
+    "meaning": {
+      "fa": "نشانه‌های یک مشکل پیش از خود مشکل پیدا می‌شود.",
+      "en": "Warning signs come before the trouble itself."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

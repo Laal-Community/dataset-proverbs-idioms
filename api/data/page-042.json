@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-1026",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي د خان يې د برکي سدرۍ وي، د سيمه دار به يې څه حال وي ؟",
+    "meaning": {
+      "fa": "وقتی حال بزرگ این‌قدر بد است، حال زیردستانش را خودت فکر کن.",
+      "en": "If the leader is this poor, imagine how bad his followers have it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1027",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي د راوړلو يې نه وې، نو ډکيدلې ولي ؟",
+    "meaning": {
+      "fa": "وقتی نمی‌خواستی کار را تمام کنی، چرا شروعش کردی؟",
+      "en": "If you weren't going to finish it, why did you start it?"
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1028",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي داسي يار لري، نو خود به نر راوړي",
+    "meaning": {
+      "fa": "کسی که چنین رفیق خوب دارد، کارش خودبه‌خود پیش می‌رود.",
+      "en": "Someone with such a friend will manage on his own."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1029",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي روژه سي،لوى لري به ښکاره سي",
+    "meaning": {
+      "fa": "وقت امتحان معلوم می‌شود که کی واقعاً دیندار است و کی ریاکار.",
+      "en": "When Ramadan comes, it shows who is truly pious and who only looks it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1030",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي زما په ډوډۍ څه سي، هغه زما د مور ميړه سي",
+    "meaning": {
+      "fa": "هر کسی که نان مرا بدهد، بالای من حکم می‌کند.",
+      "en": "Whoever provides my bread gets to rule over me."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1031",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي زه بې خاونده يم، پر دنيا دي مړوښه نه وي",
+    "meaning": {
+      "fa": "آدم تنها و بی‌سرپرست از دنیا خیری نمی‌بیند.",
+      "en": "A person with no one to support them finds no joy in the world."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1032",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي زوړ سو، نو پرو ړ سو",
+    "meaning": {
+      "fa": "وقتی آدم پیر شود، کم‌زور و درمانده می‌شود.",
+      "en": "Once you grow old, you become weak and helpless."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1033",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي زوړ سوم، اوس د هري گادړي دپيغور سوم",
+    "meaning": {
+      "fa": "وقتی آدم پیر شود، همه به او طعنه می‌زنند.",
+      "en": "When you grow old, everyone starts taunting you."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1034",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي سر دي نه خوږېږي، داغ يې مه اېږده",
+    "meaning": {
+      "fa": "وقتی مشکلی نداری، خودت را بی‌جا در دردسر نینداز.",
+      "en": "If your head doesn't hurt, don't put a hot iron on it; don't look for trouble."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1035",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي سهار وختي بيدار دى، که غل وى زما يار دى",
+    "meaning": {
+      "fa": "کسی که صبح وقت بیدار می‌شود قابل قدر است، حتی اگر آدم خوبی نباشد.",
+      "en": "I value anyone who wakes up early, even if he is a thief."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1036",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي شپه ي تر منځ وي، د هغي بلا مه يريږه",
+    "meaning": {
+      "fa": "برای بلایی که هنوز نیامده، پیشاپیش غصه نخور.",
+      "en": "Don't fear trouble that is still a night away."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1037",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي غر، هغسي يې کر بوڼى",
+    "meaning": {
+      "fa": "هر جا و هر کس، چیزهایش هم مثل خودش است.",
+      "en": "As the mountain is, so are its bushes; things take after their source."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1038",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي غل نه تښتي، مل دي و تښتي",
+    "meaning": {
+      "fa": "اگر دشمن از جایش نمی‌رود، بهتر است خودت و همراهت دور شوید.",
+      "en": "If the thief won't run away, then you and your companion should leave."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1039",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي غل نه يم د باچا څه نه بيرېږم",
+    "meaning": {
+      "fa": "کسی که گناه نکرده، از هیچ کس نمی‌ترسد.",
+      "en": "Since I am no thief, I don't fear the king; the innocent have nothing to fear."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1040",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي غول خوري، کاچوغه په ملا کې وهي",
+    "meaning": {
+      "fa": "آدم بی‌شرم کار زشت می‌کند و باز هم به آن افتخار می‌کند.",
+      "en": "A shameless person does something disgusting and still shows off about it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1041",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي غوږ گران وي والى يې هم گران وي",
+    "meaning": {
+      "fa": "وقتی کسی را دوست داری، چیزهای مربوط به او هم برایت عزیز است.",
+      "en": "If someone's ear is dear to you, so is their earring."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1042",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي لاس و درېږي، خوله هم درېږي",
+    "meaning": {
+      "fa": "وقتی کار نکنی، نانی هم برای خوردن نداری.",
+      "en": "When the hand stops working, the mouth stops eating."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1043",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "چي لالا سوى وو داسي وار ى يې نه وو کړى",
+    "meaning": {
+      "fa": "کسی که چنین کاری را تا حالا هیچ کس نکرده بود؛ یعنی کاری بی‌سابقه.",
+      "en": "Even the big brother had never done such a thing; something unheard of."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1044",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي لرې يې خوره، کنه مره",
+    "meaning": {
+      "fa": "اگر داری بخور، اگر نداری باید سختی بکشی.",
+      "en": "Eat if you have it, otherwise starve."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1045",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي له ياره ژاړې، له ځانه ژاړې",
+    "meaning": {
+      "fa": "وقتی برای رفیقت گریه می‌کنی، در اصل برای غم خودت گریه می‌کنی.",
+      "en": "When you cry for a friend, you are really crying for yourself."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1046",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي مال يې ورک سي، ايمان يې ورک سي",
+    "meaning": {
+      "fa": "وقتی آدم همه چیزش را از دست بدهد، گاهی دین و اخلاقش را هم از دست می‌دهد.",
+      "en": "Whoever loses his wealth may lose his faith too."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1047",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي مالگه يې وڅکې، نمک دان يې مه ماتوه",
+    "meaning": {
+      "fa": "به کسی که نان و نمکش را خوردی خیانت نکن.",
+      "en": "If you've tasted someone's salt, don't break their salt-cellar; don't betray those who fed you."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1048",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي مرئي لرې، مربا به خورې",
+    "meaning": {
+      "fa": "اگر کمک‌کننده و خدمتگار داشته باشی، زندگی‌ات شیرین می‌شود.",
+      "en": "If you have someone to help you, you'll enjoy sweet things."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1049",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چي مرغه غوندي رپېږي، تر نصيب به نه تيرېږې",
+    "meaning": {
+      "fa": "هر قدر هم تلاش کنی، از قسمت و تقدیرت بیشتر نمی‌رسی.",
+      "en": "However much you flutter like a bird, you can't go beyond your fate."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1050",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "چي مرگ سوى وو داسي مړي يې نه وو کړى",
+    "meaning": {
+      "fa": "چیزی آن‌قدر سخت و بی‌سابقه که حتی مرگ هم چنین نکرده بود.",
+      "en": "Even death had never killed like this; something unheard of."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

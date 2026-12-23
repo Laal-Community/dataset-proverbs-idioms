@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0776",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مور ( کونډه ) د زوى په هيله د ميړه و لويده",
+    "meaning": {
+      "fa": "به امید چیزی که نیامده، چیزی را که داشت از دست داد.",
+      "en": "Hoping for a son, the mother lost her husband; chasing a hope she lost what she had."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0777",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مور چې روې ( بلا ) هم سي د زوى زړه نه خوري",
+    "meaning": {
+      "fa": "مادر هر چه باشد، به اولاد خود بد نمی‌کند.",
+      "en": "A mother, however bad, never harms her child."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0778",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "موړ د وږى له حاله څه خبر دى",
+    "meaning": {
+      "fa": "سیر از حال گرسنه خبر ندارد.",
+      "en": "The full don't know how the hungry feel."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0779",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "موړ د وږي له حاله څه خبردی",
+    "meaning": {
+      "fa": "آدم سیر از حال آدم گرسنه خبر ندارد.",
+      "en": "The full do not understand the hungry."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0780",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "موړ د وږي په حال څه خبر دى",
+    "meaning": {
+      "fa": "سیر از حال گرسنه خبر ندارد.",
+      "en": "The full don't know how the hungry feel."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0781",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "موړ نس پاړسي وايي",
+    "meaning": {
+      "fa": "وقتی شکم آدم سیر باشد، گپ‌های کلان و پرفیس می‌زند.",
+      "en": "A full stomach speaks fancy words; comfort makes people act grand."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0782",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "موږ يې غله، تادي خداى راجوړ کړي",
+    "meaning": {
+      "fa": "از دست مردم بد، آدم فقط از خدا اصلاح‌شان را می‌خواهد.",
+      "en": "They rob us; may God set you right."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0783",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "موږک په غار نه سو ننوتلى، جارو يې هم په لکۍ پوري غوټه سو",
+    "meaning": {
+      "fa": "خودش به مشکل گرفتار بود، یک بار دیگر هم بالایش اضافه شد.",
+      "en": "The mouse couldn't fit in its hole, and then a broom got tied to its tail."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0784",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ميره مې نوه ليدلې، تر مور مينه",
+    "meaning": {
+      "fa": "مهربانی زیاد و ناگهانی کسی که نزدیک نیست، اکثراً واقعی نیست.",
+      "en": "A new stepmother showing more love than a mother; fake affection."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0785",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ميلمه د خداى رحمت دى",
+    "meaning": {
+      "fa": "مهمان رحمت خداست و باید عزتش کرد.",
+      "en": "A guest is God's blessing."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0786",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ميلمه په تلو ښه ايسي، د کور خاوند په ست",
+    "meaning": {
+      "fa": "مهمان بهتر است زیاد نماند و صاحب‌خانه در خانهٔ خود آرام بنشیند.",
+      "en": "A guest looks good leaving, a host looks good staying at home."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0787",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ميلمه په خوراک ِښه ايسي، د کور خاوند، په راوړلو",
+    "meaning": {
+      "fa": "مهمان باید خوب بخورد و صاحب‌خانه باید با دل‌خوشی پذیرایی کند.",
+      "en": "A guest looks good eating, a host looks good serving."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0788",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "ميله ده، ايله ده",
+    "meaning": {
+      "fa": "جشن و میله است، هر کس آزاد است خوش بگذراند.",
+      "en": "It's a fair, everyone is free."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0789",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ميړه ته مه وايه چې ميړه گيه",
+    "meaning": {
+      "fa": "به آدم دلیر لازم نیست بگویی دلیر است؛ کارش خودش نشان می‌دهد.",
+      "en": "A brave man doesn't need to be told he's brave."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0790",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ميړه مړکه، ميړانه يې مه ورکوه",
+    "meaning": {
+      "fa": "آدم دلیر اگر بمیرد هم، نباید شجاعت و نامش را از او گرفت.",
+      "en": "Kill a brave man, but don't take away his bravery."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0791",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ميړه يو وار وتله چې من سي، بيا يې مه تله چې کم سي",
+    "meaning": {
+      "fa": "اگر یک بار نام نیک گرفتی، بیهوده خود را دوباره به خطر نیانداز که نامت کم شود.",
+      "en": "A man goes out once and gains worth; going again may lessen it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0792",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ميړه يوه ورځ په غېږ کې نه ځائېږي، بله ورځ په مو ټه کې ځائېږي",
+    "meaning": {
+      "fa": "روزگار آدم یک‌رقم نمی‌ماند؛ امروز کلان و فردا کوچک می‌شود.",
+      "en": "One day a man is too big for an embrace, the next he fits in a fist."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0793",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ميږي هم په خپل كور مست وي",
+    "meaning": {
+      "fa": "هر کس در خانهٔ خود شاه است.",
+      "en": "Even an ant is proud in its own home."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0794",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مځکه هغه سوځي، چې اور پر بل وي",
+    "meaning": {
+      "fa": "درد را کسی می‌فهمد که خودش به آن گرفتار است.",
+      "en": "Only the ground where the fire burns feels the heat."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0795",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مړ مې که، مال مې مه غنده",
+    "meaning": {
+      "fa": "آدم عیب‌گرفتن از مال و داشته‌اش را از هر چیز بدتر می‌داند.",
+      "en": "Kill me if you like, but don't belittle my property."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0796",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "مړ په همدې سو چې نفس يې و خوت",
+    "meaning": {
+      "fa": "علت آشکاری را گفتن که همه می‌دانند؛ گپ بی‌فایده.",
+      "en": "He died because his breath ran out; stating the obvious."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0797",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مړى چې خداى شرموي پر ولانگه گوز واچوي",
+    "meaning": {
+      "fa": "وقتی خدا کسی را رسوا کند، در بدترین وقت و جای رسوا می‌شود.",
+      "en": "When God wants to shame someone, it happens at the worst moment."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0798",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مېړونه مري اونومونه يې پاتې کېږي",
+    "meaning": {
+      "fa": "آدم‌ها می‌میرند، اما نام نیک‌شان باقی می‌ماند.",
+      "en": "Men die, but their names remain."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0799",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مېږى تر ځان لوى بار وړي",
+    "meaning": {
+      "fa": "با همت و تلاش، کوچک‌ترین کس هم کارهای کلان می‌کند.",
+      "en": "An ant carries a load bigger than itself."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0800",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "نابلده غله جمات ماتوي",
+    "meaning": {
+      "fa": "آدم ناوارد کار را خراب می‌کند.",
+      "en": "An inexperienced thief breaks into the mosque."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

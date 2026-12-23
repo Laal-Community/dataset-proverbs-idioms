@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0351",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپله خوله هم کلا ده هم بلا",
+    "meaning": {
+      "fa": "زبان آدم هم می‌تواند او را نگه دارد و هم به دردسر بیندازد.",
+      "en": "Your own mouth is both your fortress and your disaster."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0352",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپله د خو مې خپله ده، د بل د دي خداى راخپله کړي",
+    "meaning": {
+      "fa": "آدم حریص مال خودش را نگه می‌دارد و مال دیگران را هم می‌خواهد.",
+      "en": "What's mine is mine, and may God make yours mine too; said of greed."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0353",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپله لاسه، گله لاسه",
+    "meaning": {
+      "fa": "وقتی مشکل را خودت درست کردی، از دیگران گله نکن.",
+      "en": "You did it with your own hand, so whom can you blame?"
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0354",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپله نيک بختي د نورو په بد بختي کې مه غواړه",
+    "meaning": {
+      "fa": "خوشی خود را در بدبختی دیگران نخواه.",
+      "en": "Don't seek your own good fortune in other people's misfortune."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0355",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپله ژبه هم کلاده هم بلا",
+    "meaning": {
+      "fa": "زبان آدم هم می‌تواند او را نگه دارد و هم به بلا بیندازد.",
+      "en": "Your tongue can protect you or get you into trouble."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0356",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خپلوان بۀ سره جوړ سي، دو راباڼي به مخ تور سي",
+    "meaning": {
+      "fa": "خویشاوندان آخر با هم آشتی می‌کنند و کسانی که بین‌شان را خراب کردند، رسوا می‌شوند.",
+      "en": "Relatives will make up, and those who stirred trouble will be shamed."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0357",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "خړو مړه که، خړو بيده که",
+    "meaning": {
+      "fa": "هم کار خراب می‌کند و هم آن را پنهان می‌کند.",
+      "en": "He both kills and puts to sleep; doing harm and covering it up."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0358",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "د انا دغونه اوگره وه چې په څټلو کې تمامه سوه",
+    "meaning": {
+      "fa": "چیزی آن‌قدر کم بود که فقط با چشیدن تمام شد.",
+      "en": "Grandma's porridge was so little it was finished in the tasting."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0359",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د انسان لاس لکه سره زر دى",
+    "meaning": {
+      "fa": "دست‌های آدم، یعنی کار و مهارتش، مثل طلا ارزش دارد.",
+      "en": "A person's hands are like gold; skill and work are precious."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0360",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د اور زور د نغري پر کومي وي",
+    "meaning": {
+      "fa": "زور و توان هر چیز در نتیجهٔ کارش معلوم می‌شود.",
+      "en": "The strength of a fire shows at the mouth of the stove."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0361",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "د اوښ پر شا داسي ډيري ډمامې وهل سوي دي",
+    "meaning": {
+      "fa": "آدم باتجربه از سر و صدا و تهدید نمی‌ترسد.",
+      "en": "Many drums have been beaten on this camel's back; he's seen it all."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0362",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د اوښانو بيگار وو، کيدړي هم ځغاستې",
+    "meaning": {
+      "fa": "کسی که بی‌جا در کاری که به او ربطی ندارد، خودش را داخل می‌کند.",
+      "en": "The camels were called for duty, and the jackals came running too."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0363",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "د اوښه يې پرې که، په اوښ يې پوري که",
+    "meaning": {
+      "fa": "از یک جا گرفتن و به همان جا دادن؛ کاری که هیچ چیز را تغییر نمی‌دهد.",
+      "en": "Cut it from the camel and stick it back on the camel."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0364",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "د بابا د غونه ږيره وه چې په تاويزو کې ولاړه",
+    "meaning": {
+      "fa": "چیزی که کم‌کم و تکه‌تکه از دست رفت تا تمام شد.",
+      "en": "Grandpa's beard went bit by bit into amulets until it was gone."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0365",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بارانه تښتيدمه، د ناوي لاندي مي شپه شوه",
+    "meaning": {
+      "fa": "از یک مشکل فرار کرد و به مشکل بدتر گرفتار شد.",
+      "en": "He fled the rain and ended up under the gutter."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0366",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بارانه ځغاستى، تر ناوې لاندي يې شپه سوه",
+    "meaning": {
+      "fa": "از یک مشکل فرار کرد و در مشکل بدتر افتاد.",
+      "en": "He ran from the rain and spent the night under the gutter."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0367",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د باچا باچاهي ځي، د مزدور مزدوري نه ځي",
+    "meaning": {
+      "fa": "قدرت و مقام از بین می‌رود، اما کار و هنر آدم همیشه با او می‌ماند.",
+      "en": "A king can lose his kingdom, but a laborer never loses his labor."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0368",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بخت ځآى يې، بې بختۍ نيولى",
+    "meaning": {
+      "fa": "جایی که باید خوش‌بختی می‌بود، بدبختی آمد.",
+      "en": "Misfortune took the place where luck should have been."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0369",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بخيل کاسه چپه، لاس يې تور، خوله يې سپيره",
+    "meaning": {
+      "fa": "آدم بخیل نه خیر می‌رساند و نه خودش خوش است.",
+      "en": "The miser's bowl is upside down, his hand dirty, his mouth dry."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0370",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بدو پاى خراب دى",
+    "meaning": {
+      "fa": "عاقبت کار بد، بد است.",
+      "en": "Evil ends badly."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0371",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بدو پاى روغه جوړه ده",
+    "meaning": {
+      "fa": "آخر هر دعوا آشتی است.",
+      "en": "Every quarrel ends in making up."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0372",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بزې چې کونه کا کوي د چو پان ډوډۍ دي وخوري",
+    "meaning": {
+      "fa": "کسی که خساره کرده، باید تاوانش را هم بدهد.",
+      "en": "Whoever's goat causes damage should pay for the shepherd's bread."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0373",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بسوگى واده مه ځيني جوړوه",
+    "meaning": {
+      "fa": "از یک چیز کوچک و بی‌ارزش، کار بزرگ نساز.",
+      "en": "Don't make a wedding out of a trifle."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0374",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بل تر زوى خپله ړنده لور ښه ده",
+    "meaning": {
+      "fa": "اولاد خودت، هر قدر عیب داشته باشد، از اولاد دیگران برایت بهتر است.",
+      "en": "Your own blind daughter is better than someone else's son."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0375",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د بل جنگ نيم اختر دى",
+    "meaning": {
+      "fa": "مردم از تماشای دعوای دیگران لذت می‌برند.",
+      "en": "Someone else's fight is half a holiday."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

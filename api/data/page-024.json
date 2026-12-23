@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0576",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دگورشپه نه په کورکېږي",
+    "meaning": {
+      "fa": "مرگ و چیزهای حتمی به وقت خود می‌آیند و از آن فرار نیست.",
+      "en": "The night of the grave is not spent at home; some things are unavoidable."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0577",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "راست اوسه، ناست اوسه",
+    "meaning": {
+      "fa": "راستکار باش تا آرام و بی‌غم زندگی کنی.",
+      "en": "Be honest and you can sit in peace."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0578",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "راستۍ زيوال نه لري",
+    "meaning": {
+      "fa": "راستی هیچ وقت از بین نمی‌رود.",
+      "en": "Truth never fades."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0579",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "رضا يې کړه، ملا يې ورماته کړه",
+    "meaning": {
+      "fa": "اول اعتمادش را به دست آورد و بعد به او ضرر رساند.",
+      "en": "He won his trust and then broke his back."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0580",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "رند دي خپله رندي کوي، د شوده ملگرى خداى دى",
+    "meaning": {
+      "fa": "بگذار آدم بد بدی کند؛ یار آدم نیک خدا است.",
+      "en": "Let the rogue do his roguery; God is the friend of the honest."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0581",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "رنگ دي دغله، ناست يې پرڅه",
+    "meaning": {
+      "fa": "رنگ و حالتش نشان می‌دهد که گناهکار است.",
+      "en": "Your face looks like a thief's; your look gives you away."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0582",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "روغ صورت نيمه پاچاهي ده",
+    "meaning": {
+      "fa": "صحت و سلامتی نصف دولت دنیا است.",
+      "en": "Good health is half a kingdom."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0583",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "روژه مو ( شورت و شپاړس کړه ) شل او نه شپې يې لا سته دى",
+    "meaning": {
+      "fa": "کار کمی کرده و هنوز بیشترش مانده است، اما لاف می‌زند.",
+      "en": "We fasted only a few days and most of the month is still left; little has been done."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0584",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "رښتيا چې راځي، دروغو كلي ړنگ كړي وي",
+    "meaning": {
+      "fa": "تا راستی معلوم شود، دروغ ضرر خود را رسانده است.",
+      "en": "By the time truth arrives, the lie has ruined the village."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0585",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "زامن تارياکي، دوه په يکي",
+    "meaning": {
+      "fa": "فرزندان بی‌کاره و معتاد که هیچ فایده ندارند.",
+      "en": "Opium-addict sons, worthless however many there are."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0586",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زر زرگر ټولوي، خبري در ويزه گر",
+    "meaning": {
+      "fa": "هر کس همان چیزی را جمع می‌کند که کارش است.",
+      "en": "The goldsmith gathers gold, the beggar gathers words."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0587",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "زما يې ستا په پلار څه، زه خپل يا سين پخوم",
+    "meaning": {
+      "fa": "به کار دیگران چه کار دارم؛ من مشغول کار خود هستم.",
+      "en": "What do I care about your father? I am busy with my own business."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0588",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "زما يې غاړه، ستا يې چاړه",
+    "meaning": {
+      "fa": "من کاملاً تسلیم تو هستم؛ هر چه خواستی بکن.",
+      "en": "My neck, your knife; I am at your mercy."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0589",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "زما يې لاس، ستا يې گريوان",
+    "meaning": {
+      "fa": "حساب خود را از تو می‌گیرم و رهایت نمی‌کنم.",
+      "en": "My hand, your collar; I will hold you accountable."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0590",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زما پور دي پر کارگه وي،د کارگه مرگى دي نه وي",
+    "meaning": {
+      "fa": "کسی که از او طلب داری، دعا کن که زنده بماند تا پولت را بدهد.",
+      "en": "May my debt be on the crow, and may the crow not die."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0591",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زه او ته سره راضي، څه به وکي خوار قاضي",
+    "meaning": {
+      "fa": "وقتی دو طرف با هم راضی باشند، کسی دیگر کاری کرده نمی‌تواند.",
+      "en": "If you and I agree, what can the poor judge do?"
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0592",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "زه د کوني قبر په هديره کې پيژنم",
+    "meaning": {
+      "fa": "من گذشته و حقیقت او را خوب می‌شناسم.",
+      "en": "I know exactly where his grave is in the graveyard; I know the truth about him."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0593",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "زه دي بآغ نه وينم، تا وا تارو درغى",
+    "meaning": {
+      "fa": "من هنوز اصل چیز را ندیده‌ام و تو به جزئیاتش رسیده‌ای.",
+      "en": "I haven't even seen your garden, and you're already talking of its details."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0594",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زه زړه په لاس کې ورکړم، دى واي پښتورگى دى",
+    "meaning": {
+      "fa": "تمام محبتم را دادم، اما او قدر نکرد و ناشکری کرد.",
+      "en": "I gave him my heart in my hand, and he said it's a kidney."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0595",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "زه ستړى، ته ناخوښه",
+    "meaning": {
+      "fa": "من زحمت کشیدم و تو باز هم راضی نیستی.",
+      "en": "I'm worn out and you're still not pleased."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0596",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زه پور غواړم، دى نور غواړي",
+    "meaning": {
+      "fa": "من طلب خود را می‌خواهم و او از من بیشتر می‌خواهد.",
+      "en": "I ask for my debt back, and he asks for more."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0597",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زور غالب نه لري",
+    "meaning": {
+      "fa": "در برابر زور کسی پیروز شده نمی‌تواند.",
+      "en": "Nothing beats force."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0598",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زور غونډۍ هواروي",
+    "meaning": {
+      "fa": "با قوت و همت، کارهای سخت هم آسان می‌شود.",
+      "en": "Strength levels even the hills."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0599",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "زور يې د ملخ پټې وهي په مخ",
+    "meaning": {
+      "fa": "زورش هیچ است؛ خیلی ضعیف است.",
+      "en": "His strength is a locust's wing hitting his face; he is very weak."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0600",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زوى چې لا په تاويزونو سو پسي ايله کوه يې",
+    "meaning": {
+      "fa": "فرزندی که با تعویذ و دعا به دست آمده، زیاد نازدانه و بی‌تربیه می‌شود.",
+      "en": "A son gained through charms gets spoiled; let him be."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

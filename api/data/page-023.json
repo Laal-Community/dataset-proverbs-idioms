@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0551",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دوه که مچان سي، د يوې بلا تمام سي",
+    "meaning": {
+      "fa": "وقتی دو نفر یکجا شوند، حتی اگر ضعیف باشند، بر مشکل بزرگ پیروز می‌شوند.",
+      "en": "Even two flies together can finish off a trouble; unity makes the weak strong."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0552",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دوږخ که تود دى که سوړ، زموږ ورته مخ دى",
+    "meaning": {
+      "fa": "چیزی که چاره ندارد، چه خوب چه بد، باید قبولش کرد.",
+      "en": "Hot or cold, we have to face hell anyway; accept what can't be avoided."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0553",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دوکان،دوک دى يا کان",
+    "meaning": {
+      "fa": "تجارت یا فایدهٔ کم دارد یا فایدهٔ بسیار زیاد.",
+      "en": "A shop is either a spindle or a mine; business brings small or great gain."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0554",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دوې هندوانې په يوه لاس کې نه ځائېږي",
+    "meaning": {
+      "fa": "دو کار بزرگ را همزمان نمی‌شود انجام داد.",
+      "en": "You can't hold two watermelons in one hand."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0555",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دى خپله چاړه په اوبو کې ويني",
+    "meaning": {
+      "fa": "او خطر یا عیب خود را می‌بیند و از آن می‌ترسد.",
+      "en": "He sees his own knife in the water; he is wary of his own doing."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0556",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دى لا تر اوسه پر هغه پخواني خره سپور دى",
+    "meaning": {
+      "fa": "هنوز به همان روش و فکر کهنه چسپیده است.",
+      "en": "He is still riding the same old donkey; he hasn't changed his old ways."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0557",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دى لکه د جنت مرغومى په هر کور کې ايله دى",
+    "meaning": {
+      "fa": "او همه جا عزیز و خوش‌آمد است.",
+      "en": "He is like a bird of paradise, welcome in every house."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0558",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دى لکه د هندوانو مومن ( کوچنى )د دوږخ او جنت تر منځ پروت دى",
+    "meaning": {
+      "fa": "در حالت سرگردانی است؛ نه این طرف است نه آن طرف.",
+      "en": "He is stuck in between, belonging neither here nor there."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0559",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دى نو اول لري، اخير نلري",
+    "meaning": {
+      "fa": "کار یا گپش شروع دارد، اما تمام نمی‌شود.",
+      "en": "He has a beginning but no end; his talk or work never finishes."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0560",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دى نو خر د باره سره په گڼده وهي",
+    "meaning": {
+      "fa": "کار را بی‌فکر انجام می‌دهد و هم بار و هم حیوان را خراب می‌کند.",
+      "en": "He drives the loaded donkey into the pile; he acts carelessly and ruins everything."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0561",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دى نو د مړه څخه کونه غواړي",
+    "meaning": {
+      "fa": "از کسی چیزی می‌خواهد که اصلاً ندارد.",
+      "en": "He asks the dead for something; he wants the impossible."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0562",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دى نو وارى کوي، او لاس تر شا نسي",
+    "meaning": {
+      "fa": "ادعا می‌کند، اما کار ساده‌ای را هم نمی‌تواند انجام دهد.",
+      "en": "He claims a lot but can't do even a simple thing."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0563",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دى نو پر تړلي دوکان حواله ورکوي",
+    "meaning": {
+      "fa": "وعدهٔ بی‌فایده و ناشدنی می‌دهد.",
+      "en": "He sends you to a closed shop; he gives useless promises."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0564",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دى نو په جنگ کې نرخ معلوموي",
+    "meaning": {
+      "fa": "کار را در وقت نامناسب انجام می‌دهد.",
+      "en": "He asks about prices in the middle of a fight; he acts at the wrong time."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0565",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دى نو په ويښه خوب ويني",
+    "meaning": {
+      "fa": "خیال‌پردازی می‌کند و آرزوهای ناشدنی دارد.",
+      "en": "He dreams while awake; he lives in fantasies."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0566",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دى نو کونه او پرتوگ په جنگ ( شر ) سره اچوي",
+    "meaning": {
+      "fa": "برای یک گپ کوچک تمام آبروی خود را وسط جنجال می‌اندازد.",
+      "en": "He throws everything he has into the quarrel."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0567",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دى يې تر ويش په سر شکوني خوښ دى",
+    "meaning": {
+      "fa": "به چیز کوچک خوش است و سهم اصلی را نمی‌خواهد.",
+      "en": "He is happier with a small treat than with his real share."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0568",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دى چې ما ويني چاړه نه ويني، چې چاړه ويني نو ما نه ويني",
+    "meaning": {
+      "fa": "آدم نمی‌تواند همزمان به دو چیز توجه کند.",
+      "en": "When he looks at me he doesn't see the knife, and when he sees the knife he doesn't see me."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0569",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ديوال ته يې ويل څونه عمر لرې ؟ځواب يې ورکړ د کاگله پوښتنه وکړه",
+    "meaning": {
+      "fa": "حقیقت را از کسی بپرس که همیشه همراهش بوده و از نزدیک دیده است.",
+      "en": "Asked its age, the wall said: ask the plaster; ask the one who was there."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0570",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ديوال چې د تاداوه کوږ سو، بيا نه سمېږي",
+    "meaning": {
+      "fa": "کاری که از اول کج و غلط شروع شود، بعد درست نمی‌شود.",
+      "en": "A wall built crooked from the foundation never becomes straight."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0571",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ديوالونه هم غوږونه لري",
+    "meaning": {
+      "fa": "در گپ زدن احتیاط کن، شاید کسی بشنود.",
+      "en": "Walls have ears."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0572",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ديولاس څخه ټک نه خيژي",
+    "meaning": {
+      "fa": "کار با یک نفر پیش نمی‌رود؛ همکاری لازم است.",
+      "en": "One hand cannot clap; you need others."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0573",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دپلار گټلې زوى ته اسانه ده",
+    "meaning": {
+      "fa": "مالی که پدر با زحمت جمع کرده، برای پسر آسان به دست می‌آید و قدرش را نمی‌داند.",
+      "en": "What the father earned comes easy to the son."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0574",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دړندو په ښار کې يوسترگى پاچا ده",
+    "meaning": {
+      "fa": "در میان نادانان، کسی که کمی بداند، بزرگ حساب می‌شود.",
+      "en": "In the city of the blind, the one-eyed man is king."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0575",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دکبرکاسه نسکوره ده",
+    "meaning": {
+      "fa": "آخر غرور و تکبر، شکست و خواری است.",
+      "en": "Pride ends in failure."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

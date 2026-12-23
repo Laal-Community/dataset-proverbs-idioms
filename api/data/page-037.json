@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0901",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "پر اخوند ښوروا هم ډيره ده",
+    "meaning": {
+      "fa": "حتی چیز کم هم برای آدمِ ناسزاوار زیاد است.",
+      "en": "Even soup is too good for him."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0902",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پر بدو ښه کول د ميړنو کار دى",
+    "meaning": {
+      "fa": "خوبی کردن به آدم بد، کار آدم‌های بزرگ و شجاع است.",
+      "en": "Doing good to those who wrong you is the mark of the brave."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0903",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پر تا وده بازار چې راسې، پر ايمان وبيرېږه",
+    "meaning": {
+      "fa": "وقتی کارت رونق گرفت و پولدار شدی، مواظب ایمان و اخلاقت باش.",
+      "en": "When business is good for you, guard your faith."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0904",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "پر خره سپور دى خر يې ورک دى",
+    "meaning": {
+      "fa": "کسی که دنبال چیزی می‌گردد که در دست خودش است.",
+      "en": "Riding the donkey while looking for it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0905",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پر دوو هندوانو مه درېږه",
+    "meaning": {
+      "fa": "دو کار را با هم شروع نکن، چون هر دو خراب می‌شود.",
+      "en": "Don't stand on two watermelons; don't try to do two things at once."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0906",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پر دې نه ژاړم چې انا مړه سوه، پر دې ژاړم چې مرگ را اموخته سو",
+    "meaning": {
+      "fa": "غم اصلی این است که یک کار بد عادت شود و تکرار گردد.",
+      "en": "I don't cry that grandma died, but that death has learned the way to our house."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0907",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پر دې نه ژاړم چې بابا د کلي ملک سو، پر دې ژاړم چې کلى له سړو خالي سو",
+    "meaning": {
+      "fa": "وقتی آدم ناتوان رهبر شود، معلوم است که آدم لایق نمانده است.",
+      "en": "I don't cry that grandpa became village chief, but that the village has no real men left."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0908",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پر ليونۍ د ميړه او د ليوره کور يو دى",
+    "meaning": {
+      "fa": "آدم بی‌عقل فرق جای درست و نادرست را نمی‌فهمد.",
+      "en": "To a madwoman, her husband's house and her brother-in-law's house are the same."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0909",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پر ميړه يو کال خواري وي، پر سپي سړي تل تر تله",
+    "meaning": {
+      "fa": "آدم باغیرت زود از سختی بیرون می‌شود، اما آدم تنبل همیشه در آن می‌ماند.",
+      "en": "A brave man suffers hardship for a year, a worthless man forever."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0910",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "پر هغه چا دي شپه سه، چې ميلمه يې نوى ليدلى",
+    "meaning": {
+      "fa": "کسی که مهمان تازه دارد، شب سختی و مصروفیت دارد.",
+      "en": "The one with a new guest has a long night ahead."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0911",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پر وچه اوبازي نه کېږي",
+    "meaning": {
+      "fa": "بدون وسیلهٔ لازم، هیچ کاری انجام نمی‌شود.",
+      "en": "You can't play in water on dry land."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0912",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پر پردي لاس مار مه وژنه",
+    "meaning": {
+      "fa": "کار خود را به دست دیگران نسپار.",
+      "en": "Don't kill the snake with someone else's hand; do your own work."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0913",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پر پليت بوټي سپى هم شاشې نه کوي",
+    "meaning": {
+      "fa": "آدم پست و بی‌ارزش را هیچ‌کس حتی به حساب هم نمی‌آورد.",
+      "en": "Something so worthless that not even a dog bothers with it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0914",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پر ښو تلوار په بدو تامل",
+    "meaning": {
+      "fa": "در کار خوب عجله کن و در کار بد صبر و فکر کن.",
+      "en": "Hurry to do good, think twice before doing bad."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0915",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پر ښو تلوار، پر بدو تامل",
+    "meaning": {
+      "fa": "در کار خوب عجله کن و در کار بد فکر و درنگ کن.",
+      "en": "Hurry to do good, pause before doing bad."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0916",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پردۍ موچڼه په پښو کې له ورايه معلومېږي",
+    "meaning": {
+      "fa": "چیز قرضی و عاریتی از دور معلوم می‌شود.",
+      "en": "Borrowed shoes show from far away."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0917",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "پرې به دي نه ږدم د لالا په زور",
+    "meaning": {
+      "fa": "کسی که با زور دیگران، نه با زور خودش، تهدید می‌کند.",
+      "en": "Threatening with someone else's strength."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0918",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پز پرې کړي که شرم درلودلى، د چړې نوم به يې نه اخيستلى",
+    "meaning": {
+      "fa": "آدم بی‌شرم بعد از رسوایی هم دوباره از آن گپ می‌زند.",
+      "en": "If the one with a cut nose had shame, he wouldn't mention the knife."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0919",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پسله گوزه چارزانو گټه نه لري",
+    "meaning": {
+      "fa": "بعد از اشتباه، ظاهرسازی و پنهان‌کاری فایده ندارد.",
+      "en": "After the blunder, sitting up politely is useless."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0920",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پلار دي سپرو مړ کى که پلو ؟ چې زما د ښې يې راويست څه سپرو وژلى څه پلو",
+    "meaning": {
+      "fa": "وقتی نتیجه یکی است، فرق نمی‌کند که چطور اتفاق افتاده.",
+      "en": "Whether riders or foot soldiers killed him, the loss is the same."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0921",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پلار يې مړ سو په پروړو کې، زوى يې گرځي په گوزو کې",
+    "meaning": {
+      "fa": "پدر در فقر و سختی مرد، اما پسر بی‌خیال خوش‌گذرانی می‌کند.",
+      "en": "The father died in rags while the son wanders carelessly."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0922",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "پلانکى لکه مز دور ماى په سلو بڼو کېږي",
+    "meaning": {
+      "fa": "کسی که هر لحظه رنگ و رفتارش را عوض می‌کند.",
+      "en": "He changes himself into a hundred forms."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0923",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پنډ خوارکى څه لري؟،نرى په هډ ماغزه لري",
+    "meaning": {
+      "fa": "از ظاهر قضاوت نکن؛ آدم لاغر شاید قوی‌تر از آدم چاق باشد.",
+      "en": "Don't judge by looks; the thin one may have marrow in his bones."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0924",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په اما نت کې خيانت مه کوه",
+    "meaning": {
+      "fa": "در امانت مردم خیانت نکن.",
+      "en": "Don't betray what was entrusted to you."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0925",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "په بوسو كي اؤبه مه بهيوه",
+    "meaning": {
+      "fa": "پنهانی و زیرزیرکی کار بد و فتنه نکن.",
+      "en": "Don't let water run under the straw; don't make trouble in secret."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

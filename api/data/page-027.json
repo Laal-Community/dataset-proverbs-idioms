@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0651",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "شيدو سوى، مستې پوکي",
+    "meaning": {
+      "fa": "کسی که یک بار ضرر دیده، از هر چیز مشابه هم می‌ترسد.",
+      "en": "Burnt by milk, he blows on yogurt."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0652",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "شيطان لا د مړي لاس اخلي",
+    "meaning": {
+      "fa": "شیطان تا آخر از وسوسه کردن آدم دست نمی‌کشد.",
+      "en": "Satan grabs even a dead man's hand; temptation never stops."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0653",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "شين د شانه معلوم وى",
+    "meaning": {
+      "fa": "خوبی هر چیز از نشانه‌هایش معلوم می‌شود.",
+      "en": "Quality shows from its signs."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0654",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "شپه که تياره ده، مڼې په شمار دي",
+    "meaning": {
+      "fa": "حتی در تاریکی هم همه چیز حساب و کتاب دارد.",
+      "en": "The night is dark, but the apples are still counted."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0655",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "شکوڼ (سوى ) که حلال دى، رنگ يې د مردار دى",
+    "meaning": {
+      "fa": "چیزی که ظاهرش بد باشد، مردم از آن بدشان می‌آید، حتی اگر حلال باشد.",
+      "en": "The porcupine may be lawful to eat, but it looks like carrion."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0656",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "طبيب هغه دى چې رنځ پر ورغلى وي",
+    "meaning": {
+      "fa": "کسی درد را خوب می‌فهمد که خودش آن را کشیده باشد.",
+      "en": "The real doctor is the one who has had the illness himself."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0657",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "عادل واکدار مېږو او شرمښ ته پر يوه گودر اوبه ورکوي",
+    "meaning": {
+      "fa": "حاکم عادل با ضعیف و قوی یکسان رفتار می‌کند.",
+      "en": "A just ruler gives water to the ant and the beast at the same bank."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0658",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "عجبه ده دوى ويل خره يې ټوله بايغز ته بيولي دي",
+    "meaning": {
+      "fa": "گپ تعجب‌آور و باورنکردنی است.",
+      "en": "How strange; they said he took all the donkeys to Bayghaz."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0659",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "عرض صاحب سردار لرم، صلوات ډير او غم يې لږ دى",
+    "meaning": {
+      "fa": "زیاد دعا و تعارف می‌کند، اما واقعاً غم ندارد.",
+      "en": "Many blessings, little real concern; his worry is just for show."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0660",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "عزرائيله تکه توره، روغ او رنځور گوره",
+    "meaning": {
+      "fa": "مرگ به همه می‌رسد، صحتمند یا مریض.",
+      "en": "Death's sword is sharp and comes to the healthy and the sick alike."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0661",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "عقل مې د بې عقله زده کئ",
+    "meaning": {
+      "fa": "از اشتباه آدم‌های نادان، عقل و تجربه یاد گرفتم.",
+      "en": "I learned wisdom from the foolish."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0662",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "علت غورځي، عادت نه غورځي",
+    "meaning": {
+      "fa": "مریضی خوب می‌شود، اما عادت ترک نمی‌شود.",
+      "en": "An illness goes away, a habit does not."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0663",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "عيان ته، د بيان حاجت نسته",
+    "meaning": {
+      "fa": "چیزی که آشکار است، به توضیح ضرورت ندارد.",
+      "en": "What is obvious needs no explanation."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0664",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "غر به دي په شاکړم، توان به دي پيدا کړم",
+    "meaning": {
+      "fa": "خدا بار سخت می‌دهد، اما توان برداشتنش را هم می‌دهد.",
+      "en": "I will put a mountain on your back and give you the strength to carry it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0665",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "غر په کونه منډي، شاگى اغاز ورکوي",
+    "meaning": {
+      "fa": "آدم ضعیف با بزرگ‌تر از خودش در می‌افتد و فقط سر و صدا می‌کند.",
+      "en": "The weak one butts the mountain, and only the echo answers."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0666",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "غر که لوړ دى، لار پر سر بيره ده",
+    "meaning": {
+      "fa": "هر قدر مشکل بزرگ باشد، راه حلی دارد.",
+      "en": "However high the mountain, there is a path over it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0667",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "غر که څومر لوړ دی په سر لاره",
+    "meaning": {
+      "fa": "هر کار سخت هم راه حل دارد.",
+      "en": "However high the mountain, there is a path over it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0668",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "غل او د کور خاوند دواړه دخدايه پرده غواړي",
+    "meaning": {
+      "fa": "هم گناهکار و هم صاحب حق، هر دو می‌خواهند رازشان پوشیده بماند.",
+      "en": "Both the thief and the homeowner want God to keep things covered."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0669",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "غل او د کور خاوند دواړه نارې وهي چې مه راگورى غل دى",
+    "meaning": {
+      "fa": "در جنجال، گناهکار و بی‌گناه هر دو داد می‌زنند و حقیقت گم می‌شود.",
+      "en": "Both the thief and the owner shout 'thief!', and confusion follows."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0670",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "غل د خپله سوري بيرېږي",
+    "meaning": {
+      "fa": "آدم گناهکار از سایهٔ خودش هم می‌ترسد.",
+      "en": "A thief fears his own hole; a guilty mind is always afraid."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0671",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "غل سه، خو انصاف مه هيروه",
+    "meaning": {
+      "fa": "هر کاری می‌کنی، انصاف را فراموش نکن.",
+      "en": "Be a thief if you must, but don't forget fairness."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0672",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "غل په غره کې نه ځائېږي",
+    "meaning": {
+      "fa": "آدم گناهکار هیچ جا آرام و پنهان مانده نمی‌تواند.",
+      "en": "A thief can't hide even in the mountains."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0673",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "غله په خورک تمامېږي",
+    "meaning": {
+      "fa": "هر چقدر هم مال زیاد باشد، با خرج کردن تمام می‌شود.",
+      "en": "Grain runs out by eating; any store ends if you keep spending."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0674",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "غوا حلا له سوې نده، دى يې بيا د څرمني پوښتنه کوي",
+    "meaning": {
+      "fa": "کار هنوز تمام نشده، او از فایده‌اش می‌پرسد.",
+      "en": "The cow isn't even slaughtered and he's asking about its hide."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0675",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "غول خوړلي ښه دي، نه انځر د ملا کلام",
+    "meaning": {
+      "fa": "شنیدن گپ‌های بی‌معنی و دروغ از هر چیز بدتر است.",
+      "en": "Listening to empty or false talk is worse than anything."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0476",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "د وږي سترگي،په ديگ دان کې وي",
+    "meaning": {
+      "fa": "آدم گرسنه یا محتاج همیشه چشمش به خوراک و مال است.",
+      "en": "A hungry man's eyes are always on the cooking pot."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0477",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "د ى يې تر شير په ښور وا خوشحاله دى",
+    "meaning": {
+      "fa": "به چیز کم‌ارزش‌تر قانع و خوش است.",
+      "en": "He is happier with the gravy than the milk; he is content with less."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0478",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د يوه زيان دبل تکيه سوه، ځکه ورانه مو چاره سوه",
+    "meaning": {
+      "fa": "ضرر یکی به نفع دیگری شد و کار ما خراب شد.",
+      "en": "One's loss became another's support, and so our affair was ruined."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0479",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د يوه زيان، د بل تکيه",
+    "meaning": {
+      "fa": "ضرر یکی، فایدهٔ دیگری است.",
+      "en": "One person's loss is another's gain."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0480",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د يوه لاسه ټک نه خيژي",
+    "meaning": {
+      "fa": "یک نفر به تنهایی کار بزرگ را پیش برده نمی‌تواند.",
+      "en": "One hand cannot clap."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0481",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د يوې شپږي لپاره، ټول پوستين مه سوځه",
+    "meaning": {
+      "fa": "برای یک مشکل کوچک، همه چیز را از بین نبر.",
+      "en": "Don't burn the whole fur coat because of one louse."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0482",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ټنډي زور پر خپله کونه وي",
+    "meaning": {
+      "fa": "قهر و غضب آدم آخر به ضرر خودش تمام می‌شود.",
+      "en": "Anger's force falls back on the angry one."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0483",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "د ټگ سر دلته او کونه يې هلته وي",
+    "meaning": {
+      "fa": "آدم فریبکار همیشه دوطرفه است و آمادهٔ فرار.",
+      "en": "A swindler's head is here and his backside is there; he's never where he seems."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0484",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ټگ په يوه لاس کې قرآن، په بل لاس کې يې متار وي",
+    "meaning": {
+      "fa": "آدم فریبکار به ظاهر دیندار است، اما در اصل زور و ظلم می‌کند.",
+      "en": "A swindler holds the Quran in one hand and a club in the other."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0485",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ټگمار په خوله يوه په زړه يې بله وي",
+    "meaning": {
+      "fa": "فریبکار به زبان یک چیز می‌گوید و در دلش چیز دیگری دارد.",
+      "en": "A cheat says one thing and means another."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0486",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د پخلا دښمنه ځان ساته",
+    "meaning": {
+      "fa": "از دشمنی که با تو آشتی کرده، هوشیار باش.",
+      "en": "Beware of an enemy who has made peace with you."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0487",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د چا عيب مه وايه، څو عيب دي ونه ويل سي",
+    "meaning": {
+      "fa": "عیب دیگران را نگو تا عیب تو را هم نگویند.",
+      "en": "Don't talk about others' faults, so yours won't be talked about."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0488",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د چر سو مردار سنگ مه جوړوه",
+    "meaning": {
+      "fa": "به خاطر یک چیز بی‌ارزش و حرام، خودت را خراب نکن.",
+      "en": "Don't ruin something over a worthless thing."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0489",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ډاله ږغ دلري ښه اوريدل کېږي",
+    "meaning": {
+      "fa": "چیزها از دور خوب به نظر می‌رسند.",
+      "en": "The drum sounds sweet from afar."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0490",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ډيري لرگى، د يو ه غزى",
+    "meaning": {
+      "fa": "وقتی همه کمی کمک کنند، برای یک نفر چیز زیادی جمع می‌شود.",
+      "en": "A stick from each makes a bundle for one; many small gifts add up."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0491",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ړندو په ښآر کې يک سترگى باچا دى",
+    "meaning": {
+      "fa": "جایی که همه نادان باشند، آدم کم‌دان هم بزرگ حساب می‌شود.",
+      "en": "In the city of the blind, the one-eyed man is king."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0492",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ژرندي زه راځم، د ميده وړو حال دى لري",
+    "meaning": {
+      "fa": "خودم آمده‌ام، اما چیزی که لازم است هنوز دور است.",
+      "en": "I've come to the mill, but the flour is still far away."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0493",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ښار دروازې تړل کېږي، د خلکو خولې نه تړل کېږي",
+    "meaning": {
+      "fa": "نمی‌شود جلوی گپ و قضاوت مردم را گرفت.",
+      "en": "You can close a city's gates, but you cannot stop people from talking."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0494",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ښو غوښو، ښه ښو روا وي",
+    "meaning": {
+      "fa": "از چیز خوب، نتیجهٔ خوب به دست می‌آید.",
+      "en": "Good meat makes good soup; good beginnings give good results."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0495",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د ښو واښه زېږي، د بدو ښه",
+    "meaning": {
+      "fa": "گاهی از آدم خوب فرزند بد و از آدم بد فرزند خوب پیدا می‌شود.",
+      "en": "Sometimes good people have bad children and bad people have good ones."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0496",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د کار ميرمن په وچه غوا شيدې کوي",
+    "meaning": {
+      "fa": "آدم کاری و هنرمند از کم هم زیاد بیرون می‌کشد.",
+      "en": "A capable woman gets milk even from a dry cow."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0497",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د کبر کاسې يا توري دي يا نسکوري دي",
+    "meaning": {
+      "fa": "غرور و تکبر آخرش به رسوایی و شکست می‌رسد.",
+      "en": "Arrogance ends in shame or ruin."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0498",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د کبرجن سر ټيټ وي",
+    "meaning": {
+      "fa": "آدم مغرور آخر خوار و سرافگنده می‌شود.",
+      "en": "The proud man's head ends up low."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0499",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د کراستي په کمربند ملا مه تړه",
+    "meaning": {
+      "fa": "به تکیه‌گاه سست و ناپایدار اعتماد نکن.",
+      "en": "Don't rely on a weak or borrowed support."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0500",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د کمبلي پر يوه سر غم، پر بل سر يې ښادي وي",
+    "meaning": {
+      "fa": "در زندگی غم و خوشی همیشه کنار هم هستند.",
+      "en": "On one end of the blanket is sorrow, on the other joy; life has both."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

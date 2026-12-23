@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0301",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "حق ورکول کېږي نه، اخيستل کېږي",
+    "meaning": {
+      "fa": "حق را کسی به آدم نمی‌دهد، باید آن را بگیری.",
+      "en": "Rights aren't given, they are taken."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0302",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خان ! کښينه که ونه خورو و خو به وينو",
+    "meaning": {
+      "fa": "بودن در کنار یک چیز خوب هم فایده دارد، حتی اگر از آن چیزی نصیبت نشود.",
+      "en": "Sit down, Khan! Even if we don't eat, at least we'll see it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0303",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خبره له خبري پيدا کېږي",
+    "meaning": {
+      "fa": "یک گپ، گپ دیگر را به دنبال می‌آورد.",
+      "en": "One word leads to another."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0304",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "خبري ښې کوې، لکۍ يې کږۍ کوې",
+    "meaning": {
+      "fa": "گپ‌هایش خوب است، اما نیتش کج است.",
+      "en": "He talks nicely but twists the tail; fine words, crooked intent."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0305",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خبري ښې کوې، مگر عمل يې خرو خوړلى",
+    "meaning": {
+      "fa": "گپ زدن آسان است، اما عمل کردن مهم است.",
+      "en": "He talks well, but his actions are nowhere to be seen."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0306",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خدآى د کرآري مل دى",
+    "meaning": {
+      "fa": "خدا همراه آدم آرام و صبور است.",
+      "en": "God is with the patient and calm."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0307",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "خداى خوار کې",
+    "meaning": {
+      "fa": "یک نفرین است؛ یعنی خدا او را خوار و بیچاره کند.",
+      "en": "A curse: may God make him wretched."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0308",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خداى د کلۍ او ښکروري کسات هم کاږي",
+    "meaning": {
+      "fa": "خدا حق ضعیف را از زورمند می‌گیرد.",
+      "en": "God avenges even the hornless goat against the horned one."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0309",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خداى دي داسي شر پيښ کړي، چې زموږ خير پکښې وي",
+    "meaning": {
+      "fa": "گاهی از یک اتفاق بد هم خیر و فایده بیرون می‌آید.",
+      "en": "May God send the kind of trouble that holds some good for us."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0310",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خداى دي مو بې خپله کافره نه کړي",
+    "meaning": {
+      "fa": "آدم خودی هر قدر بد باشد، از بیگانه بهتر است.",
+      "en": "May God not leave us without our own; even a bad one of our own is better than a stranger."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0311",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خداى دي هغه پخوانى کفن کښ وبخښي",
+    "meaning": {
+      "fa": "آدم بد تازه آن‌قدر بدتر است که آدم بد قبلی خوب معلوم می‌شود.",
+      "en": "May God forgive the old shroud-thief; the new one is worse."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0312",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خداى دي په هغه چا مه وهه چې وهل يې نوي کړي",
+    "meaning": {
+      "fa": "خدا تو را به دست کسی نیندازد که تازه به قدرت رسیده است.",
+      "en": "May God not put you in the hands of someone new to power."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0313",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خداى وايي: ته حرکت که، زه به برکت کم",
+    "meaning": {
+      "fa": "تو تلاش کن، خدا برکت می‌دهد.",
+      "en": "God says: you make the effort, and I'll give the blessing."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0314",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خداى په رښتيا خوښېږي",
+    "meaning": {
+      "fa": "خدا راستی و صداقت را دوست دارد.",
+      "en": "God loves truthfulness."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0315",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خداىه ! آسان دي هغو ته ورکړي چې د ناليدو يې ندې",
+    "meaning": {
+      "fa": "آسانی و نعمت به کسی برسد که قدرش را بداند.",
+      "en": "O God, give ease to those who truly need it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0316",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خدايه ! ته مې بزې وهه، زه به دي روژې وهم",
+    "meaning": {
+      "fa": "وقتی آدم در سختی بیفتد، گاهی از دین و عبادت هم دست می‌کشد.",
+      "en": "God, if you strike my goats, I'll skip your fasts; said of losing faith in hardship."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0317",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خدايه !لوى مې کې، لويي رامه کې",
+    "meaning": {
+      "fa": "خدایا مرا بزرگ و موفق بساز، اما مغرورم نساز.",
+      "en": "O God, make me great, but don't make me arrogant."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0318",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خدايه لوی مې کړې لويي را مه کړې",
+    "meaning": {
+      "fa": "آدم باید بزرگ شود، اما مغرور نشود.",
+      "en": "God, make me great but don't make me arrogant."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0319",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خدايه! ژوند دي د سپي راباندي تير کى، اجر به د سړي راڅخه اخلې",
+    "meaning": {
+      "fa": "زندگی‌ام را سخت و پست ساختی، اما از من کار بزرگ می‌خواهی.",
+      "en": "God, you gave me a dog's life but expect a man's reward from me."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0320",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خر د خويدو په خوراك څه پوهيږي",
+    "meaning": {
+      "fa": "آدم نادان قدر چیزهای خوب را نمی‌فهمد.",
+      "en": "What does a donkey know about sweets?"
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0321",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خر د گل په بوې نه پوهېږي",
+    "meaning": {
+      "fa": "آدم نادان قدر چیزهای خوب را نمی‌فهمد.",
+      "en": "A donkey doesn't understand the scent of a flower."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0322",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خر دي چابک کور دي نژدې دى، که پاته کېږې خوښه دي خپله",
+    "meaning": {
+      "fa": "همه چیز برایت آماده است؛ اگر عقب بمانی، تقصیر خودت است.",
+      "en": "Your donkey is fast and home is near; if you fall behind, it's your own choice."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0323",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خر يې اوله خپل پر مور زده کوي",
+    "meaning": {
+      "fa": "آدم بد اول به نزدیکان خودش آزار می‌رساند.",
+      "en": "The donkey practices its first kick on its own mother."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0324",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خر چې مکې ته بوزې، هغه خر دى",
+    "meaning": {
+      "fa": "آدم نادان هر جا برود، نادان می‌ماند.",
+      "en": "A donkey taken to Mecca is still a donkey."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0325",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خر کاري هم هنر غواړي",
+    "meaning": {
+      "fa": "هر کاری، حتی کار ساده، مهارت لازم دارد.",
+      "en": "Even donkey work needs skill."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

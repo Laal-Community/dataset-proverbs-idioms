@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0401",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د خوړو خوند په مالگه ښه کېږي که د مالگي خوند خراب وي په څه به ښه سي",
+    "meaning": {
+      "fa": "وقتی کسی که باید دیگران را اصلاح کند خودش خراب شود، دیگر چاره‌ای نمی‌ماند.",
+      "en": "Salt fixes the food, but if the salt goes bad, what will fix it?"
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0402",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د خيرات په وخت کې د يتيم پزه ويني سي",
+    "meaning": {
+      "fa": "درست در وقت فرصت، بدشانسی پیش می‌آید.",
+      "en": "At charity time, the orphan's nose starts bleeding."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0403",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د خپل خپلوي ښه ده، نژدېکت يې ښه نه دى",
+    "meaning": {
+      "fa": "خویشاوندی خوب است، اما زیاد نزدیک بودن مشکل پیدا می‌کند.",
+      "en": "Kinship is good, but living too close is not."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0404",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د خپل کور پير چاته نه معلومېږي",
+    "meaning": {
+      "fa": "قدر آدم‌های باارزش خانه و نزدیکان را کسی نمی‌داند.",
+      "en": "No one recognizes the saint of their own house."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0405",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د درانه بارونه وړي خوراک يې ځوز دى،چي اومه کاکونه خوري چارياک يې گوز دى",
+    "meaning": {
+      "fa": "کسی که کار سخت می‌کند خوراک خوب لازم دارد، و کسی که بی‌کار می‌خورد فایده‌ای ندارد.",
+      "en": "Hard workers need real food, while idle eaters produce nothing useful."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0406",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د درانه پيټي پروامي نسته، د خره په لکۍ پوري تړل مې زوروي",
+    "meaning": {
+      "fa": "سختی کار را تحمل می‌کنم، اما بی‌عزتی و تحقیر را نه.",
+      "en": "I don't mind the heavy load; it's being tied to the donkey's tail that hurts."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0407",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د درواغو مزل لنډ دى",
+    "meaning": {
+      "fa": "دروغ زیاد دوام نمی‌کند و زود معلوم می‌شود.",
+      "en": "A lie doesn't travel far."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0408",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د درواغو مزل لنډ دی",
+    "meaning": {
+      "fa": "دروغ زود رسوا می‌شود.",
+      "en": "A lie does not travel far."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0409",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د دروغو مز ل لنډ وي",
+    "meaning": {
+      "fa": "دروغ زود رسوا می‌شود.",
+      "en": "A lie does not travel far."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0410",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د دو پېسو شادي د لسو روپيو زنځير ويوړ",
+    "meaning": {
+      "fa": "یک خوشی کوچک، دردسر و ضرر بزرگ آورد.",
+      "en": "A two-penny joy cost a ten-rupee chain."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0411",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د دښمن په قسمو مه تير وزه",
+    "meaning": {
+      "fa": "به قسم دشمن فریب نخور.",
+      "en": "Don't be fooled by an enemy's oaths."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0412",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د دښمن کره ورځم، دوست مې گرو دى",
+    "meaning": {
+      "fa": "مجبوری به خانهٔ دشمن می‌روم، چون چیز عزیزم آنجاست.",
+      "en": "I go to the enemy's house because my friend is held there."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0413",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د زرو قدر د زر گر سره وي",
+    "meaning": {
+      "fa": "قدر چیز باارزش را کسی می‌داند که آن را بشناسد.",
+      "en": "Only the goldsmith knows the value of gold."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0414",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د زرو کاسه چې د کوچني په لاس ورسي، دخاورو به يې ډکه کړي",
+    "meaning": {
+      "fa": "چیز باارزش در دست آدم ناآگاه ضایع می‌شود.",
+      "en": "Give a child a golden bowl and he'll fill it with dirt."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0415",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د زورور اوبه په لوړه ځي",
+    "meaning": {
+      "fa": "آدم زورمند کار خود را حتی برخلاف قاعده پیش می‌برد.",
+      "en": "The strong man's water flows uphill."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0416",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د زورور مخ او د خره شاته مه تيرېږه",
+    "meaning": {
+      "fa": "از سر راه زورمند و پشت سر خر دور باش، چون هر دو آزار می‌رسانند.",
+      "en": "Don't pass in front of a bully or behind a donkey."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0417",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د زورورهغې ول نه لري،بخۍ دى",
+    "meaning": {
+      "fa": "زورمند قانون نمی‌شناسد و هر چه بخواهد می‌کند.",
+      "en": "The powerful have no rules; they do as they please."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0418",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د زورياري، د خره سورلى",
+    "meaning": {
+      "fa": "رفاقت با زورمند مثل سواری خر است؛ اعتبار ندارد.",
+      "en": "Friendship with the powerful is like riding a donkey; unreliable."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0419",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د زوى مور مې کې، محتاجه مې مه کې",
+    "meaning": {
+      "fa": "دعا برای اینکه اولاد داشته باشی، اما محتاج کسی نشوی.",
+      "en": "Make me the mother of a son, but don't make me needy."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0420",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د سارا غم به راوړم کورته، دکور غم به چيري يو سم ؟",
+    "meaning": {
+      "fa": "غم بیرون را به خانه می‌آورم، اما غم خانه را کجا ببرم؟",
+      "en": "I bring the outside worries home, but where can I take the home's worries?"
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0421",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د سلو کالو وږى، په سل کاله نه مړېږي",
+    "meaning": {
+      "fa": "کسی که مدت زیاد محروم بوده، هیچ وقت سیر نمی‌شود.",
+      "en": "Someone hungry for a hundred years won't be full in a hundred more."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0422",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د سنډگا نو په جنگ كي چيندخ مري",
+    "meaning": {
+      "fa": "در جنگ زورمندان، آدم‌های ضعیف ضرر می‌بینند.",
+      "en": "When buffaloes fight, the frog dies."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0423",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د سپي سړي اورته،په هر چا ده ملامته",
+    "meaning": {
+      "fa": "وقتی کسی خودش را به خطر بیندازد، دیگران را ملامت نکند.",
+      "en": "If someone throws himself in the fire, he can't blame others."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0424",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د شاليو تر لو وروسته يې ټولي اوبه ستا",
+    "meaning": {
+      "fa": "کمک را وقتی پیشنهاد می‌کنند که دیگر به درد نمی‌خورد.",
+      "en": "After the rice is harvested, all the water is yours; help offered too late."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0425",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د شرميدلي څخه اوگره چپه سوه، ويل په نصيب مو نه وه",
+    "meaning": {
+      "fa": "آدم شرمگین از ترس شرم، حق خود را از دست می‌دهد و بعد به قسمت بهانه می‌کند.",
+      "en": "The shy one's porridge spilled, and he said it wasn't meant for us."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

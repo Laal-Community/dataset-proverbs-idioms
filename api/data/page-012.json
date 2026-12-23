@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0276",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تر کاڼي د بيزو کار نه دى",
+    "meaning": {
+      "fa": "هر کار مناسب هر کس نیست.",
+      "en": "Not every job suits everyone."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0277",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تر کورني سړي کښته خر ښه دى",
+    "meaning": {
+      "fa": "آدم تنبلی که فقط در خانه بنشیند، از خر هم کمتر است.",
+      "en": "A man who just sits at home is worth less than a donkey."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0278",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "تر کونه يې کلات معلومېږي",
+    "meaning": {
+      "fa": "از رفتار آدم، اصل و نسبش معلوم می‌شود.",
+      "en": "His behaviour shows where he comes from."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0279",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تريخ غړپ دى تير به سي",
+    "meaning": {
+      "fa": "این سختی تلخ است، اما می‌گذرد.",
+      "en": "It's a bitter sip; it will pass."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0280",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تشه لاسه،ته مې دښمن يې",
+    "meaning": {
+      "fa": "تنگدستی و فقر، دشمن آدم است.",
+      "en": "Empty hand, you are my enemy; poverty is a curse."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0281",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تللی وخت بيا نه راگرځي",
+    "meaning": {
+      "fa": "وقتی که گذشت، دیگر برنمی‌گردد.",
+      "en": "Lost time never comes back."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0282",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تنباکو سايه غيي، زردکه همسايه",
+    "meaning": {
+      "fa": "هر چیز شرایط مناسب خود را می‌خواهد.",
+      "en": "Tobacco needs shade, carrots need company; everything has its own needs."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0283",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ته له ما جار زه له تا جار",
+    "meaning": {
+      "fa": "تعارف دوطرفه که هیچ کدام از دل نیست.",
+      "en": "Empty politeness from both sides."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0284",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "ته نو دخره ده منې او زما ده نه منې",
+    "meaning": {
+      "fa": "گپ دیگران را قبول می‌کنی، اما گپ مرا نه.",
+      "en": "You accept the donkey's word but not mine."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0285",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ته نو هم خداى غواړي،هم خر ما",
+    "meaning": {
+      "fa": "هم دین می‌خواهی و هم دنیا؛ هر دو را با هم نمی‌شود.",
+      "en": "You want both God and the dates; you can't have everything."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0286",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "ته هم اسيوان زه هم اسيوان ته ما ته وايې غزل راته ووايه",
+    "meaning": {
+      "fa": "ما هر دو برابر هستیم، پس به من امر نکن.",
+      "en": "We're equals, so don't order me to sing for you."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0287",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "ته يې هم سکڼې، هم يې رغوې",
+    "meaning": {
+      "fa": "کسی که هم خراب می‌کند و هم درست می‌کند؛ آدم دورو.",
+      "en": "You both break it and mend it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0288",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تو سوي ناړي بيرته نه څټل کېږي",
+    "meaning": {
+      "fa": "چیزی را که یک بار رد کردی، دوباره پس نگیر.",
+      "en": "Snuff once spat out is not taken back."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0289",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "تو په شونډانو کېږي",
+    "meaning": {
+      "fa": "گپ و تهمت آسان از دهان بیرون می‌شود.",
+      "en": "Spitting comes easy from the lips; harsh words come out easily."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0290",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "تور ديب پر چونگوښه مين سو",
+    "meaning": {
+      "fa": "آدم زشت عاشق یک آدم زشت‌تر شده است؛ هر کس به هم‌جنس خود دل می‌بندد.",
+      "en": "The black demon fell in love with a frog; like loves like."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0291",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "توره لنگى زما پر سر، غم يې د لالا پر سر",
+    "meaning": {
+      "fa": "کار و مال از من است، اما غمش را دیگری می‌خورد.",
+      "en": "The black turban is on my head, but my brother worries about it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0292",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "توره لنگۍ زما پر سر، غم يې د جولا پر سر",
+    "meaning": {
+      "fa": "کار از من است، اما دیگری بی‌جا غمش را می‌خورد.",
+      "en": "The black turban is on my head, but the weaver worries about it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0293",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "توغى يې گټۍ، نيغى يې بايلود",
+    "meaning": {
+      "fa": "با کار کج و نادرست برد، اما با کار راست باخت.",
+      "en": "He won by cheating and lost by being honest."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0294",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تير پر تير، هير پر هير",
+    "meaning": {
+      "fa": "گذشته گذشته است؛ آن را فراموش کن.",
+      "en": "What's past is past, what's forgotten is forgotten."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0295",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تير پر تير، هير پر هير، هوښيار نه گرځي په تيره پسي ډير",
+    "meaning": {
+      "fa": "گذشته را فراموش کن؛ آدم عاقل دنبال گذشته نمی‌گردد.",
+      "en": "Let the past go; a wise person doesn't chase after it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0296",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "جنت د مور او پلار تر تلو لاندى دى",
+    "meaning": {
+      "fa": "بهشت زیر پای مادر و پدر است؛ به آن‌ها خدمت کن.",
+      "en": "Paradise lies under the feet of mother and father."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0297",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "جنگ پر کوچني کېږي، يا پر سپي",
+    "meaning": {
+      "fa": "دعواهای بزرگ اکثراً از چیزهای کوچک شروع می‌شود.",
+      "en": "Fights start over a child or a dog."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0298",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "جولا سوى نه وو، بيا يې نيچې غلا کولې",
+    "meaning": {
+      "fa": "هنوز کار را درست شروع نکرده، به خیانت و دزدی شروع کرده است.",
+      "en": "He hadn't even become a weaver, yet was already stealing reeds."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0299",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "جومات ته نژدې له خدائ نه ليرې",
+    "meaning": {
+      "fa": "نزدیک بودن به جای دین، آدم را دیندار نمی‌سازد.",
+      "en": "Near the mosque, far from God."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0300",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "حساب په مثقال، بخشش په خروار",
+    "meaning": {
+      "fa": "در حساب دقیق باش، اما در بخشش دست‌باز باش.",
+      "en": "Keep accounts to the gram, but give gifts by the ton."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

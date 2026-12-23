@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-1101",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چې په تمه د سپروشي، هغه پاتې په ميروشي",
+    "meaning": {
+      "fa": "کسی که به امید دیگران بنشیند، عقب می‌ماند.",
+      "en": "Whoever waits for others to carry him gets left behind."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1102",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چې پيل ساتي پيلخانې به جوړوي",
+    "meaning": {
+      "fa": "کسی که کار بزرگ می‌کند، باید وسایل بزرگ هم آماده کند.",
+      "en": "Whoever keeps elephants must build elephant stables."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1103",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چې ډير غورېږي هغه لږ ورېږي",
+    "meaning": {
+      "fa": "کسی که زیاد گپ می‌زند، کم کار می‌کند.",
+      "en": "Much thunder, little rain."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1104",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "چې کار په هغه دې کار، چې نه کار په هغه دې څه کار",
+    "meaning": {
+      "fa": "با کسی کار داشته باش که به درد کار بخورد.",
+      "en": "Deal with those who are useful; ignore those who aren't."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1105",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "ډبره اخلي، لړم غواړي",
+    "meaning": {
+      "fa": "خودش دنبال مشکل و دردسر می‌گردد.",
+      "en": "He lifts the stone looking for a scorpion; he goes looking for trouble."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1106",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ډبره د يتيم له سره نه چپېږي",
+    "meaning": {
+      "fa": "بدبختی و سختی همیشه بر سر آدم بی‌کس و یتیم است.",
+      "en": "The stone never moves off the orphan's head; troubles keep falling on the helpless."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1107",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ډبره چې پر خپل ځاى پرته وي، سنگينه وي",
+    "meaning": {
+      "fa": "آدم در جای خودش با وقار و با ارزش است.",
+      "en": "A stone is weighty in its own place."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1108",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ډبره چې پرته وي، هلته درنه وي",
+    "meaning": {
+      "fa": "آدم در جای خودش قدر و احترام دارد.",
+      "en": "A stone is heavy where it lies; a person is respected in his own place."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1109",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ډول د ليوني په لاس ورکه، هغه يې بې صرفي وهي",
+    "meaning": {
+      "fa": "اگر چیزی را به آدم بی‌عقل بدهی، بی‌جا خرجش می‌کند.",
+      "en": "Give a drum to a madman and he will beat it pointlessly."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1110",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ډوډۍ که دبل ده، نس خو دى خپل دى",
+    "meaning": {
+      "fa": "اگر نان از دیگری هم باشد، شکم از خودت است؛ زیاده‌روی نکن.",
+      "en": "The bread may be someone else's, but the stomach is your own."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1111",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ډير نازولي، سخت خوارېږي",
+    "meaning": {
+      "fa": "کسی که زیاد نازدانه بزرگ شود، بعداً سخت در می‌ماند.",
+      "en": "The one who is spoiled too much suffers hard later."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1112",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ډيري خبري د قرآن ښي دي",
+    "meaning": {
+      "fa": "گپ زیاد هم اگر از روی حقیقت باشد، خوب است.",
+      "en": "Many sayings carry truth like the Quran."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1113",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ډکه کاسه چړپېږي",
+    "meaning": {
+      "fa": "وقتی چیزی از حد زیاد شود، سرریز می‌کند.",
+      "en": "A full bowl spills over."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1114",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "ژبه اوږده، لاسونه لڼد",
+    "meaning": {
+      "fa": "گپ زیاد می‌زند، اما کاری کرده نمی‌تواند.",
+      "en": "A long tongue and short hands; big talk, little action."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1115",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "ژر يې را ملا که، کډي مو بارېږي",
+    "meaning": {
+      "fa": "زود کار را تمام کن که وقت رفتن است.",
+      "en": "Hurry up and finish, we're packing to leave."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1116",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ژرنده که دپلار ده، هم په وار ده",
+    "meaning": {
+      "fa": "قانون و نوبت برای همه یکسان است، حتی برای صاحب‌کار.",
+      "en": "Even if the mill is your father's, you still wait your turn."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1117",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ژوند په اميد خوړل کېږي",
+    "meaning": {
+      "fa": "آدم با امید زندگی می‌کند.",
+      "en": "Life is lived on hope."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1118",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ښه خوى د زړونو ښکار کوي",
+    "meaning": {
+      "fa": "اخلاق خوب دل مردم را به دست می‌آورد.",
+      "en": "Good character wins hearts."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1119",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ښه د بدو تومنه ده",
+    "meaning": {
+      "fa": "خوبی می‌تواند آدم بد را هم عوض کند.",
+      "en": "Goodness is the yeast that can change the bad."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1120",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ښه د درياب پرماهي هم نه ورکېږي",
+    "meaning": {
+      "fa": "خوبی هیچ وقت ضایع نمی‌شود، حتی اگر به ماهی دریا کرده باشی.",
+      "en": "Kindness is never lost, even when done to a fish in the sea."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1121",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ښه دي هم د ځان دي، بد دي هم د ځآن",
+    "meaning": {
+      "fa": "نتیجهٔ کار خوب و بد هر کس به خودش برمی‌گردد.",
+      "en": "Your good and your bad both come back to you."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1122",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ښه عمل به دي سلطان کړي، بد عمل به دي په ځان پوري حيران کړي",
+    "meaning": {
+      "fa": "کار نیک آدم را بزرگ و عزیز می‌سازد و کار بد او را بیچاره و پریشان.",
+      "en": "Good deeds make you a king; bad deeds leave you lost and troubled."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1123",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ښه عمل به دي نيکنام کړي، بد عمل به دي بدنام کړي",
+    "meaning": {
+      "fa": "کار خوب نام نیک می‌آورد و کار بد بدنامی.",
+      "en": "Good deeds bring a good name; bad deeds bring a bad name."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1124",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ښه عمل د لاري مل",
+    "meaning": {
+      "fa": "کار نیک در راه زندگی همراه آدم است.",
+      "en": "A good deed is a companion on the road."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1125",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ښه مه پر زاړه کړه، مه پر واړه",
+    "meaning": {
+      "fa": "به پیر و طفل نیکی کن ولی انتظار جبران نداشته باش؛ زود فراموش می‌کنند.",
+      "en": "Don't expect thanks for kindness to the old or the young."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

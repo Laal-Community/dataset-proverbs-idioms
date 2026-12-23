@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0751",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مرغان دي هغه سره کښيني چې بڼي يې سره ورته وي",
+    "meaning": {
+      "fa": "هر کس با هم‌رنگ و هم‌فکر خود دوستی می‌کند.",
+      "en": "Birds of a feather flock together."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0752",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مرغه دانه وينى لومه نه وينى",
+    "meaning": {
+      "fa": "آدم طماع فقط فایده را می‌بیند و از خطر غافل است.",
+      "en": "The bird sees the grain but not the trap."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0753",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مريى په دنيا نازېږي، بادار په دواړو",
+    "meaning": {
+      "fa": "آدم پست فقط به دنیا دل خوش است، ولی آدم بزرگ به دنیا و آخرت هر دو.",
+      "en": "The servant takes pride in this world only, the master in both worlds."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0754",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مريي غوندي يې گټه، ساهو غوندي يې خوره",
+    "meaning": {
+      "fa": "سخت کار کن تا به راحتی و آبرومندانه بخوری.",
+      "en": "Earn like a slave, eat like a rich man."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0755",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مرگ حق دى گور او کفن شک دى",
+    "meaning": {
+      "fa": "مرگ حتمی است، ولی معلوم نیست چطور و کجا می‌آید.",
+      "en": "Death is certain; the grave and shroud are uncertain."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0756",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مرگ د ډيرو پرده ده",
+    "meaning": {
+      "fa": "مرگ عیب‌های بسیاری از آدم‌ها را می‌پوشاند.",
+      "en": "Death covers up the faults of many."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0757",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مرگ نه په واړه دى نه په زاړه",
+    "meaning": {
+      "fa": "مرگ پیر و جوان نمی‌شناسد.",
+      "en": "Death doesn't choose between young and old."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0758",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مرگ په ماړه نس ښه دى",
+    "meaning": {
+      "fa": "اگر مصیبت هم بیاید، بهتر است آدم سیر و راحت باشد.",
+      "en": "If death must come, better on a full stomach."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0759",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مسئله، زور ورسره",
+    "meaning": {
+      "fa": "قانون و فتوا هم بدون زور پیش نمی‌رود.",
+      "en": "Even a ruling needs force behind it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0760",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مساپرى بده بلا ده",
+    "meaning": {
+      "fa": "مسافری و دوری از خانه سختی‌های زیاد دارد.",
+      "en": "Being a traveller far from home is a hard trouble."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0761",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مسلمان يې واهه هندو له وهمه غول وکړه",
+    "meaning": {
+      "fa": "کسی دیگر جزا دید، ولی آدم ترسو از ترس خود را باخت.",
+      "en": "One man was beaten, and another lost control just from fear."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0762",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مسکنت هم پور دى، هم پيغور",
+    "meaning": {
+      "fa": "فقر هم آدم را قرض‌دار می‌سازد و هم طعنهٔ مردم را می‌آورد.",
+      "en": "Poverty brings both debt and reproach."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0763",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مشر زه يم، کونه د لالا لو ده",
+    "meaning": {
+      "fa": "نام کلانی را خودش می‌گیرد، ولی زحمت و ملامتی را به گردن دیگری می‌اندازد.",
+      "en": "I'm the elder, but the hard part falls on my brother; taking the title, dodging the burden."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0764",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مفت شراب قاضي هم خوړلي دي",
+    "meaning": {
+      "fa": "چیز مفت را حتی آدم‌های پرهیزگار هم رد نمی‌کنند.",
+      "en": "Even the judge drinks free wine."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0765",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ملا ته به نه وايي چې راکه، ورته وايې به چې واخله",
+    "meaning": {
+      "fa": "از آدم طماع چیزی گرفته نمی‌شود، او فقط گرفتن را بلد است.",
+      "en": "Never tell a mullah 'give', only 'take'; greedy people only take."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0766",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ملا صايب خپل تاويزونه دي واخله، پر هغه زاړه حال يې کړه",
+    "meaning": {
+      "fa": "کمکت به جای فایده ضرر رساند؛ بهتر است مرا به حال قبلی‌ام بگذاری.",
+      "en": "Take your charms back, sir, and just return me to how I was."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0767",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ملا ځان هير کا او بل ته مسلى کا",
+    "meaning": {
+      "fa": "به دیگران نصیحت می‌کند، ولی خودش عمل نمی‌کند.",
+      "en": "The mullah forgets himself while teaching others."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0768",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ملاحق، زوى يې ناحق، کاسه يې جبر",
+    "meaning": {
+      "fa": "گپ ملا حق است، ولی کار اولادش ناحق است؛ یعنی گپ و عمل یکی نیست.",
+      "en": "The mullah is right, his son is wrong, and his bowl is filled by force; words and deeds don't match."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0769",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ملک په تنگ، اوبه په خړي، ورک دي سي داد بدۍ څلي",
+    "meaning": {
+      "fa": "وقتی همه چیز خراب است، آدم از چنین زندگی به ستوه می‌آید.",
+      "en": "Land is scarce, water is muddy; a life full of hardship."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0770",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "منصور چې رښتيا ويل سر يې په دار سو",
+    "meaning": {
+      "fa": "گفتن حقیقت گاهی گران تمام می‌شود.",
+      "en": "Mansur told the truth and ended up on the gallows; truth can cost dearly."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0771",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مه دومره خوږ سه چې څوک دي وخوري، مه دومره تريخ سه چې څوک دي و غورځوي",
+    "meaning": {
+      "fa": "در رفتار میانه‌رو باش؛ نه زیاد نرم که از تو استفاده کنند و نه زیاد تند که از تو دوری کنند.",
+      "en": "Don't be so sweet that you're swallowed, nor so bitter that you're spat out."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0772",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مه ځه په هغه لار چى نه دى مور ځى او نه پلار",
+    "meaning": {
+      "fa": "از راه و رسم خوب خانواده‌ات دور نشو و به راه نادرست نرو.",
+      "en": "Don't take a road your mother and father never took."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0773",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مه کوه په چا وبه سي په تا",
+    "meaning": {
+      "fa": "به دیگران بدی نکن، چون همان بدی به خودت برمی‌گردد.",
+      "en": "Don't do to others what will come back to you."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0774",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مه کوه په چا چى وبه شۍ په تا",
+    "meaning": {
+      "fa": "به دیگران بدی نکن، چون همان بدی به خودت برمی‌گردد.",
+      "en": "Don't do to others what will come back to you."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0775",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مه کوه په چا، چې وبه شي په تا",
+    "meaning": {
+      "fa": "به دیگران بدی نکن، چون همان بدی به خودت برمی‌گردد.",
+      "en": "Don't do to others what you don't want done to you."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

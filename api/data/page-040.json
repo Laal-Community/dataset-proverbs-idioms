@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0976",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پټه خوله اقرار دى",
+    "meaning": {
+      "fa": "خاموش ماندن، نشانهٔ قبول کردن است.",
+      "en": "Silence means agreement."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0977",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "پړ مې که، مړ مې که",
+    "meaning": {
+      "fa": "هر کاری می‌خواهی با من بکن؛ برایم فرقی نمی‌کند.",
+      "en": "Shame me or kill me, do whatever you want."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0978",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پړى پر نري ځاى شکېږي",
+    "meaning": {
+      "fa": "هر چیز از نقطهٔ ضعیفش می‌شکند.",
+      "en": "A rope breaks at its thinnest point."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0979",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پښې دي د خپلي کمبلي سره سمي غزوه",
+    "meaning": {
+      "fa": "به اندازهٔ توان و پول خود خرج کن.",
+      "en": "Stretch your legs according to your blanket."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0980",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "پک نه سر لري، نې په چا خريي",
+    "meaning": {
+      "fa": "آدم بی‌سر و سامان که به درد کسی نمی‌خورد.",
+      "en": "A person with no direction who is of no use to anyone."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0981",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "پک نه پر سر تار لري، نه په چا کار لري",
+    "meaning": {
+      "fa": "آدم بی‌غم و بی‌مسئولیت که به هیچ‌کس و هیچ کاری کار ندارد.",
+      "en": "A carefree person with no responsibilities and no concern for anyone."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0982",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ځاى سته، جولايې نسته",
+    "meaning": {
+      "fa": "فرصت هست، اما کسی نیست که از آن استفاده کند.",
+      "en": "There's room, but no weaver; the chance is there but no one to use it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0983",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ځنگل چې اور واخلي وچ او لانده دواړه سوځي",
+    "meaning": {
+      "fa": "وقتی مصیبت عمومی بیاید، خوب و بد همه آسیب می‌بینند.",
+      "en": "When the forest catches fire, dry and green both burn."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0984",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ځوان پر غړي، زوړ پر لري",
+    "meaning": {
+      "fa": "جوان به زور بدنش تکیه دارد و پیر به عصایش.",
+      "en": "The young rely on their limbs, the old on their stick."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0985",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ځواني ده، حيواني ده",
+    "meaning": {
+      "fa": "جوانی وقت بی‌فکری و هوس است.",
+      "en": "Youth is a wild, reckless time."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0986",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ځيرک ښکاري په يوه ټک دوه نښانه ولي",
+    "meaning": {
+      "fa": "آدم هوشیار با یک کار، دو نتیجه می‌گیرد.",
+      "en": "A clever hunter hits two targets with one shot."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0987",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "څاڅکي، څاڅکي درياب سي",
+    "meaning": {
+      "fa": "چیزهای کوچک وقتی جمع شوند، چیز بزرگ می‌سازند.",
+      "en": "Drop by drop, a river forms."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0988",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "څه انا زړه، څه چاړه تيره",
+    "meaning": {
+      "fa": "وقتی دل نرم و ضعیف است و مشکل تیز و سخت.",
+      "en": "Such a tender old heart, and such a sharp knife."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0989",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "څه دي کول، چې پلار او نيکه دي کول",
+    "meaning": {
+      "fa": "راه خوب پدر و پدرکلانت را ادامه بده.",
+      "en": "Do what your father and grandfather did."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0990",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "څه رامه که، زړه مې ازار مه که",
+    "meaning": {
+      "fa": "اگر چیزی به من نمی‌دهی، اقلاً دلم را نشکن.",
+      "en": "Give me nothing, but don't hurt my heart."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0991",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "څه وهلي، څه پري وهلي",
+    "meaning": {
+      "fa": "دعوایی که هر دو طرف هم زدند و هم خوردند.",
+      "en": "Some hit, some got hit; both sides took blows."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0992",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "څه چې ته کوې ما هغه هير کړي دي",
+    "meaning": {
+      "fa": "این چالاکی‌ها را من خیلی پیش یاد داشتم؛ نمی‌توانی مرا فریب بدهی.",
+      "en": "The tricks you're playing, I've long forgotten; I know them too well."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0993",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "څه چې تيار دي، هغه ديار دي",
+    "meaning": {
+      "fa": "هر چیزی که آماده داری، با مهمان و رفیق شریک کن.",
+      "en": "Whatever is ready belongs to friends; share what you have."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0994",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "څه چې ځان ته خوښوې نوروته يې هم خوښوه، چې ځان ته يې نه خوښوې نورو ته يې هم مه خوښوه",
+    "meaning": {
+      "fa": "هر چیزی که برای خودت می‌خواهی، برای دیگران هم بخواه، و هر چیزی که برای خودت نمی‌خواهی، برای دیگران هم نخواه.",
+      "en": "Wish for others what you wish for yourself, and don't wish on them what you wouldn't want."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0995",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "څه چې کرې هغه به رېبې",
+    "meaning": {
+      "fa": "هر چه بکاری، همان را درو می‌کنی.",
+      "en": "You reap what you sow."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0996",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "څو ک تر خوږ گوته مه نيسه",
+    "meaning": {
+      "fa": "به درد و زخم دیگران دست نزن و آن‌ها را آزار نده.",
+      "en": "Don't put your finger on someone's sore spot."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0997",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "څو ک يې په غاښ مستي نه ما توي",
+    "meaning": {
+      "fa": "کسی به او اهمیت نمی‌دهد و کسی غرورش را نمی‌شکند.",
+      "en": "Nobody bothers to deal with him."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0998",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "څوک يې پر غولي نه پرېږدي، دى د کور پاى ته تيرېږي",
+    "meaning": {
+      "fa": "کسی که هیچ جایگاهی ندارد، ادعای بلندترین جای را می‌کند.",
+      "en": "No one lets him onto the floor, yet he heads for the top of the room."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0999",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "څوک يې په کلي کې نه پرېږدي،دى د ملکۍ دعوه کوي",
+    "meaning": {
+      "fa": "کسی او را قبول ندارد، اما ادعای رهبری می‌کند.",
+      "en": "No one lets him into the village, yet he claims to be its chief."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1000",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "څوک چې پيلان کوي، دروازې لوړي اېږدي",
+    "meaning": {
+      "fa": "کسی که کار بزرگ می‌کند، باید آمادگی بزرگ هم داشته باشد.",
+      "en": "Whoever keeps elephants must build tall doors."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

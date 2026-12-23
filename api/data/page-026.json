@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0626",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سل واره يې گز که، يو وار يې يوسه",
+    "meaning": {
+      "fa": "پیش از هر کار، خوب فکر و اندازه کن، بعد عمل کن.",
+      "en": "Measure a hundred times, cut once."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0627",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سل يې غواړي، يو يې وړي",
+    "meaning": {
+      "fa": "زیاد می‌خواهد، اما کم به دست می‌آورد.",
+      "en": "He asks for a hundred and takes away one."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0628",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سل يې مړه کړه، لا يې بدي نه بولي",
+    "meaning": {
+      "fa": "آن‌قدر بی‌شرم است که بدی بزرگ را هم بد نمی‌داند.",
+      "en": "He killed a hundred and still doesn't call it wrong."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0629",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سل په لالو پوري، يوه ي د بنگړو",
+    "meaning": {
+      "fa": "خرچ زیاد برای چیزهای بزرگ و کم برای چیزهای کوچک.",
+      "en": "A hundred for rubies, one for bangles."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0630",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سلا دي غواړم په قول دي نه کوم",
+    "meaning": {
+      "fa": "مشوره‌ات را می‌شنوم، اما مجبور نیستم عمل کنم.",
+      "en": "I ask your advice, but I won't necessarily follow it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0631",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سمه پوښتنه د هغې نيمايي ځواب دى",
+    "meaning": {
+      "fa": "سؤال درست، نصف جواب است.",
+      "en": "A good question is half the answer."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0632",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سنډا ته سريندي مه وهه",
+    "meaning": {
+      "fa": "برای کسی که قدر نمی‌داند، هنر و زحمت خود را ضایع نکن.",
+      "en": "Don't play music for a buffalo."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0633",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سوداپه رضا، خيښي په خوښي",
+    "meaning": {
+      "fa": "معامله و خویشاوندی باید با رضایت هر دو طرف باشد.",
+      "en": "Trade by consent, marriage by choice."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0634",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سيالي د نيکو ښه ده نه د بدو",
+    "meaning": {
+      "fa": "رقابت در کار نیک خوب است، نه در کار بد.",
+      "en": "Competing in good deeds is good, not in bad ones."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0635",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "سيرلى پوست سوى، په لکۍ مانده دى",
+    "meaning": {
+      "fa": "همه چیزش از بین رفته و فقط چیز کمی مانده است.",
+      "en": "It has lost everything except a little bit."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0636",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سپمولې، سپو خوړلې",
+    "meaning": {
+      "fa": "چیزی که زیاد پس‌انداز شود، آخر به دست دیگران ضایع می‌شود.",
+      "en": "Saved up, then eaten by dogs."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0637",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سپور د پلې په حال څه خبر دی",
+    "meaning": {
+      "fa": "آدم راحت از سختی دیگران خبر ندارد.",
+      "en": "The rider doesn't know how the walker feels."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0638",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سپى د اوښ په سوري تلى ويل دا سورى زما دى",
+    "meaning": {
+      "fa": "کار دیگران را به نام خود حساب می‌کند.",
+      "en": "A dog walking in a camel's shadow said this shade is mine."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0639",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سپى دي وي، ژوندى دي وي",
+    "meaning": {
+      "fa": "هر چه باشد، زنده و سالم بودنش مهم است.",
+      "en": "Even if it's a dog, let it be alive."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0640",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سپى چې لېونى شي خپل خاوند هم خوري",
+    "meaning": {
+      "fa": "آدم بد وقتی از کنترل بیرون شود، به نزدیکان خود هم ضرر می‌رساند.",
+      "en": "A mad dog bites even its owner."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0641",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سپي ته يې ويل چغه، دڅښتن درويه",
+    "meaning": {
+      "fa": "به خاطر صاحب کسی، به او هم احترام کن.",
+      "en": "Shooing a dog should be done with respect for its owner."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0642",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سپۍ چې هډوکى خوري د خپلي کوني سره سلاح کوي",
+    "meaning": {
+      "fa": "پیش از هر کار، به نتیجه و آخر آن فکر کن.",
+      "en": "A dog eating a bone first checks with its own backside; think of the consequences."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0643",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "شرم مې کوت، بيخ مې خوت",
+    "meaning": {
+      "fa": "شرم و ناراحتی مرا از ریشه سوزاند.",
+      "en": "Shame dug at me and burned me to the root."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0644",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "شرمښ د خدا يه څه غواړي ؟ باد و باران",
+    "meaning": {
+      "fa": "آدم بد همیشه آرزوی آشوب و بی‌نظمی را دارد.",
+      "en": "What does the beast ask of God? Wind and rain; troublemakers wish for chaos."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0645",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "شرمښه دي شيدې راکي زما مور ده",
+    "meaning": {
+      "fa": "به خاطر فایده، حتی آدم خطرناک را عزیز می‌گیرد.",
+      "en": "If the beast gives me milk, it's my mother; people love whoever benefits them."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0646",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "شريکي خر شرمښآن خوري",
+    "meaning": {
+      "fa": "چیزی که شریکی باشد، هیچ‌کس پروایش را نمی‌کند و ضایع می‌شود.",
+      "en": "A shared donkey gets eaten by beasts; nobody cares for shared property."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0647",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "شلومبې چې وچښې، کاسه يې تر سر لاندي کړه",
+    "meaning": {
+      "fa": "بعد از استفاده، ناشکری کرد و احسان را فراموش کرد.",
+      "en": "After drinking the buttermilk, he turned the bowl upside down."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0648",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "شناخت به کوو، کور ته به نه سره بيا يو",
+    "meaning": {
+      "fa": "آشنایی داریم، اما نزدیک و خودمانی نمی‌شویم.",
+      "en": "We'll know each other, but we won't be close."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0649",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "شنه گړنگ مې بهيده، چې خداى راکړه ستا يې څه ؟",
+    "meaning": {
+      "fa": "نعمتی که خدا به من داده، به تو ربطی ندارد.",
+      "en": "God gave it to me; what's it to you?"
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0650",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "شنې په غلا نه چيچل کېږي",
+    "meaning": {
+      "fa": "کاری که پنهانی شروع شود، آخر معلوم می‌شود.",
+      "en": "Some things can't be done in secret."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

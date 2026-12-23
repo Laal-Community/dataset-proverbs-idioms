@@ -1,34 +1,427 @@
 [
   {
-    "id": "PRJ-009",
-    "name": "داده‌های آموزشی",
-    "category": "آموزش",
-    "description": "نمونه رکورد برای آزمایش فیلتر و خروجی",
-    "status": "فعال",
-    "updatedAt": "2026-10-29"
+    "id": "pi-0051",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بار کج به منزل نمی‌رسد",
+    "meaning": {
+      "fa": "کار نادرست و کج به نتیجه خوب نمی‌رسد.",
+      "en": "A crooked load never reaches its destination; dishonesty doesn't succeed."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
   },
   {
-    "id": "PRJ-010",
-    "name": "کتابخانه کدهای نمونه",
-    "category": "فناوری",
-    "description": "قطعه‌کدهای کوچک برای تمرین برنامه‌نویسی",
-    "status": "فعال",
-    "updatedAt": "2026-10-25"
+    "id": "pi-0052",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بترس از کسی که از خدا نمی‌ترسد",
+    "meaning": {
+      "fa": "از آدمی که از خدا نمی‌ترسد بترس، چون از هیچ کار بد باک ندارد.",
+      "en": "Fear the person who doesn't fear God."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
   },
   {
-    "id": "PRJ-011",
-    "name": "فهرست پروژه‌های اجتماعی",
-    "category": "داده‌های عمومی",
-    "description": "اطلاعات آزمایشی پروژه‌های اجتماعی",
-    "status": "در حال توسعه",
-    "updatedAt": "2026-10-21"
+    "id": "pi-0053",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بخشش به خروار، حساب به مثقال",
+    "meaning": {
+      "fa": "در بخشش دست‌باز باش، اما در حساب دقیق باش.",
+      "en": "Give generously, but keep accounts exactly."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
   },
   {
-    "id": "PRJ-012",
-    "name": "آرشیف داستان‌ها",
-    "category": "فرهنگ",
-    "description": "نمونه داده برای نمایش متن و دسته‌بندی",
-    "status": "پیش‌نویس",
-    "updatedAt": "2026-10-18"
+    "id": "pi-0054",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بز در غم جان، قصاب در غم گوشت",
+    "meaning": {
+      "fa": "هر کس به فکر منفعت خود است، حتی اگر دیگری در خطر باشد.",
+      "en": "The goat worries about its life, the butcher about the meat."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0055",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بزرگی به عقل است نه به سال",
+    "meaning": {
+      "fa": "بزرگی به دانش و عقل است، نه به سن.",
+      "en": "Greatness comes from wisdom, not age."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0056",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "بعد از سر من آفتاب نبراید",
+    "meaning": {
+      "fa": "این گپ آدم خودخواه است که بعد از خودش به فکر هیچ کس نیست.",
+      "en": "After me, may the sun never rise: a selfish attitude that ignores others' future."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0057",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "بعد از هر تاریکی روشنی است",
+    "meaning": {
+      "fa": "بعد از هر سختی، روزهای خوب می‌آید؛ ناامید نشو.",
+      "en": "After every darkness comes light."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0058",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "به خاطر یک بوته گل، صد بوته خار آب می‌خورد",
+    "meaning": {
+      "fa": "به خاطر یک آدم خوب، آدم‌های بد هم از نعمت بهره می‌برند.",
+      "en": "For the sake of one flower, a hundred thorns get watered."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0059",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "به ساز کسی رقصیدن",
+    "meaning": {
+      "fa": "هر کاری که کسی بگوید، بی‌چون و چرا انجام دادن.",
+      "en": "To dance to someone's tune."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary-fa"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%87%20%D8%B3%D8%A7%D8%B2%20%DA%A9%D8%B3%DB%8C%20%D8%B1%D9%82%D8%B5%DB%8C%D8%AF%D9%86#Persian"
+  },
+  {
+    "id": "pi-0060",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "بچه در غیب، نامش مظفر",
+    "meaning": {
+      "fa": "برای چیزی که هنوز نیست، پیش از وقت نقشه و نام گذاشتن.",
+      "en": "Naming a child who isn't even born yet; counting chickens before they hatch."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0061",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "بی خلته فیر کردن (یعنی کاری را بدون فکر انجام دادن",
+    "meaning": {
+      "fa": "کاری را بدون فکر و آمادگی انجام دادن.",
+      "en": "Firing without a target: doing something without thinking."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0062",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تا احمق در جهان است مفلس درنمی‌ماند",
+    "meaning": {
+      "fa": "تا وقتی آدم‌های ساده و نادان باشند، فریبکاران بی‌پول نمی‌مانند.",
+      "en": "As long as there are fools, swindlers won't go broke."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0063",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تا شَمال نشود شاخه تکان نمی‌خورد",
+    "meaning": {
+      "fa": "تا دلیلی نباشد، چیزی اتفاق نمی‌افتد.",
+      "en": "Branches don't move unless the wind blows; nothing happens without a cause."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0064",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تا نباشد چوب تر فرمان نبرد گاو و خر",
+    "meaning": {
+      "fa": "بعضی کسان فقط با زور و سختی گپ می‌شنوند.",
+      "en": "Some only obey when forced."
+    },
+    "status": "needs-review",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0065",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تا گوساله گاو شود دل مادرش آب شود",
+    "meaning": {
+      "fa": "تا کاری به نتیجه برسد، آدم بسیار زحمت و غم می‌کشد.",
+      "en": "Raising something to maturity takes much worry and effort."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0066",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تازی را وقت شگار گوه می‌گیرد",
+    "meaning": {
+      "fa": "درست وقتی که کاری لازم است، آدم تنبل بهانه می‌آورد یا مشکلی پیش می‌آید.",
+      "en": "The hunting dog needs to relieve itself just at hunting time; excuses come at the worst moment."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0067",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تخته با تخته جور آید حاجت نجار نیست",
+    "meaning": {
+      "fa": "وقتی دو نفر با هم جور باشند، میانجی لازم نیست.",
+      "en": "When two sides fit together, no mediator is needed."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0068",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "تو را خواهند پرسید که عملت چیست، نگویند که پدرت کیست",
+    "meaning": {
+      "fa": "آدم را به کار خودش می‌شناسند، نه به نام پدرش.",
+      "en": "You'll be judged by your deeds, not by who your father is."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0069",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "توانا بود هر که دانا بود",
+    "meaning": {
+      "fa": "هر کس دانش داشته باشد، قدرت و توان دارد.",
+      "en": "Knowledge is power."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary-fa"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D9%88%D8%A7%D9%86%D8%A7%20%D8%A8%D9%88%D8%AF%20%D9%87%D8%B1%20%DA%A9%D9%87%20%D8%AF%D8%A7%D9%86%D8%A7%20%D8%A8%D9%88%D8%AF#Persian"
+  },
+  {
+    "id": "pi-0070",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "جنگل که درگرفت تر و خشک با هم می‌سوزد",
+    "meaning": {
+      "fa": "وقتی بلا عام شد، گناهکار و بی‌گناه هر دو زیان می‌بینند.",
+      "en": "When the forest burns, wet and dry burn together."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0071",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "جور استاد به ز مهر پدر",
+    "meaning": {
+      "fa": "سختگیری استاد از نازدادن پدر برای آدم مفیدتر است.",
+      "en": "A teacher's strictness is better than a father's spoiling."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0072",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "جوینده یابنده است",
+    "meaning": {
+      "fa": "کسی که تلاش کند، به آرزویش می‌رسد.",
+      "en": "Whoever seeks, finds."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0073",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خارپشت جوجه خود را می‌گوید، بخملی بچه‌ام",
+    "meaning": {
+      "fa": "هر کس اولاد خودش را زیبا و خوب می‌بیند.",
+      "en": "The hedgehog calls its baby 'my velvet one'; every parent thinks their child is lovely."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0074",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خانه‌دار را یک خانه بی خانه را صد خانه",
+    "meaning": {
+      "fa": "صاحب خانه یک جا دارد، اما آدم بی‌خانه هر جا را خانه خود می‌داند.",
+      "en": "A homeowner has one home; the homeless has a hundred."
+    },
+    "status": "needs-review",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0075",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "خدا روز، ندیده را روز نده، پای لچ را موزه",
+    "meaning": {
+      "fa": "آدم کم‌ظرفیت وقتی به چیزی برسد، مغرور و پرادعا می‌شود.",
+      "en": "God, don't give good days to one who has never seen them; give a barefoot person shoes and they show off."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
   }
 ]

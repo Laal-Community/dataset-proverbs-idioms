@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0101",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دوست همه کس، دوست هیچ‌کس نیست",
+    "meaning": {
+      "fa": "کسی که با همه دوست است، در اصل دوست واقعی کسی نیست.",
+      "en": "A friend to all is a friend to none."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0102",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دویدن افتیدن هم دارد",
+    "meaning": {
+      "fa": "هر کس تلاش و عجله کند، گاهی زمین هم می‌خورد؛ این طبیعی است.",
+      "en": "Running comes with falling; effort comes with mistakes."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0103",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دیوانه به کار خود هوشیار است",
+    "meaning": {
+      "fa": "حتی آدم ساده یا دیوانه هم در منفعت خود زیرک است.",
+      "en": "Even a madman is smart about his own interest."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0104",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دیگ به دیگ می‌گوید رویت سیاه را دیده پند",
+    "meaning": {
+      "fa": "کسی عیب دیگری را می‌گیرد که خودش همان عیب را دارد.",
+      "en": "The pot calls the kettle black."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0105",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "روباه از پوست خود در عذاب است",
+    "meaning": {
+      "fa": "آدم گاهی به خاطر خوبی یا دارایی خود دچار بلا می‌شود.",
+      "en": "The fox suffers because of its own fur; one's assets can bring trouble."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0106",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "روز بد برادر ندارد",
+    "meaning": {
+      "fa": "در روز سختی، کسی به کمک آدم نمی‌آید.",
+      "en": "On a bad day, no one stands by you."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0107",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "روز بد نیک شود آدم بد نیک نشود",
+    "meaning": {
+      "fa": "روزگار بد عوض می‌شود، اما آدم بد عوض نمی‌شود.",
+      "en": "Bad days turn good, but bad people don't."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0108",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "روزی از روزها",
+    "meaning": {
+      "fa": "شروع قصه‌ها است، یعنی یک روز در گذشته.",
+      "en": "One day long ago; once upon a time."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary-fa"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%B2%DB%8C%20%D8%A7%D8%B2%20%D8%B1%D9%88%D8%B2%D9%87%D8%A7#Persian"
+  },
+  {
+    "id": "pi-0109",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "روزی روزگاری",
+    "meaning": {
+      "fa": "شروع قصه‌ها است، یعنی روزی در زمان‌های قدیم.",
+      "en": "Once upon a time."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary-fa"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%B2%DB%8C%20%D8%B1%D9%88%D8%B2%DA%AF%D8%A7%D8%B1%DB%8C#Persian"
+  },
+  {
+    "id": "pi-0110",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "روی سگ کسی را بالا آوردن",
+    "meaning": {
+      "fa": "کسی را بسیار قهر و عصبانی ساختن.",
+      "en": "To make someone lose their temper."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary-fa"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%88%DB%8C%20%D8%B3%DA%AF%20%DA%A9%D8%B3%DB%8C%20%D8%B1%D8%A7%20%D8%A8%D8%A7%D9%84%D8%A7%20%D8%A2%D9%88%D8%B1%D8%AF%D9%86#Persian"
+  },
+  {
+    "id": "pi-0111",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زبان بد بلای جان آدم است",
+    "meaning": {
+      "fa": "گپ بد آدم را به دردسر می‌اندازد.",
+      "en": "A bad tongue brings trouble on its owner."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0112",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زخم بد خوب می‌شود اما گپ بد نه",
+    "meaning": {
+      "fa": "زخم تن خوب می‌شود، اما گپ بد فراموش نمی‌شود.",
+      "en": "A bad wound heals, but bad words don't."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0113",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زخم شمشیر می‌رود اما زخم زبان نه",
+    "meaning": {
+      "fa": "زخم گپ بد از زخم شمشیر بیشتر می‌ماند.",
+      "en": "Sword wounds heal, but wounds from words don't."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0114",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زمستان تِر می‌شود روسیاهی‌اش به زغال می‌ماند",
+    "meaning": {
+      "fa": "زمستان می‌گذرد، اما بدنامی برای کسی که کار بد کرده می‌ماند.",
+      "en": "Winter passes, but the shame stays with the coal."
+    },
+    "status": "needs-review",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0115",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زندگی صد سال اولش سخت است",
+    "meaning": {
+      "fa": "به شوخی می‌گوید که زندگی همیشه سخت است.",
+      "en": "Jokingly: the first hundred years of life are the hardest."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0116",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زورش به خر نمی‌رسد، می‌زند به پالانش",
+    "meaning": {
+      "fa": "کسی که زورش به اصل مشکل نمی‌رسد، بر ضعیف‌تر خالی می‌کند.",
+      "en": "He can't beat the donkey, so he beats its saddle."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0117",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "زیاد خوردن مثل ماهی تپیدن، کم خوردن مثل آهو دویدن",
+    "meaning": {
+      "fa": "پرخوری آدم را سنگین و بی‌حال می‌کند، کم‌خوری چالاک.",
+      "en": "Overeating makes you sluggish; eating little keeps you light."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0118",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سزای قروت آب جوش است",
+    "meaning": {
+      "fa": "هر کس سزای کار خود را می‌بیند، چنان که قروت را با آب جوش نرم می‌کنند.",
+      "en": "Hard qurut needs boiling water; stubbornness meets a tough response."
+    },
+    "status": "needs-review",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0119",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "سوار خر جِل است",
+    "meaning": {
+      "fa": "کسی که بر چیز بی‌ارزش مغرور است یا از جایش فرق نمی‌کند.",
+      "en": "Riding a donkey with a saddle-cloth: proud of something worthless."
+    },
+    "status": "needs-review",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0120",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "سوره یاسین به گوش خر خواندن",
+    "meaning": {
+      "fa": "نصیحت کردن کسی که گوش نمی‌دهد یا نمی‌فهمد؛ کار بیهوده.",
+      "en": "Reading scripture into a donkey's ear: preaching to someone who won't listen."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0121",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "سُوطَه مسلمان (یعنی با ضرب زور کاری را انجام دادن)",
+    "meaning": {
+      "fa": "کاری را با زور و فشار به کسی قبولاندن.",
+      "en": "Forcing someone to do something by pressure."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0122",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سکوت بهتر از حرف بیهوده است",
+    "meaning": {
+      "fa": "خاموش ماندن از گپ بی‌فایده بهتر است.",
+      "en": "Silence is better than idle talk."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0123",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سگ زرد برادر شغال",
+    "meaning": {
+      "fa": "دو آدم بد مثل هم هستند و فرقی ندارند.",
+      "en": "The yellow dog is the jackal's brother; two bad ones are alike."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0124",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "سیب سیب را دیده رنگ می‌گیرد، همسایه همسایه را دیده پند",
+    "meaning": {
+      "fa": "آدم‌ها از همدیگر یاد می‌گیرند و رنگ می‌گیرند.",
+      "en": "Apples ripen next to apples; neighbors learn from each other."
+    },
+    "status": "sourced",
+    "sources": [
+      "fawikiquote-afghan"
+    ],
+    "url": "https://fa.wikiquote.org/wiki/%D8%B6%D8%B1%D8%A8%E2%80%8C%D8%A7%D9%84%D9%85%D8%AB%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%DB%8C"
+  },
+  {
+    "id": "pi-0125",
+    "lang": "fa",
+    "langFa": "دری",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "شاهنامه آخرش خوشه",
+    "meaning": {
+      "fa": "پیش از تمام شدن کار قضاوت نکن؛ آخرش معلوم می‌کند.",
+      "en": "Don't judge early; the ending decides."
+    },
+    "status": "sourced",
+    "sources": [
+      "wiktionary-fa"
+    ],
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D8%A7%D9%87%D9%86%D8%A7%D9%85%D9%87%20%D8%A2%D8%AE%D8%B1%D8%B4%20%D8%AE%D9%88%D8%B4%D9%87#Persian"
+  }
+]

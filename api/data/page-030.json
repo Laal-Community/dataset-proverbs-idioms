@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0726",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "لکه د خرې کورونگى تر مور دمخه ځغلي",
+    "meaning": {
+      "fa": "کسی که از بزرگ‌ترها پیش‌دستی می‌کند و بی‌جا جلو می‌افتد.",
+      "en": "Like a donkey foal running ahead of its mother; said of someone pushing ahead of their elders."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0727",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "لکه د ډيرو اوبو ژرنده پر سر يې اخيستى يم",
+    "meaning": {
+      "fa": "بی‌وقفه زیر فشار و کار زیاد قرار گرفته‌ام.",
+      "en": "I'm worn down like a mill run by too much water."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0728",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "لکه سوړ مچ په هره کاسه کې مه لوېږه",
+    "meaning": {
+      "fa": "در هر کار و هر جا بی‌جا مداخله نکن.",
+      "en": "Don't be like a fly that falls into every bowl; don't meddle everywhere."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0729",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "لکه ليوان د خپلي گلې ټپي ژوندى څيري",
+    "meaning": {
+      "fa": "مثل آدم‌های بی‌رحم که به یار زخمی خود هم رحم نمی‌کنند.",
+      "en": "Like wolves that tear apart their own wounded; merciless even to their own."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0730",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "لکه ليوان له بيري يو او بل ته مخامخ بيدېږي",
+    "meaning": {
+      "fa": "دشمنانی که از ترس همدیگر، همیشه مراقب یکدیگرند.",
+      "en": "Like wolves sleeping face to face out of fear; rivals who never trust each other."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0731",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "لکه پاتۍ سږ موته مه غورځه",
+    "meaning": {
+      "fa": "چیزی را که به درد می‌خورد بی‌جا دور نینداز.",
+      "en": "Don't throw away something that can still be useful."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0732",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ما حلال، چکي نه حلال",
+    "meaning": {
+      "fa": "برای خود همه چیز را روا می‌داند، ولی برای دیگران نه.",
+      "en": "He allows everything for himself but not for others."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0733",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ما ويل چې : ورانه به يې کې، ودانه به يې نه کې",
+    "meaning": {
+      "fa": "از اول معلوم بود که این آدم کار را خراب می‌کند، نه آباد.",
+      "en": "I knew he would ruin it, not build it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0734",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ما په گوړه ختاباسې، په ځآى نوري ننباسې",
+    "meaning": {
+      "fa": "مرا با وعدهٔ شیرین فریب دادی و جایم را به دیگران دادی.",
+      "en": "You lured me out with sweets and put others in my place."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0735",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ماته ژرنده ده گړبېږي، يا لالا مې ډير گړېږي",
+    "meaning": {
+      "fa": "صدای زیاد معلوم نیست از کار است یا از گپ بی‌جا.",
+      "en": "Is that the mill grinding, or just someone chattering too much?"
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0736",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ماجت د گوزو ځاى نه دى",
+    "meaning": {
+      "fa": "هر جا جای هر کار نیست؛ باید ادب جای را نگه داشت.",
+      "en": "A mosque is no place for farting; respect the place you're in."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0737",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مار ته په لستوڼي کې ځاى مه ورکوه",
+    "meaning": {
+      "fa": "دشمن را نزدیک خود جای نده.",
+      "en": "Don't give a snake a place in your sleeve."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0738",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مار ته چې خداى په غضب سي له غاره يې و باسي",
+    "meaning": {
+      "fa": "وقتی بخت آدم بد شود، خودش به پای خود به خطر می‌رود.",
+      "en": "When God is angry with a snake, He brings it out of its hole."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0739",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مار خوړلى د پړي بيرېږي",
+    "meaning": {
+      "fa": "کسی که یک بار ضرر دیده، از چیزهای شبیه آن هم می‌ترسد.",
+      "en": "One bitten by a snake fears a rope."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0740",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مار وهه، نه د غار تر بيخه",
+    "meaning": {
+      "fa": "دشمن را بزن، ولی تا جای خطرناک خودش دنبالش نرو.",
+      "en": "Strike the snake, but don't chase it to the bottom of its hole."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0741",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مارته په لسټوڼي کښې ځای مه ورکوه",
+    "meaning": {
+      "fa": "به آدم بد و خطرناک نزدیک خود جا نده.",
+      "en": "Don't let a dangerous person get close to you."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0742",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مارخوړلی له پړي بيرېږي",
+    "meaning": {
+      "fa": "کسی که یک بار ضرر دیده، از چیزهای شبیه آن هم می‌ترسد.",
+      "en": "Once bitten, twice shy: the snake-bitten fear a rope."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0743",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مال تر سر جار، سر تر ناموس",
+    "meaning": {
+      "fa": "مال را فدای جان کن، و جان را فدای عزت و ناموس.",
+      "en": "Sacrifice wealth for your life, and your life for your honour."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0744",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مال خپل ساته، همسايه غل مه نيسه",
+    "meaning": {
+      "fa": "از مال خود خوب نگهداری کن تا مجبور نشوی دیگران را دزد بدانی.",
+      "en": "Guard your own things and you won't have to accuse your neighbour of theft."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0745",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مال چې له خاونده چپ سي حرام دى",
+    "meaning": {
+      "fa": "مالی که بی‌رضای صاحبش گرفته شود، حرام است.",
+      "en": "Property taken without the owner's consent is forbidden."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0746",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ماما چى جيب ته لاس کوى د خورى طعمه ورته وى",
+    "meaning": {
+      "fa": "وقتی کسی دست به جیب می‌برد، نزدیکانش چشم‌امید می‌شوند.",
+      "en": "When the uncle reaches into his pocket, the nephew expects something."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0747",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مجبوره ته مه وايه چې غښتلى",
+    "meaning": {
+      "fa": "از آدم مجبور و بیچاره توقع قوت و دلیری نکن.",
+      "en": "Don't expect strength from someone who is helpless."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0748",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مخ ته ځه، شاته گوره",
+    "meaning": {
+      "fa": "پیش برو، ولی از گذشته و عاقبت کار غافل نباش.",
+      "en": "Go forward, but keep looking behind you."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0749",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مخامخ سړى روي ته هم نه وايي چې روې",
+    "meaning": {
+      "fa": "رودررو کسی عیب دیگری را به رویش نمی‌گوید.",
+      "en": "Face to face, people don't tell even a fox that it's a fox."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0750",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "مر دار زړوکى، اور نه اخلي",
+    "meaning": {
+      "fa": "آدم بی‌همت و دل‌مرده به هیچ کار شوق نمی‌گیرد.",
+      "en": "A dead heart doesn't catch fire; a dull person can't be inspired."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

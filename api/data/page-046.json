@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-1126",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ښه مه کوه بد به نه در رسېږي",
+    "meaning": {
+      "fa": "اگر به کسی خوبی نکنی، بدی هم از او نمی‌بینی.",
+      "en": "Do no favours and no harm will come back to you."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1127",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ښه وکه و درياب ته يې واچوه",
+    "meaning": {
+      "fa": "نیکی کن و منتظر پاداش نباش.",
+      "en": "Do good and throw it in the river."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1128",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ښه پر دې دنيا دي",
+    "meaning": {
+      "fa": "خوبی در همین دنیا می‌ماند و نامش فراموش نمی‌شود.",
+      "en": "Goodness remains in this world."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1129",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ښې دي خپله، چې تل تر تله",
+    "meaning": {
+      "fa": "خوبی‌هایی که می‌کنی، همیشه از خودت می‌ماند.",
+      "en": "Your good deeds are yours forever."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1130",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کار اسانه دى، دسلاپ يې زور غواړي",
+    "meaning": {
+      "fa": "کار آسان به نظر می‌رسد، ولی انجامش زور و همت می‌خواهد.",
+      "en": "The job looks easy, but doing it takes strength."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1131",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کار تمام نلري",
+    "meaning": {
+      "fa": "کار هیچ‌وقت تمام نمی‌شود؛ همیشه کار دیگری پیدا می‌شود.",
+      "en": "Work never ends."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1132",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کار خپل، شاباسي د بل",
+    "meaning": {
+      "fa": "زحمت را من کشیدم، ولی تعریف و نام را دیگری برد.",
+      "en": "I did the work, but someone else got the praise."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1133",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کار د اوسپني موټي غواړي",
+    "meaning": {
+      "fa": "کار قوت و ارادهٔ محکم می‌خواهد.",
+      "en": "Work needs a strong, iron hand."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1134",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کار د اوسپني کونه غواړي",
+    "meaning": {
+      "fa": "کار حوصله و نشستن طولانی می‌خواهد.",
+      "en": "Work needs a lot of patience and endurance."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1135",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کار محکمه، زړه بيغمه",
+    "meaning": {
+      "fa": "اگر کارت را محکم انجام دهی، دلت آرام و بی‌غم می‌ماند.",
+      "en": "Do your work properly and your heart stays free of worry."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1136",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کار په کولو تمامېږي",
+    "meaning": {
+      "fa": "کار فقط با انجام‌دادن تمام می‌شود، نه با گپ‌زدن.",
+      "en": "Work gets finished only by doing it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1137",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کار چا وکى ؟ چې تمام يې کړ",
+    "meaning": {
+      "fa": "کار را کسی کرده که آن را به آخر رساند.",
+      "en": "The real doer of a job is the one who finishes it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1138",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کاروان د سپي په غپا نه راگرځي",
+    "meaning": {
+      "fa": "آدم با گپ و غوغای دیگران از راه و هدف خود برنمی‌گردد.",
+      "en": "The caravan doesn't turn back because a dog barks; don't let critics stop you."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1139",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کارگه د زرکي تگ کاوه، خپل تگ يې هيرسو",
+    "meaning": {
+      "fa": "کسی که از دیگران تقلید کند، شیوهٔ خودش را هم فراموش می‌کند.",
+      "en": "Whoever copies others ends up forgetting their own ways."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1140",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کارگه وايي زما سپينکيه زويه، ځېږگى وايي زما پستکيه زويه",
+    "meaning": {
+      "fa": "هر کس اولاد خود را بهترین و زیباترین می‌داند.",
+      "en": "Every parent thinks their own child is the most beautiful."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1141",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کاڼۍ به پوست نه سي، زوړ دښمن به دوست نه سي",
+    "meaning": {
+      "fa": "دشمن کهنه هیچ‌وقت دوست واقعی نمی‌شود.",
+      "en": "An old enemy never becomes a true friend, just as a stone never becomes soft."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1142",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کتاب گرځوي په څنگ، نوم دي دملا، کړه وړه دي د بلا",
+    "meaning": {
+      "fa": "ظاهرش آدم دین‌دار است، ولی کارهایش بد و شیطانی است.",
+      "en": "He looks religious, but his deeds are wicked."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1143",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کله ادې لاندي، کله بابا لاندي",
+    "meaning": {
+      "fa": "روزگار یک‌رقم نمی‌ماند؛ گاهی به نفع این و گاهی به نفع آن است.",
+      "en": "Fortune turns: sometimes one side is on top, sometimes the other."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1144",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کلى په زور نه کېږي",
+    "meaning": {
+      "fa": "با زور نمی‌شود مردم را دور هم جمع کرد و آبادی ساخت.",
+      "en": "You can't build a community by force."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1145",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کلي په ليوني پوري خندل، او ليوني په کلي پوري",
+    "meaning": {
+      "fa": "هر کس دیگری را احمق می‌داند و به او می‌خندد.",
+      "en": "Each side thinks the other is the fool and laughs at it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1146",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "کمچنۍ ته يې ويل يار دي راغى، ويل د کومي کوڅې ؟",
+    "meaning": {
+      "fa": "آدم شکم‌پرست فقط به این فکر است که از آمدن مهمان چه چیزی به او می‌رسد.",
+      "en": "A greedy person only cares what he will get out of a visit."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1147",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که بل ته يوه گوته نيول کېږي، ځان ته څلور گوتي نيول کېږي",
+    "meaning": {
+      "fa": "پیش از عیب‌گرفتن از دیگران، به عیب‌های خود نگاه کن.",
+      "en": "When you point one finger at others, four point back at you."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1148",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که ته کافر يې، زما ځيگر يې",
+    "meaning": {
+      "fa": "هر چه باشی و هر عیبی داشته باشی، باز هم عزیز دل منی.",
+      "en": "Whatever you are, you are still dear to me."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1149",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که جگ ځم وايي کرکان الوزوې، که چوخ ځم وايي د ډبرۍ څخه يې کاږي",
+    "meaning": {
+      "fa": "هر کاری که کنم، باز هم ایراد می‌گیرد و راضی نمی‌شود.",
+      "en": "Whatever I do, he finds fault with it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-1150",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "که د گيدړ په جنگ ورځې، تياري د زمري ورته نيسه",
+    "meaning": {
+      "fa": "دشمن کوچک را هم دست‌کم نگیر و پوره آمادگی بگیر.",
+      "en": "If you go to fight a jackal, prepare as if for a lion."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

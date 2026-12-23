@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0876",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يار تر کوڅه تيرکه، رنگ يې هير که",
+    "meaning": {
+      "fa": "دوست که از چشم دور شود، از دل هم دور می‌شود.",
+      "en": "Out of sight, out of mind."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0877",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يتيم ته يو نس مستې هم پسرلى دى",
+    "meaning": {
+      "fa": "برای آدم محتاج، یک کمک کوچک هم خیلی بزرگ است.",
+      "en": "To a needy person, even a small kindness feels like spring."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0878",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يتيم په ژړآ پوخ دى",
+    "meaning": {
+      "fa": "یتیم از بس سختی دیده، به گریه کردن عادت کرده است.",
+      "en": "An orphan is used to crying because of hard life."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0879",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يخ د خداى په پار نه گرځي، د خره په ځل گرځي",
+    "meaning": {
+      "fa": "کارها به وقت خود تمام می‌شوند، نه به خواهش ما.",
+      "en": "Things end in their own time, not because we wish it."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0880",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "يو بام، دوې هواوي",
+    "meaning": {
+      "fa": "در یک جا با دو نفر دو قسم رفتار کردن؛ تبعیض.",
+      "en": "Treating people differently in the same place; unfairness."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0881",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يو به مړ نسي، بل به موړ نه سي",
+    "meaning": {
+      "fa": "دعوایی است که هیچ وقت تمام نمی‌شود؛ نه این طرف می‌بازد نه آن طرف سیر می‌شود.",
+      "en": "A never-ending struggle where no side wins."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0882",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "يو سر،دوه غوږه",
+    "meaning": {
+      "fa": "آدم باید بیشتر گوش بدهد تا گپ بزند.",
+      "en": "Listen more than you talk."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0883",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يو له لوږي مړ کيده، ها بل يې تر سر لاندي ډوډۍ لټوله",
+    "meaning": {
+      "fa": "آدم سیر از حال آدم گرسنه خبر ندارد.",
+      "en": "The well-fed do not understand the hungry."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0884",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يو وايي اره، بل وايي تېشه",
+    "meaning": {
+      "fa": "هر کس حرف دیگری می‌زند و با هم موافق نیستند.",
+      "en": "Everyone says something different; they cannot agree."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0885",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يو وايي مخ يې راکه، بل وايي شا يې راکه",
+    "meaning": {
+      "fa": "خواسته‌های مردم ضد هم است و نمی‌شود همه را راضی کرد.",
+      "en": "People ask for opposite things; you cannot please everyone."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0886",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يو يې گټي، سل يې څټي",
+    "meaning": {
+      "fa": "یک نفر نان پیدا می‌کند و صد نفر از آن می‌خورند.",
+      "en": "One person earns and a hundred live off it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0887",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يوازي خداى پر يوه حال دى",
+    "meaning": {
+      "fa": "تنها خدا همیشه یکسان است؛ حال همه چیز تغییر می‌کند.",
+      "en": "Only God stays the same; everything else changes."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0888",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يوه خبره حقيقت، سل کاله عبادت",
+    "meaning": {
+      "fa": "یک گپ راست به اندازهٔ صد سال عبادت ارزش دارد.",
+      "en": "One true word is worth a hundred years of worship."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0889",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يوه مې راوسته پر اوښ بله پر اس لويه خدايه لازما خوارکۍ سر د شينونسو خلاص",
+    "meaning": {
+      "fa": "کسی که با زحمت زیاد کار را پیش برده، از خدا می‌خواهد از این دردسر خلاص شود.",
+      "en": "Someone who worked very hard begs God to be free of the trouble."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0890",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يوه ورځ د بلي خور ده",
+    "meaning": {
+      "fa": "روزها به هم شبیه هستند؛ فردا هم مثل امروز می‌گذرد.",
+      "en": "One day is like another."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0891",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يوه ورځ ديد، بله ورځ شناخت",
+    "meaning": {
+      "fa": "روز اول دیدن است و روز دوم شناختن؛ آشنایی کم‌کم پیدا می‌شود.",
+      "en": "First you see someone, later you get to know them."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0892",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يوه ويل ((تر لاس به دي ونيسم او پر دا ټوله دنيا به دي را و گرځوم ))، ها بل ويل(( ته به راسره يې ))",
+    "meaning": {
+      "fa": "وعدهٔ بزرگ دادن آسان است، اما وفا کردن سخت.",
+      "en": "Big promises are easy; keeping them is hard."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0893",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يوه ويل توتکۍ بې ازاره ده، بل ويل د چمن د چينجانو پوښتنه وکړه",
+    "meaning": {
+      "fa": "کسی که به تو آزار نمی‌رساند، شاید به دیگران آزار برساند.",
+      "en": "Someone harmless to you may be harmful to others."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0894",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يوه ويل د ژمي ميلمه زور غواړي، ها بل ويل په دوبي کې خورا اسانه دى چې ته يې د ژمي خبري کوې",
+    "meaning": {
+      "fa": "وقتی خودت در سختی نیستی، گپ زدن دربارهٔ آن آسان است.",
+      "en": "It is easy to talk about hardship when you are not facing it."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0895",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يوه ويل لپړى، ها بل ويل، اويا دي خړيه",
+    "meaning": {
+      "fa": "یکی کار کوچک می‌کند و دیگری آن را خیلی بزرگ جلوه می‌دهد.",
+      "en": "One mentions something small and the other blows it up."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0896",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يوه ويل پيل څو منه غوښه کوي ؟ ها بل ويل پر در مو ندي حلال سوى",
+    "meaning": {
+      "fa": "در کاری که به تو ربطی ندارد، دخالت نکن.",
+      "en": "Don't ask about things that are none of your business."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0897",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يوه ويل کور مې تر تا جار، ها بل واښکى ورته و غوړاوه",
+    "meaning": {
+      "fa": "تعارف مردم را جدی گرفتن و از آن سوءاستفاده کردن.",
+      "en": "Taking someone's polite offer too literally."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0898",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ټمبه ته يو گوز هم غنيمت دى",
+    "meaning": {
+      "fa": "برای آدم محتاج، هر چیز کم هم غنیمت است.",
+      "en": "To the needy, even the smallest thing is a gift."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0899",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پخوا به ازميښتونه کال په کال وه،اوس دم په دم دى",
+    "meaning": {
+      "fa": "زمانه سخت‌تر شده و حالا امتحان‌ها پشت سر هم می‌آید.",
+      "en": "Trials used to come once a year; now they come every moment."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0900",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "پخوا به ميړانه په سيالي وه، اوس سپيتانه په سيالي سوه",
+    "meaning": {
+      "fa": "ارزش‌ها خراب شده؛ قبلاً در شجاعت رقابت بود، حالا در بزدلی.",
+      "en": "People used to compete in bravery; now they compete in cowardice."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

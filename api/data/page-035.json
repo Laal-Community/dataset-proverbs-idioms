@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0851",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هوښيار ته نيمه بس ده، شوده يې پوره غواړي",
+    "meaning": {
+      "fa": "آدم هوشیار با یک اشاره می‌فهمد، اما نادان همه چیز را پوره می‌خواهد.",
+      "en": "A hint is enough for the wise; the fool needs everything spelled out."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0852",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هوښيار نه ختا وزي، چې ختا وزې غاښونه يې غبرگ وزي",
+    "meaning": {
+      "fa": "آدم هوشیار کم اشتباه می‌کند، اما وقتی اشتباه کند، اشتباهش بزرگ است.",
+      "en": "A clever person rarely errs, but when he does, it is a big mistake."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0853",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هوښياره مرغۍ په غبرگو پښو بندېږي",
+    "meaning": {
+      "fa": "آدم زرنگ وقتی به دام بیفتد، سخت‌تر گیر می‌ماند.",
+      "en": "When a clever person gets caught, he gets caught badly."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0854",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "هيڅوک نه وايي چې زما د شلومبو خوند بد دى",
+    "meaning": {
+      "fa": "هیچ کس نمی‌گوید که چیز خودش بد است.",
+      "en": "No one says their own thing is bad."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0855",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "و بزې ته يې ويل (( مه ژاړه )) هغې ويل که زه و نه ژاړم، زما گوډه پښه به ژاړي",
+    "meaning": {
+      "fa": "کسی که درد دارد، حتی اگر خودش چیزی نگوید، دردش خودش را نشان می‌دهد.",
+      "en": "Real pain shows itself even if the person stays quiet."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0856",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "واده د الله داد پکښي غورځي مولاداد",
+    "meaning": {
+      "fa": "در کارهای بزرگ مثل عروسی، کسانی هم داخل می‌شوند که انتظارش را نداری.",
+      "en": "In big events like weddings, unexpected people get involved."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0857",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "واده د نه ستني کرياب دى",
+    "meaning": {
+      "fa": "عروسی کار بزرگ و پرمصرف است و چیزهای زیادی لازم دارد.",
+      "en": "A wedding is a big job that needs many things."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0858",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "وار وار كله د ځوي كله د پلار",
+    "meaning": {
+      "fa": "هر کس نوبت خود را دارد؛ گاهی پسر و گاهی پدر.",
+      "en": "Everyone gets a turn, sometimes the son, sometimes the father."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0859",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "وايي هم خر سه، هم خربند",
+    "meaning": {
+      "fa": "از یک نفر می‌خواهند که همهٔ کارها را خودش تنها انجام بدهد.",
+      "en": "They want one person to do all the work alone."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0860",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "وخت لکه سره زر دى",
+    "meaning": {
+      "fa": "وقت بسیار قیمتی است و نباید ضایع شود.",
+      "en": "Time is very precious, like gold."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0861",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ورور يې گوره، خور يې غواړه",
+    "meaning": {
+      "fa": "پیش از خواستگاری، خانواده و برادر دختر را ببین.",
+      "en": "Before marrying a girl, look at her family and her brother."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0862",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "وروستۍ ورځ نا مرده ده",
+    "meaning": {
+      "fa": "روزهای آخر زندگی یا آخر کار سخت و بی‌رحم است.",
+      "en": "The last days of life or of a task are harsh."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0863",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "وزۍ وايي : يوه پښه مې را ما ته کئ خو په کور کې دي ايله يم",
+    "meaning": {
+      "fa": "کسی که خودش در خانه تنهاست، باز هم از دیگران چیز می‌خواهد.",
+      "en": "Someone who is weak and alone still asks others for help."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0864",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "وطن پرې ايښى ښه دى، نه ورور وژلى",
+    "meaning": {
+      "fa": "وطن را ترک کردن بهتر از کشتن برادر است؛ از دعوا دوری کن.",
+      "en": "It is better to leave home than to kill your brother in a fight."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0865",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "وطن په خلكو ښايسته وي",
+    "meaning": {
+      "fa": "وطن با مردمش زیبا است.",
+      "en": "A homeland is beautiful because of its people."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0866",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "وطن په دوو سترگو هم خپل دى هم پردى",
+    "meaning": {
+      "fa": "وطن هم جای خودی است و هم جای بیگانه؛ هر کس با چشم خود به آن نگاه می‌کند.",
+      "en": "The homeland can feel both your own and foreign."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0867",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "ولي! ولي ! کڼکۍ به له تا څه غوښتاى،چي لاستى يې نه واى ستا د کوني",
+    "meaning": {
+      "fa": "تبر برای بید ضرر ندارد اگر دستهٔ تبر از چوب خود بید نباشد؛ ضرر از خودی می‌آید.",
+      "en": "The axe could not hurt the willow if its handle were not made of willow; harm comes from your own people."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0868",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "وينه په وينه نه پريوله کېږي",
+    "meaning": {
+      "fa": "خون با خون شسته نمی‌شود؛ انتقام، انتقام را پاک نمی‌کند.",
+      "en": "Blood is not washed away with blood; revenge does not end revenge."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0869",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "وږي ته يې ويل دوه او دوه څو کېږي ؟ هغه ويل (( څلور ډوډۍ ))",
+    "meaning": {
+      "fa": "آدم گرسنه همه چیز را با نان و نیاز خود حساب می‌کند.",
+      "en": "A hungry person thinks only about his need."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0870",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يا به نه وي،يا به نه سره زامن وي",
+    "meaning": {
+      "fa": "یا اولاد نداشته باش، یا اولادی داشته باش که با هم متحد باشند.",
+      "en": "Either have no sons, or have sons who stand together."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0871",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يا خپل کور، يا خپل گور",
+    "meaning": {
+      "fa": "آدم با غیرت یا در خانهٔ خود آزاد زندگی می‌کند یا می‌میرد.",
+      "en": "Either my own home or my grave; freedom or death."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0872",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يا خپله ميړه سه، يا د مړو لمني نسه",
+    "meaning": {
+      "fa": "یا خودت مرد و قوی باش، یا به آدم‌های ضعیف تکیه نکن.",
+      "en": "Either be strong yourself, or don't lean on weak people."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0873",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يا خپله ښه سه، يا د ښو، خلکو پر پله سه",
+    "meaning": {
+      "fa": "یا خودت آدم خوب باش، یا راه آدم‌های خوب را دنبال کن.",
+      "en": "Either be good yourself or follow good people."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0874",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "يا د به دي زه کړم، مړوي به دي خداى",
+    "meaning": {
+      "fa": "من کوشش خود را می‌کنم، اما نتیجه دست خداست.",
+      "en": "I do my part, and the rest is up to God."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0875",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "يا مړ، يا موړ",
+    "meaning": {
+      "fa": "یا همه یا هیچ؛ یا کار را تمام می‌کنم یا جان می‌دهم.",
+      "en": "All or nothing: either dead or full."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]

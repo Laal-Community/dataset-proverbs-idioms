@@ -4,61 +4,73 @@
  * مخزن، مسیر API و ظاهر پروژه تنظیم کنید.
  */
 window.DATASET_CONFIG = {
-  id: "project-name",
-  title: "نمونه مجموعه‌داده",
-  description: "این یک دیتاست آزمایشی است که برای نمایش امکانات قالب ساخته شده است. اطلاعات و رکوردها را با داده‌های واقعی پروژه خود جایگزین کنید.",
-  repository: "https://github.com/Laal-Community/dataset-template",
+  id: "proverbs-idioms",
+  title: "ضرب‌المثل‌ها و اصطلاحات",
+  description: "یک API عمومی و رایگان از ضرب‌المثل‌ها و اصطلاحات دری و پشتو با معنی ساده به دری و انگلیسی، همراه با منبع هر مورد",
+  repository: "https://github.com/Laal-Community/dataset-proverbs-idioms",
   publicBaseUrl: "https://laal-community.github.io",
   manifestUrl: "./api/manifest.json",
-  dataUrl: "./api/ProjectName",
-  recordsKey: "records",
-  pageSize: 4,
+  dataUrl: "./api/proverbs-idioms",
+  recordsKey: "entries",
+  pageSize: 25,
   locale: "fa",
   direction: "rtl",
   theme: {
-    background: "#f3eee5",
+    background: "#eaf3f5",
     surface: "#ffffff",
-    ink: "#242821",
-    muted: "#77796f",
-    accent: "#713c42",
-    accentSoft: "#efe3e2",
-    line: "#ded5c8",
-    code: "#292522"
+    ink: "#13272c",
+    muted: "#5f767b",
+    accent: "#0b7285",
+    accentSoft: "#d7ecf0",
+    line: "#cfe0e4",
+    code: "#10252a"
   },
   fields: {
     id: { label: "شناسه", visible: true },
-    name: { label: "نام", visible: true },
-    category: { label: "دسته‌بندی", visible: true },
-    description: { label: "توضیحات", visible: true },
-    status: { label: "وضعیت", visible: true },
-    updatedAt: { label: "آخرین به‌روزرسانی", visible: true }
+    lang: { label: "زبان (کد)", visible: false },
+    langFa: { label: "زبان", visible: true },
+    kind: { label: "نوع (کد)", visible: false },
+    kindFa: { label: "نوع", visible: true },
+    text: { label: "متن", visible: true },
+    meaning: { label: "معنی", visible: true },
+    status: { label: "وضعیت", visible: false },
+    sources: { label: "منابع", visible: false },
+    url: { label: "نشانی منبع", visible: false }
   }
 };
 
 /* Page text in Pashto and English; Dari is the text above. Used by the language switch. */
 window.DATASET_CONFIG.i18n = {
   "ps": {
-    "title": "د ډېټاسېټ بېلګه",
-    "description": "دا یو ازمایښتي ډېټاسېټ دی چې د کينډۍ د امکاناتو د ښودلو لپاره جوړ شوی. معلومات او ریکارډونه د خپلې پروژې په ریښتینو معلوماتو بدل کړئ.",
+    "title": "متلونه او اصطلاحات",
+    "description": "د دري او پښتو متلونو او اصطلاحاتو عام او وړیا API، په دري او انګلیسي کې د ساده مانا او د هر مورد د سرچینې سره.",
     "fields": {
       "id": "پېژند",
-      "name": "نوم",
-      "category": "ډله",
-      "description": "تشریح",
+      "lang": "ژبه (کوډ)",
+      "langFa": "ژبه",
+      "kind": "ډول (کوډ)",
+      "kindFa": "ډول",
+      "text": "متن",
+      "meaning": "مانا",
       "status": "حالت",
-      "updatedAt": "وروستی تازه‌کېدل"
+      "sources": "سرچینې",
+      "url": "د سرچینې پته"
     }
   },
   "en": {
-    "title": "Sample dataset",
-    "description": "A demo dataset that shows what the template can do. Replace the information and records with your project's real data.",
+    "title": "Proverbs and Idioms",
+    "description": "A free public API of Dari and Pashto proverbs and idioms, with simple meanings in Dari and English and a source for every entry.",
     "fields": {
       "id": "ID",
-      "name": "Name",
-      "category": "Category",
-      "description": "Description",
+      "lang": "Language (code)",
+      "langFa": "Language",
+      "kind": "Kind (code)",
+      "kindFa": "Kind",
+      "text": "Text",
+      "meaning": "Meaning",
       "status": "Status",
-      "updatedAt": "Last updated"
+      "sources": "Sources",
+      "url": "Source URL"
     }
   }
 };

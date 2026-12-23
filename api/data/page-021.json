@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pi-0501",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د کور خاوندته وايي پام کوه، او غله ته وايي پر ورځه",
+    "meaning": {
+      "fa": "آدم دورو به صاحب‌خانه می‌گوید هوشیار باش و به دزد می‌گوید برو.",
+      "en": "He tells the owner to watch out and tells the thief to go ahead; he is two-faced."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0502",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د کور د خپگان او د کلي له بدۍ څخه ځان ساته",
+    "meaning": {
+      "fa": "خود را از جنجال خانه و بدی‌های ده دور نگه دار.",
+      "en": "Keep yourself away from family quarrels and village trouble."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0503",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "د کور زمرى، د سارا چغال",
+    "meaning": {
+      "fa": "کسی که فقط در خانهٔ خود دلیر است و بیرون ترسو.",
+      "en": "A lion at home, a jackal outside; brave only at home."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0504",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د کور غل نه نيول کېږي",
+    "meaning": {
+      "fa": "دزدی که از خودی باشد، به آسانی گیر نمی‌آید.",
+      "en": "A thief from inside the house is hard to catch."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0505",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د کور گټه، دلاهور گټه",
+    "meaning": {
+      "fa": "فایده‌ای که در خانه و نزدیک خود به دست آید، به اندازهٔ فایدهٔ سفر دور ارزش دارد.",
+      "en": "Profit at home is as good as profit in faraway Lahore."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0506",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د کونډي نه دين سو، نه يې غڼ",
+    "meaning": {
+      "fa": "کسی که هر دو چیز را از دست داد و هیچ چیزی به دستش نیامد.",
+      "en": "The widow lost both her faith and her gain; she ended up with nothing."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0507",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د کونډي يو ميړه دنيا ده",
+    "meaning": {
+      "fa": "برای کسی که چیزی ندارد، همان یک چیز مثل تمام دنیا است.",
+      "en": "For a widow, one husband is the whole world; what you lack seems like everything."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0508",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د کوټه له برکته،چغاله په کور کې راته لنگه سوه",
+    "meaning": {
+      "fa": "به برکت یک چیز خوب، یک خطر یا مشکل کم شد.",
+      "en": "Thanks to a blessing, even a danger at home became harmless."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0509",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د کوڅې غول پر ليونۍ تاوان دي",
+    "meaning": {
+      "fa": "هر گناه و کثافت کوچه را به گردن آدم بیچاره و دیوانه می‌اندازند.",
+      "en": "The weak or foolish person gets blamed for every mess in the street."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0510",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "د گنگي په ژبه خپله مور ښه پوهېږي",
+    "meaning": {
+      "fa": "نزدیک‌ترین کس، گپ ناگفتهٔ آدم را بهتر از همه می‌فهمد.",
+      "en": "A mute's mother understands his language best."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0511",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دا لنډ واټن، او دومره زياته گټه ؟",
+    "meaning": {
+      "fa": "وقتی سود زیاد با زحمت کم وعده داده شود، باید شک کرد.",
+      "en": "Such a short distance and so much profit? Be suspicious."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0512",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دا نو دواړه د يوه خره غوږونه دي",
+    "meaning": {
+      "fa": "هر دو یک چیز هستند و فرقی ندارند.",
+      "en": "They're both ears of the same donkey; there's no difference."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0513",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دا ير سنا کو ورکړه په کم کاڼي او څيري ترازو وي",
+    "meaning": {
+      "fa": "با ترازوی خراب و سنگ کم، آدم را فریب می‌دهند.",
+      "en": "Giving with a light weight and a broken scale; said of cheating."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0514",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دا يې کواله (قباله ) په چا يې منې",
+    "meaning": {
+      "fa": "این ادعای توست، اما کی آن را قبول می‌کند؟",
+      "en": "This is your deed, but who will accept it?"
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0515",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دا گز،دا ميدان",
+    "meaning": {
+      "fa": "اگر راست می‌گویی، همین حالا ثابت کن.",
+      "en": "Here's the measuring rod, here's the field; prove it now."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0516",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "داسي مه سه چې واي خداى منم، رسول منم، امر يې نه منم",
+    "meaning": {
+      "fa": "تنها به زبان ایمان نگو؛ به دستورهای دین هم عمل کن.",
+      "en": "Don't be one who says he believes in God and the Prophet but won't obey their commands."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0517",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "داسي وکه چې نه سيخ وسوځي نه کباب",
+    "meaning": {
+      "fa": "کار را طوری انجام بده که به هیچ طرف ضرر نرسد.",
+      "en": "Do it so that neither the skewer burns nor the kebab."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0518",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "idiom",
+    "kindFa": "اصطلاح",
+    "text": "دباندي ښويکى، د لاندي غربينى",
+    "meaning": {
+      "fa": "ظاهرش خوب و صاف است، اما در اصل پر از عیب است.",
+      "en": "Smooth on the outside, full of holes underneath."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0519",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دبل په جيب شرط مه تړه",
+    "meaning": {
+      "fa": "بر مال و پول دیگران حساب نکن.",
+      "en": "Don't place bets on someone else's pocket."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0520",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دبل کار د ايمان په رڼا کېږي",
+    "meaning": {
+      "fa": "کار دیگران را باید با صداقت و ایمانداری انجام داد.",
+      "en": "Work for others should be done honestly, by the light of faith."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0521",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دبل کټ تر نيمو شپو وى",
+    "meaning": {
+      "fa": "چیز قرضی زیاد دوام نمی‌کند.",
+      "en": "A borrowed bed lasts only till midnight."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0522",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دخداى داده سره سيالي مه کوه",
+    "meaning": {
+      "fa": "به چیزی که خدا به دیگران داده، حسادت و رقابت نکن.",
+      "en": "Don't compete with what God has given others."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0523",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "دخوار په لاس کې غلمينه ډوډۍ عيب ده",
+    "meaning": {
+      "fa": "اگر آدم فقیر چیز خوب داشته باشد، مردم به او شک می‌کنند.",
+      "en": "Wheat bread in a poor man's hand looks suspicious."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-pashto-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%BE%DA%9A%D8%AA%D9%88_%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0524",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "درست کښت يې وخور دی يې لا مږه بولي",
+    "meaning": {
+      "fa": "تمام ضرر را رساند، ولی باز هم کار خود را کوچک می‌شمارد.",
+      "en": "He ate the whole crop and still thinks it's nothing."
+    },
+    "status": "needs-review",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  },
+  {
+    "id": "pi-0525",
+    "lang": "ps",
+    "langFa": "پښتو",
+    "kind": "proverb",
+    "kindFa": "ضرب‌المثل",
+    "text": "درواغ د ناپوهه وزر دي",
+    "meaning": {
+      "fa": "آدم نادان با دروغ خود را بالا می‌برد.",
+      "en": "Lies are the wings of the ignorant."
+    },
+    "status": "sourced",
+    "sources": [
+      "pswiki-proverbs"
+    ],
+    "url": "https://ps.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D9%88%D9%86%D9%87"
+  }
+]
